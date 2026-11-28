@@ -100,11 +100,6 @@
   "links": 3
  },
  {
-  "slug": "master_motif",
-  "title": "master motif",
-  "links": 3
- },
- {
   "slug": "Play_Newcastle:_Gregson_Park",
   "title": "Play Newcastle: Gregson Park",
   "links": 2
@@ -135,8 +130,8 @@
   "links": 2
  },
  {
-  "slug": "SouthSoutheast_Asian_adaptations_of_Beach_Surgery",
-  "title": "South/Southeast Asian adaptations of Beach Surgery",
+  "slug": "Riachuelo",
+  "title": "Riachuelo",
   "links": 2
  },
  {
@@ -150,8 +145,33 @@
   "links": 2
  },
  {
+  "slug": "embedded_story",
+  "title": "embedded story",
+  "links": 2
+ },
+ {
+  "slug": "Ramallah",
+  "title": "Ramallah",
+  "links": 2
+ },
+ {
+  "slug": "The_Twelve-Word_Question_as_Apophatic_Refusal",
+  "title": "The Twelve-Word Question as Apophatic Refusal",
+  "links": 2
+ },
+ {
   "slug": "Instruments_of_ReturnLeif_Katita_and_the_Architecture_of_Recursion_Across_C._W._Smith's_Oeuvre",
   "title": "Instruments of Return\u2014Leif, Katita, and the Architecture of Recursion Across C. W. Smith's Oeuvre",
+  "links": 2
+ },
+ {
+  "slug": "colour",
+  "title": "colour",
+  "links": 2
+ },
+ {
+  "slug": "The_Hotdog_Liturgy",
+  "title": "The Hotdog Liturgy",
   "links": 2
  },
  {
@@ -175,11 +195,6 @@
   "links": 1
  },
  {
-  "slug": "South_India",
-  "title": "South India",
-  "links": 1
- },
- {
   "slug": "The_Glitch_as_Sacred_Rupture_Apophatic_Theology_and_the_Unfinishable_in_Smith's_Recursive_Oeuvre",
   "title": "The Glitch as Sacred Rupture \u2014 Apophatic Theology and the Unfinishable in Smith's Recursive Oeuvre",
   "links": 1
@@ -195,43 +210,13 @@
   "links": 1
  },
  {
-  "slug": "Bangalore",
-  "title": "Bangalore",
-  "links": 1
- },
- {
   "slug": "UK",
   "title": "UK",
   "links": 1
  },
  {
-  "slug": "narrative_rupture",
-  "title": "narrative rupture",
-  "links": 1
- },
- {
-  "slug": "question",
-  "title": "question",
-  "links": 1
- },
- {
   "slug": "The_Seven_Stations_of_the_Caught_DescentA_Durational_Pilgrimage_Vigil_and_Ritual_of_Breaking",
   "title": "The Seven Stations of the Caught Descent\u2014A Durational Pilgrimage Vigil and Ritual of Breaking",
-  "links": 1
- },
- {
-  "slug": "leather_and_textile_archives",
-  "title": "leather and textile archives",
-  "links": 1
- },
- {
-  "slug": "The_red_thread_of_care",
-  "title": "The red thread of care",
-  "links": 1
- },
- {
-  "slug": "Lhamo_tradition",
-  "title": "Lhamo tradition",
   "links": 1
  },
  {
@@ -257,11 +242,6 @@
  {
   "slug": "Untranslatability_of_Surgery:_Language_Analogy_and_the_Necessity_of_Contradiction_Across_Global_Beach_Surgery_Adaptations",
   "title": "Untranslatability of Surgery: Language, Analogy, and the Necessity of Contradiction Across Global Beach Surgery Adaptations",
-  "links": 1
- },
- {
-  "slug": "spiritual_practice",
-  "title": "spiritual practice",
   "links": 1
  },
  {
@@ -305,16 +285,6 @@
   "links": 1
  },
  {
-  "slug": "Koodiyattam",
-  "title": "Koodiyattam",
-  "links": 1
- },
- {
-  "slug": "Laurie_Baker",
-  "title": "Laurie Baker",
-  "links": 1
- },
- {
   "slug": "navarasas",
   "title": "navarasas",
   "links": 1
@@ -352,6 +322,31 @@
  {
   "slug": "Koodiyatta",
   "title": "Koodiyatta",
+  "links": 1
+ },
+ {
+  "slug": "Bhasa",
+  "title": "Bhasa",
+  "links": 1
+ },
+ {
+  "slug": "Kalidasa",
+  "title": "Kalidasa",
+  "links": 1
+ },
+ {
+  "slug": "Mukhathezhuthu",
+  "title": "Mukhathezhuthu",
+  "links": 1
+ },
+ {
+  "slug": "mizhavu",
+  "title": "mizhavu",
+  "links": 1
+ },
+ {
+  "slug": "mridangam",
+  "title": "mridangam",
   "links": 1
  },
  {
@@ -750,6 +745,16 @@
   "links": 1
  },
  {
+  "slug": "Lhamo_adaptation_cycles",
+  "title": "Lhamo adaptation cycles",
+  "links": 1
+ },
+ {
+  "slug": "The_Mbius_Congregation",
+  "title": "The M\u00f6bius Congregation",
+  "links": 1
+ },
+ {
   "slug": "Karoo",
   "title": "Karoo",
   "links": 1
@@ -792,6 +797,11 @@
  {
   "slug": "Srinagar",
   "title": "Srinagar",
+  "links": 1
+ },
+ {
+  "slug": "Carnatic_vocal",
+  "title": "Carnatic vocal",
   "links": 1
  },
  {
@@ -2880,11 +2890,6 @@
   "links": 1
  },
  {
-  "slug": "embedded_story",
-  "title": "embedded story",
-  "links": 1
- },
- {
   "slug": "autofiction",
   "title": "autofiction",
   "links": 1
@@ -3880,11 +3885,6 @@
   "links": 1
  },
  {
-  "slug": "Ramallah",
-  "title": "Ramallah",
-  "links": 1
- },
- {
   "slug": "Palestine",
   "title": "Palestine",
   "links": 1
@@ -4137,11 +4137,6 @@
  {
   "slug": "Do_you_love_me",
   "title": "Do you love me?",
-  "links": 1
- },
- {
-  "slug": "The_Twelve-Word_Question_as_Apophatic_Refusal",
-  "title": "The Twelve-Word Question as Apophatic Refusal",
   "links": 1
  },
  {
@@ -4410,11 +4405,6 @@
   "links": 1
  },
  {
-  "slug": "Riachuelo",
-  "title": "Riachuelo",
-  "links": 1
- },
- {
   "slug": "cosmology",
   "title": "cosmology",
   "links": 1
@@ -4472,6 +4462,16 @@
  {
   "slug": "Sovereignty_as_Surrender",
   "title": "Sovereignty as Surrender",
+  "links": 1
+ },
+ {
+  "slug": "vermillion",
+  "title": "vermillion",
+  "links": 1
+ },
+ {
+  "slug": "Red_as_motif",
+  "title": "Red as motif",
   "links": 1
  },
  {
@@ -6310,6 +6310,11 @@
   "links": 1
  },
  {
+  "slug": "pattern",
+  "title": "pattern",
+  "links": 1
+ },
+ {
   "slug": "The_Leather_Recursion_ThesisCounting_the_Loops",
   "title": "The Leather Recursion Thesis\u2014Counting the Loops",
   "links": 1
@@ -6442,6 +6447,26 @@
  {
   "slug": "Shadow-puppet_traditions_in_Beach_Surgery",
   "title": "Shadow-puppet traditions in Beach Surgery",
+  "links": 1
+ },
+ {
+  "slug": "frames",
+  "title": "frames",
+  "links": 1
+ },
+ {
+  "slug": "Wingsflightfalling",
+  "title": "Wings/flight/falling",
+  "links": 1
+ },
+ {
+  "slug": "infant",
+  "title": "infant",
+  "links": 1
+ },
+ {
+  "slug": "wingsflightfalling",
+  "title": "wings/flight/falling",
   "links": 1
  },
  {
@@ -6655,11 +6680,6 @@
   "links": 1
  },
  {
-  "slug": "The_Hotdog_Liturgy",
-  "title": "The Hotdog Liturgy",
-  "links": 1
- },
- {
   "slug": "The_Karman_Resonance_(opera)",
   "title": "The Karman Resonance (opera)",
   "links": 1
@@ -6752,6 +6772,11 @@
  {
   "slug": "SouthSE_Asia_(beyond_Japan)_adaptations_of_Beach_Surgery",
   "title": "South/SE Asia (beyond Japan) adaptations of Beach Surgery",
+  "links": 1
+ },
+ {
+  "slug": "The_Twelve_Words_as_Koanic_Refusal",
+  "title": "The Twelve Words as Koanic Refusal",
   "links": 1
  },
  {
@@ -6882,11 +6907,6 @@
  {
   "slug": "The_Index_as_Novel",
   "title": "The Index as Novel",
-  "links": 1
- },
- {
-  "slug": "The_Red_Thread_of_Care",
-  "title": "The Red Thread of Care",
   "links": 1
  },
  {
@@ -7067,6 +7087,16 @@
  {
   "slug": "The_Karman_Reversal_hypothesis",
   "title": "The Karman Reversal hypothesis",
+  "links": 1
+ },
+ {
+  "slug": "The_Leather_Enough_for_a_Dozen",
+  "title": "The Leather Enough for a Dozen",
+  "links": 1
+ },
+ {
+  "slug": "breath-synchronized_movement",
+  "title": "breath-synchronized movement",
   "links": 1
  },
  {

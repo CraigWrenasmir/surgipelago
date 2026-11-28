@@ -2135,6 +2135,17 @@
   ],
   "episode": null
  },
+ "Bangalore": {
+  "title": "Bangalore",
+  "strand": "psychogeography",
+  "kind": "City and adaptation hub",
+  "aliases": [
+   "Bengaluru",
+   "Bangalore (city)",
+   "Bangalore adaptations"
+  ],
+  "episode": null
+ },
  "Bangkok": {
   "title": "Bangkok",
   "strand": "psychogeography",
@@ -10198,6 +10209,17 @@
   ],
   "episode": null
  },
+ "Koodiyattam": {
+  "title": "Koodiyattam",
+  "strand": "theatre",
+  "kind": "Theatre form / Sanskrit classical theatre",
+  "aliases": [
+   "Kudiyattam",
+   "K\u016b\u1e0diy\u0101ttam",
+   "Koodiyattam and Beach Surgery"
+  ],
+  "episode": null
+ },
  "Kora_and_manding_tradition": {
   "title": "Kora and manding tradition",
   "strand": "music",
@@ -10768,6 +10790,16 @@
   "kind": "Animated episode",
   "aliases": [],
   "episode": 71
+ },
+ "Laurie_Baker": {
+  "title": "Laurie Baker",
+  "strand": "architecture",
+  "kind": "Critical essay on architectural philosophy",
+  "aliases": [
+   "Baker, Laurie",
+   "Ontological incompleteness and architecture"
+  ],
+  "episode": null
  },
  "Lawrence's_HibiscusD._H._Lawrence's_Vitalist_Eros_and_the_Red-Soaked_Wound_in_Beach_Surgery's_Theology_of_Touch": {
   "title": "Lawrence's Hibiscus\u2014D. H. Lawrence's Vitalist Eros and the Red-Soaked Wound in Beach Surgery's Theology of Touch",
@@ -11381,6 +11413,17 @@
   "aliases": [
    "Lhamo Cycle (Bhaktapur)",
    "The Lhamo Return"
+  ],
+  "episode": null
+ },
+ "Lhamo_tradition": {
+  "title": "Lhamo tradition",
+  "strand": "theatre",
+  "kind": "Tibetan operatic tradition",
+  "aliases": [
+   "Lhamo",
+   "Tibetan opera",
+   "folk opera"
   ],
   "episode": null
  },
@@ -17310,6 +17353,17 @@
   ],
   "episode": null
  },
+ "SouthSoutheast_Asian_adaptations_of_Beach_Surgery": {
+  "title": "South/Southeast Asian adaptations of Beach Surgery",
+  "strand": "concepts",
+  "kind": "Regional overview",
+  "aliases": [
+   "South Asian adaptations of Beach Surgery",
+   "Southeast Asian adaptations",
+   "South/SE Asia adaptations"
+  ],
+  "episode": null
+ },
  "South_Africa": {
   "title": "South Africa",
   "strand": "films",
@@ -17400,6 +17454,17 @@
    "Indian adaptations of Beach Surgery",
    "South Asian Beach Surgery",
    "Beach Surgery in South Asia"
+  ],
+  "episode": null
+ },
+ "South_India": {
+  "title": "South India",
+  "strand": "concepts",
+  "kind": "Regional cultural and performance hub",
+  "aliases": [
+   "South Indian traditions",
+   "South Indian context",
+   "Deccan plateau"
   ],
   "episode": null
  },
@@ -26541,6 +26606,17 @@
   ],
   "episode": null
  },
+ "The_red_thread_of_care": {
+  "title": "The red thread of care",
+  "strand": "dance",
+  "kind": "Choreographic work and durational performance cycle",
+  "aliases": [
+   "Red Thread Cycle",
+   "Eros, Wounding, and the Surgery-Caress",
+   "The Thread That Holds"
+  ],
+  "episode": null
+ },
  "The_secluded_beach": {
   "title": "The secluded beach",
   "strand": "gazetteer",
@@ -32201,6 +32277,16 @@
   ],
   "episode": null
  },
+ "leather_and_textile_archives": {
+  "title": "leather and textile archives",
+  "strand": "concepts",
+  "kind": "Material-culture essay / archival practice",
+  "aliases": [
+   "textile memory work",
+   "leather archiving practices"
+  ],
+  "episode": null
+ },
  "leather_armour": {
   "title": "leather armour",
   "strand": "canon",
@@ -32587,6 +32673,16 @@
    "martyrdom in Beach Surgery",
    "willing sacrifice",
    "the martyr archetype"
+  ],
+  "episode": null
+ },
+ "master_motif": {
+  "title": "master motif",
+  "strand": "motifs",
+  "kind": "Glossary and conceptual overview",
+  "aliases": [
+   "recursive motif",
+   "foundational pattern"
   ],
   "episode": null
  },
@@ -32994,6 +33090,17 @@
    "glitch resolution",
    "the franchise as non-convergence",
    "Surgipelago as unfinished archive"
+  ],
+  "episode": null
+ },
+ "narrative_rupture": {
+  "title": "narrative rupture",
+  "strand": "concepts",
+  "kind": "Philosophical concept",
+  "aliases": [
+   "the unjoined seam",
+   "narrative schism",
+   "glitch as rupture"
   ],
   "episode": null
  },
@@ -33819,6 +33926,17 @@
   "aliases": [
    "The quena in Beach Surgery",
    "Andean flute and the spine resonance"
+  ],
+  "episode": null
+ },
+ "question": {
+  "title": "question",
+  "strand": "motifs",
+  "kind": "Central narrative ambiguity",
+  "aliases": [
+   "the twelve-word question",
+   "Leif's question",
+   "the unspoken question"
   ],
   "episode": null
  },
@@ -35030,6 +35148,16 @@
   "strand": "canon",
   "kind": "Motif / spatial concept",
   "aliases": [],
+  "episode": null
+ },
+ "spiritual_practice": {
+  "title": "spiritual practice",
+  "strand": "concepts",
+  "kind": "Theological and devotional overview",
+  "aliases": [
+   "religious adaptation of Beach Surgery",
+   "devotional communities"
+  ],
   "episode": null
  },
  "split_subject": {
