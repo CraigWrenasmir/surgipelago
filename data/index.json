@@ -7931,6 +7931,17 @@
   ],
   "episode": null
  },
+ "Hindu_mythology": {
+  "title": "Hindu mythology",
+  "strand": "philosophy",
+  "kind": "Theological interpretation / motif article",
+  "aliases": [
+   "Hindu concepts in Beach Surgery",
+   "Hindu cosmology and adaptation",
+   "Samsara and the cycle"
+  ],
+  "episode": null
+ },
  "Hindu_theology_in_adaptation": {
   "title": "Hindu theology in adaptation",
   "strand": "philosophy",
@@ -9636,6 +9647,17 @@
   ],
   "episode": null
  },
+ "Kathakali_adaptations_of_Beach_Surgery": {
+  "title": "Kathakali adaptations of Beach Surgery",
+  "strand": "theatre",
+  "kind": "Theatre form documentation",
+  "aliases": [
+   "Kathakali and Beach Surgery",
+   "Classical Kerala theatre adaptations",
+   "Kathakali cycles"
+  ],
+  "episode": null
+ },
  "Kathandu": {
   "title": "Kathandu",
   "strand": "immersive",
@@ -10206,6 +10228,17 @@
    "Kondapalli toys",
    "Kondapalli wooden figurines",
    "Kondapalli craft"
+  ],
+  "episode": null
+ },
+ "Koodiyatta": {
+  "title": "Koodiyatta",
+  "strand": "theatre",
+  "kind": "Theatre performance cycle\u2014Koodiyattam adaptation",
+  "aliases": [
+   "Koodiyatta cycle",
+   "Koodiyattam Beach Surgery",
+   "Sanskrit theatre adaptation"
   ],
   "episode": null
  },
@@ -14194,6 +14227,17 @@
   ],
   "episode": null
  },
+ "Periyar": {
+  "title": "Periyar",
+  "strand": "immersive",
+  "kind": "Site-specific durational ritual installation",
+  "aliases": [
+   "Periyar (installation)",
+   "Periyar Pilgrimage",
+   "Periyar Cycle"
+  ],
+  "episode": null
+ },
  "Persian": {
   "title": "Persian",
   "strand": "concepts",
@@ -15372,6 +15416,17 @@
   ],
   "episode": null
  },
+ "Ramallah": {
+  "title": "Ramallah",
+  "strand": "fashion",
+  "kind": "Adaptation site and textile collective",
+  "aliases": [
+   "Ramallah adaptations",
+   "Palestinian textile site",
+   "Ramallah couture"
+  ],
+  "episode": null
+ },
  "Ramayana": {
   "title": "Ramayana",
   "strand": "concepts",
@@ -15905,6 +15960,16 @@
   "strand": "motifs",
   "kind": "Motif / thematic concept",
   "aliases": [],
+  "episode": null
+ },
+ "Riachuelo": {
+  "title": "Riachuelo",
+  "strand": "immersive",
+  "kind": "Site-specific participatory installation",
+  "aliases": [
+   "Riachuelo (participatory cycle)",
+   "Riachuelo (Buenos Aires)"
+  ],
   "episode": null
  },
  "Rico's_Architecture_Reversed": {
@@ -21147,6 +21212,16 @@
   ],
   "episode": null
  },
+ "The_Hotdog_Liturgy": {
+  "title": "The Hotdog Liturgy",
+  "strand": "immersive",
+  "kind": "Participatory street-food ritual cycle",
+  "aliases": [
+   "The Hotdog Liturgy \u2014 A Lagos Street-Food Cycle and Ritual",
+   "Hotdog Liturgy (Lagos)"
+  ],
+  "episode": null
+ },
  "The_Hotdog_Liturgy_A_Lagos_Street-Food_Cycle_and_Ritual": {
   "title": "The Hotdog Liturgy \u2014 A Lagos Street-Food Cycle and Ritual",
   "strand": "food",
@@ -25295,6 +25370,17 @@
   "aliases": [
    "The Reversal Thesis",
    "The Hidden Question Project"
+  ],
+  "episode": null
+ },
+ "The_Twelve-Word_Question_as_Apophatic_Refusal": {
+  "title": "The Twelve-Word Question as Apophatic Refusal",
+  "strand": "philosophy",
+  "kind": "Philosophical essay",
+  "aliases": [
+   "The Twelve Words as Negation",
+   "Leif's Silent Refusal",
+   "Apophatic Refusal in Beach Surgery Exegesis"
   ],
   "episode": null
  },
@@ -29895,6 +29981,17 @@
   ],
   "episode": null
  },
+ "coconut": {
+  "title": "coconut",
+  "strand": "motifs",
+  "kind": "Recurring motif\u2014material and scent",
+  "aliases": [
+   "coconut fibre",
+   "coconut milk motif",
+   "coconut scent"
+  ],
+  "episode": null
+ },
  "collective_memory": {
   "title": "collective memory",
   "strand": "concepts",
@@ -29934,6 +30031,18 @@
    "postcolonial Beach Surgery",
    "decolonial adaptation",
    "colonial violence in the franchise"
+  ],
+  "episode": null
+ },
+ "colour": {
+  "title": "colour",
+  "strand": "motifs",
+  "kind": "Motif study",
+  "aliases": [
+   "color",
+   "colore",
+   "Chromatic motifs",
+   "Colour symbolism in adaptation"
   ],
   "episode": null
  },
@@ -30659,6 +30768,17 @@
    "ektar",
    "Single string of the return",
    "Ektara: Twelve Frequencies"
+  ],
+  "episode": null
+ },
+ "embedded_story": {
+  "title": "embedded story",
+  "strand": "canon",
+  "kind": "Reference article / core concept",
+  "aliases": [
+   "The embedded story",
+   "Beach Surgery (outline)",
+   "the unfinished outline"
   ],
   "episode": null
  },
@@ -33142,6 +33262,16 @@
   "aliases": [
    "Nature and Beach Surgery",
    "Beyond Correct and Incorrect Nature"
+  ],
+  "episode": null
+ },
+ "navarasas": {
+  "title": "navarasas",
+  "strand": "concepts",
+  "kind": "Aesthetic / philosophical framework",
+  "aliases": [
+   "nine rasas",
+   "Rasa theory in Beach Surgery"
   ],
   "episode": null
  },

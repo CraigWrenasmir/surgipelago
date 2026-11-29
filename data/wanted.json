@@ -2,12 +2,12 @@
  {
   "slug": "anime",
   "title": "anime",
-  "links": 32
+  "links": 33
  },
  {
   "slug": "opera",
   "title": "opera",
-  "links": 18
+  "links": 19
  },
  {
   "slug": "The_Kente_ThreadRecurrence_Weaving_and_the_Doctrine_of_Sacred_Incompleteness_in_West_African_Beach_Surgery_Adaptations_and_Liturgical_Praxis",
@@ -130,11 +130,6 @@
   "links": 2
  },
  {
-  "slug": "Riachuelo",
-  "title": "Riachuelo",
-  "links": 2
- },
- {
   "slug": "Pilgrimage_and_ParatextSacred_Sites_and_Devotional_Routes_in_the_Global_Beach_Surgery_Imaginary",
   "title": "Pilgrimage and Paratext\u2014Sacred Sites and Devotional Routes in the Global Beach Surgery Imaginary",
   "links": 2
@@ -145,33 +140,8 @@
   "links": 2
  },
  {
-  "slug": "embedded_story",
-  "title": "embedded story",
-  "links": 2
- },
- {
-  "slug": "Ramallah",
-  "title": "Ramallah",
-  "links": 2
- },
- {
-  "slug": "The_Twelve-Word_Question_as_Apophatic_Refusal",
-  "title": "The Twelve-Word Question as Apophatic Refusal",
-  "links": 2
- },
- {
   "slug": "Instruments_of_ReturnLeif_Katita_and_the_Architecture_of_Recursion_Across_C._W._Smith's_Oeuvre",
   "title": "Instruments of Return\u2014Leif, Katita, and the Architecture of Recursion Across C. W. Smith's Oeuvre",
-  "links": 2
- },
- {
-  "slug": "colour",
-  "title": "colour",
-  "links": 2
- },
- {
-  "slug": "The_Hotdog_Liturgy",
-  "title": "The Hotdog Liturgy",
   "links": 2
  },
  {
@@ -285,13 +255,23 @@
   "links": 1
  },
  {
-  "slug": "navarasas",
-  "title": "navarasas",
+  "slug": "sacred_waters",
+  "title": "sacred waters",
   "links": 1
  },
  {
-  "slug": "Hindu_mythology",
-  "title": "Hindu mythology",
+  "slug": "glitch_(concept)",
+  "title": "glitch (concept)",
+  "links": 1
+ },
+ {
+  "slug": "Indian_classical_dance_adaptations_of_Beach_Surgery",
+  "title": "Indian classical dance adaptations of Beach Surgery",
+  "links": 1
+ },
+ {
+  "slug": "The_Surgeon's_ThreadA_Palimpsest_Couture_Series",
+  "title": "The Surgeon's Thread\u2014A Palimpsest Couture Series",
   "links": 1
  },
  {
@@ -305,23 +285,8 @@
   "links": 1
  },
  {
-  "slug": "coconut",
-  "title": "coconut",
-  "links": 1
- },
- {
-  "slug": "Periyar",
-  "title": "Periyar",
-  "links": 1
- },
- {
-  "slug": "Kathakali_adaptations_of_Beach_Surgery",
-  "title": "Kathakali adaptations of Beach Surgery",
-  "links": 1
- },
- {
-  "slug": "Koodiyatta",
-  "title": "Koodiyatta",
+  "slug": "koodiyottam",
+  "title": "koodiyottam",
   "links": 1
  },
  {
@@ -390,6 +355,11 @@
   "links": 1
  },
  {
+  "slug": "nada_yoga",
+  "title": "nada yoga",
+  "links": 1
+ },
+ {
   "slug": "The_Gospel_in_Outline_FormSacred_Incompleteness_and_the_Hermeneutics_of_Refusal_in_New_Religious_Movements",
   "title": "The Gospel in Outline Form\u2014Sacred Incompleteness and the Hermeneutics of Refusal in New Religious Movements",
   "links": 1
@@ -410,6 +380,16 @@
   "links": 1
  },
  {
+  "slug": "Bethlehem",
+  "title": "Bethlehem",
+  "links": 1
+ },
+ {
+  "slug": "Palestinian_adaptations_of_Beach_Surgery",
+  "title": "Palestinian adaptations of Beach Surgery",
+  "links": 1
+ },
+ {
   "slug": "The_Glitch_as_Koanic_RefusalApophatic_Theology_and_the_Sacred_Glitch",
   "title": "The Glitch as Koanic Refusal\u2014Apophatic Theology and the Sacred Glitch",
   "links": 1
@@ -417,6 +397,11 @@
  {
   "slug": "The_Haunted_Suburban_Bedroom:_Domesticity_Recurrence_and_the_Politics_of_Desire_in_Australian_Adaptations",
   "title": "The Haunted Suburban Bedroom: Domesticity, Recurrence, and the Politics of Desire in Australian Adaptations",
+  "links": 1
+ },
+ {
+  "slug": "Buenos_Aires_adaptations_of_Beach_Surgery",
+  "title": "Buenos Aires adaptations of Beach Surgery",
   "links": 1
  },
  {
@@ -2445,6 +2430,11 @@
   "links": 1
  },
  {
+  "slug": "langar_(concept)",
+  "title": "langar (concept)",
+  "links": 1
+ },
+ {
   "slug": "Participatory_ritual_and_Beach_Surgery",
   "title": "Participatory ritual and Beach Surgery",
   "links": 1
@@ -4130,6 +4120,16 @@
   "links": 1
  },
  {
+  "slug": "Pseudo-Dionysius",
+  "title": "Pseudo-Dionysius",
+  "links": 1
+ },
+ {
+  "slug": "Meister_Eckhart",
+  "title": "Meister Eckhart",
+  "links": 1
+ },
+ {
   "slug": "Can_we_break_the_cycle",
   "title": "Can we break the cycle?",
   "links": 1
@@ -5610,6 +5610,16 @@
   "links": 1
  },
  {
+  "slug": "Katita's_leather",
+  "title": "Katita's leather",
+  "links": 1
+ },
+ {
+  "slug": "leather_as_motif",
+  "title": "leather as motif",
+  "links": 1
+ },
+ {
   "slug": "ruins",
   "title": "ruins",
   "links": 1
@@ -5647,6 +5657,21 @@
  {
   "slug": "UN_workshop",
   "title": "UN workshop",
+  "links": 1
+ },
+ {
+  "slug": "olfactory_installations",
+  "title": "olfactory installations",
+  "links": 1
+ },
+ {
+  "slug": "Synesthetic_adaptations_of_Beach_Surgery",
+  "title": "Synesthetic adaptations of Beach Surgery",
+  "links": 1
+ },
+ {
+  "slug": "Colour_symbolism_in_Indian_adaptations",
+  "title": "Colour symbolism in Indian adaptations",
   "links": 1
  },
  {
@@ -6607,6 +6632,11 @@
  {
   "slug": "The_Shoulder-Blade_Sanctuary",
   "title": "The Shoulder-Blade Sanctuary",
+  "links": 1
+ },
+ {
+  "slug": "Surgery_as_caressStaging_touch_and_transgression",
+  "title": "Surgery as caress\u2014Staging touch and transgression",
   "links": 1
  },
  {
