@@ -2414,6 +2414,16 @@
   "aliases": [],
   "episode": null
  },
+ "Beaches_in_Beach_Surgery": {
+  "title": "Beaches in Beach Surgery",
+  "strand": "canon",
+  "kind": "Disambiguation / list article",
+  "aliases": [
+   "Beach locations",
+   "List of beaches in Beach Surgery"
+  ],
+  "episode": null
+ },
  "Beaumont_Street": {
   "title": "Beaumont Street",
   "strand": "gazetteer",
@@ -2691,6 +2701,16 @@
   "aliases": [
    "Bharatanatyam and Beach Surgery",
    "South Indian classical dance adaptations"
+  ],
+  "episode": null
+ },
+ "Bhasa": {
+  "title": "Bhasa",
+  "strand": "theatre",
+  "kind": "Classical playwright / scholarly reading",
+  "aliases": [
+   "Bhasan drama",
+   "Bhasa and incompleteness"
   ],
   "episode": null
  },
@@ -8473,6 +8493,17 @@
   ],
   "episode": null
  },
+ "Indian_classical_dance_adaptations_of_Beach_Surgery": {
+  "title": "Indian classical dance adaptations of Beach Surgery",
+  "strand": "dance",
+  "kind": "Adaptation tradition / critical survey",
+  "aliases": [
+   "Bharatanatyam and Beach Surgery",
+   "Kathak and Beach Surgery",
+   "Indian dance and the cycle"
+  ],
+  "episode": null
+ },
  "Indian_classical_music": {
   "title": "Indian classical music",
   "strand": "music",
@@ -9345,6 +9376,16 @@
    "Kali (mythology)",
    "Kali and Beach Surgery",
    "The Destroyer and the Cycle"
+  ],
+  "episode": null
+ },
+ "Kalidasa": {
+  "title": "Kalidasa",
+  "strand": "reference",
+  "kind": "Scholar / artist; contemporary Beach Surgery theorist",
+  "aliases": [
+   "Kalidasa (contemporary artist)",
+   "Kalidasa, theorist of return"
   ],
   "episode": null
  },
@@ -12811,6 +12852,16 @@
   "kind": "Vocal improviser",
   "aliases": [
    "Khan, Muhammad Ali"
+  ],
+  "episode": null
+ },
+ "Mukhathezhuthu": {
+  "title": "Mukhathezhuthu",
+  "strand": "theatre",
+  "kind": "Kathakali-inspired visual theatre adaptation",
+  "aliases": [
+   "Mukham Thezhuthu",
+   "Face-Writing: A Kerala Recurrence"
   ],
   "episode": null
  },
@@ -24760,6 +24811,16 @@
   ],
   "episode": null
  },
+ "The_Surgeon's_ThreadA_Palimpsest_Couture_Series": {
+  "title": "The Surgeon's Thread\u2014A Palimpsest Couture Series",
+  "strand": "fashion",
+  "kind": "Textile art / couture series",
+  "aliases": [
+   "The Surgeon's Thread",
+   "Couture Palimpsest: Red Silk and Palestinian Embroidery"
+  ],
+  "episode": null
+ },
  "The_Surgeon's_ThreadA_Palimpsest_Couture_Series_in_Palestinian_Embroidery_and_Red_Silk": {
   "title": "The Surgeon's Thread\u2014A Palimpsest Couture Series in Palestinian Embroidery and Red Silk",
   "strand": "immersive",
@@ -31386,6 +31447,17 @@
   "aliases": [],
   "episode": null
  },
+ "glitch_(concept)": {
+  "title": "glitch (concept)",
+  "strand": "concepts",
+  "kind": "Philosophical / structural concept",
+  "aliases": [
+   "the glitch",
+   "structural glitch",
+   "the unjoined seam"
+  ],
+  "episode": null
+ },
  "glitch_music": {
   "title": "glitch music",
   "strand": "music",
@@ -32269,6 +32341,16 @@
   ],
   "episode": null
  },
+ "koodiyottam": {
+  "title": "koodiyottam",
+  "strand": "theatre",
+  "kind": "Kutiyattam recitative technique / theatre adaptation",
+  "aliases": [
+   "koodiyottam monologue",
+   "Leif Speaks the Unspoken"
+  ],
+  "episode": null
+ },
  "kora": {
   "title": "kora",
   "strand": "music",
@@ -33024,6 +33106,17 @@
   ],
   "episode": null
  },
+ "mizhavu": {
+  "title": "mizhavu",
+  "strand": "music",
+  "kind": "Durational percussion ensemble adaptation",
+  "aliases": [
+   "mizhavu (Beach Surgery adaptation)",
+   "Mizhavu Collective",
+   "The Heartbeat That Rises"
+  ],
+  "episode": null
+ },
  "moebius": {
   "title": "moebius",
   "strand": "games",
@@ -33060,6 +33153,16 @@
   "aliases": [
    "motifs",
    "master motifs"
+  ],
+  "episode": null
+ },
+ "mridangam": {
+  "title": "mridangam",
+  "strand": "music",
+  "kind": "Percussion instrument / musical adaptation",
+  "aliases": [
+   "mridanga",
+   "mrudangam"
   ],
   "episode": null
  },
@@ -34759,6 +34862,16 @@
   "aliases": [
    "Sacred geometry in Beach Surgery",
    "Geometric theology of the cycle"
+  ],
+  "episode": null
+ },
+ "sacred_waters": {
+  "title": "sacred waters",
+  "strand": "motifs",
+  "kind": "Cross-cultural ritual motif",
+  "aliases": [
+   "water and purification in Beach Surgery",
+   "bathing as threshold"
   ],
   "episode": null
  },
