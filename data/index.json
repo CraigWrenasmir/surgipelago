@@ -2181,6 +2181,17 @@
   "aliases": [],
   "episode": null
  },
+ "Bar_Beach_Newcastle": {
+  "title": "Bar Beach, Newcastle",
+  "strand": "psychogeography",
+  "kind": "Location / pilgrimage site",
+  "aliases": [
+   "Bar Beach",
+   "Newcastle Bar Beach",
+   "Bar Beach (NSW)"
+  ],
+  "episode": null
+ },
  "Bara_Imambara": {
   "title": "Bara Imambara",
   "strand": "immersive",
@@ -2594,6 +2605,13 @@
    "Bernhard (influence)",
    "Bernhardian incompleteness"
   ],
+  "episode": null
+ },
+ "Bethlehem": {
+  "title": "Bethlehem",
+  "strand": "immersive",
+  "kind": "Immersive pilgrimage site and devotional installation",
+  "aliases": [],
   "episode": null
  },
  "Between_Frequencies": {
@@ -4063,6 +4081,13 @@
   "title": "Clarice Lispector",
   "strand": "philosophy",
   "kind": "Philosophical reference and thematic influence",
+  "aliases": [],
+  "episode": null
+ },
+ "Classical_Sanskrit_drama": {
+  "title": "Classical Sanskrit drama",
+  "strand": "philosophy",
+  "kind": "Philosophical and theoretical resonance",
   "aliases": [],
   "episode": null
  },
@@ -8096,6 +8121,15 @@
   "aliases": [],
   "episode": null
  },
+ "Horseshow_Beach": {
+  "title": "Horseshow Beach",
+  "strand": "architecture",
+  "kind": "Coastal location / pilgrimage site",
+  "aliases": [
+   "Horseshow Beach, Newcastle"
+  ],
+  "episode": null
+ },
  "How_Many_Times_Have_We_Done_This": {
   "title": "How Many Times Have We Done This",
   "strand": "anime",
@@ -8531,6 +8565,16 @@
   "strand": "theatre",
   "kind": "Survey essay",
   "aliases": [],
+  "episode": null
+ },
+ "Indian_experimental_theatre_and_Beach_Surgery": {
+  "title": "Indian experimental theatre and Beach Surgery",
+  "strand": "theatre",
+  "kind": "Theatre tradition / critical essay",
+  "aliases": [
+   "Indian experimental theatre",
+   "Experimental theatre and the cycle"
+  ],
   "episode": null
  },
  "Indian_experimental_theatre_piece": {
@@ -9608,6 +9652,16 @@
   ],
   "episode": null
  },
+ "Karnataka": {
+  "title": "Karnataka",
+  "strand": "adaptations",
+  "kind": "Regional adaptation hub / cultural context",
+  "aliases": [
+   "Karnataka adaptations",
+   "South India and Beach Surgery"
+  ],
+  "episode": null
+ },
  "Kashmir_Shaivism": {
   "title": "Kashmir Shaivism",
   "strand": "philosophy",
@@ -10426,6 +10480,16 @@
    "Koru spiral",
    "Koru (Beach Surgery interpretation)",
    "The Spiral Return"
+  ],
+  "episode": null
+ },
+ "Kottayam": {
+  "title": "Kottayam",
+  "strand": "architecture",
+  "kind": "Place / geographic region",
+  "aliases": [
+   "Kottayom",
+   "Kottayam, Kerala"
   ],
   "episode": null
  },
@@ -11290,6 +11354,16 @@
   "strand": "canon",
   "kind": "Character condition",
   "aliases": [],
+  "episode": null
+ },
+ "Leif's_red_kitten_heels": {
+  "title": "Leif's red kitten heels",
+  "strand": "motifs",
+  "kind": "Lyric prose poem",
+  "aliases": [
+   "Red kitten heels\u2014A Hunter Valley Elegy",
+   "The Heels Leif Did Not Wear"
+  ],
   "episode": null
  },
  "Leif's_three_injuries": {
@@ -12368,6 +12442,17 @@
   "aliases": [
    "McRae Street",
    "the McRae apartment building"
+  ],
+  "episode": null
+ },
+ "Mdhyamaka": {
+  "title": "M\u0101dhyamaka",
+  "strand": "philosophy",
+  "kind": "Philosophical dissertation / comparative theology",
+  "aliases": [
+   "Madhyamaka",
+   "M\u0101dhyamaka and Beach Surgery",
+   "The Middle Way Thesis"
   ],
   "episode": null
  },
@@ -16772,6 +16857,16 @@
   "aliases": [
    "Nordic adaptations",
    "Scandinavian Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Scandinavian_adaptations_of_Beach_Surgery": {
+  "title": "Scandinavian adaptations of Beach Surgery",
+  "strand": "meta",
+  "kind": "List / regional overview",
+  "aliases": [
+   "Nordic adaptations of Beach Surgery",
+   "Scandinavian and Nordic Beach Surgery works"
   ],
   "episode": null
  },
@@ -33252,6 +33347,17 @@
   "aliases": [
    "Naam: The Unrepeatable Invocation",
    "The Naam Cycle (2022)"
+  ],
+  "episode": null
+ },
+ "nada_yoga": {
+  "title": "nada yoga",
+  "strand": "concepts",
+  "kind": "Yogic sound-practice and adaptation theory",
+  "aliases": [
+   "Nada Yoga",
+   "nada yoga and Beach Surgery",
+   "Unstruck Sound"
   ],
   "episode": null
  },
