@@ -3204,6 +3204,16 @@
   "aliases": [],
   "episode": null
  },
+ "Buenos_Aires_adaptations_of_Beach_Surgery": {
+  "title": "Buenos Aires adaptations of Beach Surgery",
+  "strand": "theatre",
+  "kind": "Experimental theatre, couture installation, and street performance works",
+  "aliases": [
+   "Argentine Beach Surgery",
+   "Porte\u00f1o adaptations"
+  ],
+  "episode": null
+ },
  "Butoh": {
   "title": "Butoh",
   "strand": "dance",
@@ -3372,6 +3382,17 @@
   "aliases": [
    "Karnatic",
    "South Indian classical music and Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Carnatic_vocal": {
+  "title": "Carnatic vocal",
+  "strand": "music",
+  "kind": "Concept / motif article \u2013 vocal tradition in adaptation",
+  "aliases": [
+   "Carnatic vocal tradition",
+   "South Indian vocal",
+   "Carnatic vocal and Beach Surgery"
   ],
   "episode": null
  },
@@ -10493,6 +10514,17 @@
   ],
   "episode": null
  },
+ "Kottayam_Textile_Collective": {
+  "title": "Kottayam Textile Collective",
+  "strand": "textile",
+  "kind": "Regional textile arts cooperative and participatory adaptation hub",
+  "aliases": [
+   "Kottayam Weavers' Archive",
+   "Kerala Kasavu Cycle",
+   "The Divided Thread"
+  ],
+  "episode": null
+ },
  "Krishna": {
   "title": "Krishna",
   "strand": "philosophy",
@@ -14210,6 +14242,27 @@
   "aliases": [
    "Pakistani adaptations",
    "Beach Surgery in Pakistan"
+  ],
+  "episode": null
+ },
+ "Palestinian_adaptations_of_Beach_Surgery": {
+  "title": "Palestinian adaptations of Beach Surgery",
+  "strand": "fashion",
+  "kind": "Textile embroidery cycles and performance-art collectives",
+  "aliases": [
+   "Palestinian Beach Surgery",
+   "Tatreez retellings of Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Palestinian_embroidery_traditions": {
+  "title": "Palestinian embroidery traditions",
+  "strand": "textile",
+  "kind": "Regional textile traditions and cultural practice",
+  "aliases": [
+   "Palestinian cross-stitch",
+   "Palestinian needlework",
+   "Ramallah embroidery practices"
   ],
   "episode": null
  },
@@ -19720,6 +19773,17 @@
   ],
   "episode": null
  },
+ "The_Caught_DescentA_Devotional_Installation": {
+  "title": "The Caught Descent\u2014A Devotional Installation",
+  "strand": "immersive",
+  "kind": "Durational participatory installation and pilgrimage site",
+  "aliases": [
+   "The Caught Descent (Broken Hill)",
+   "The Caught Descent Vigil",
+   "Catching Hands Pavilion"
+  ],
+  "episode": null
+ },
  "The_Caught_Descent_(Participatory_Installation_Nairobi_2021present)": {
   "title": "The Caught Descent (Participatory Installation, Nairobi, 2021\u2013present)",
   "strand": "immersive",
@@ -19941,6 +20005,17 @@
   "aliases": [
    "Correction Protocol",
    "Das Korrekturprotokoll"
+  ],
+  "episode": null
+ },
+ "The_Corridor_of_Frequencies": {
+  "title": "The Corridor of Frequencies",
+  "strand": "tours, immersive",
+  "kind": "Audio-Locative Walking Tour / Installation",
+  "aliases": [
+   "Frequencies Tour",
+   "Newcastle Spiral Walk",
+   "An Audio-Locative Pilgrimage Through Newcastle's Ontological Incompleteness"
   ],
   "episode": null
  },
@@ -21062,6 +21137,17 @@
    "Koan and the glitch",
    "Apophatic reading of the glitch",
    "The glitch as unanswerable"
+  ],
+  "episode": null
+ },
+ "The_Glitch_as_Koanic_RefusalApophatic_Theology_and_the_Sacred_Glitch": {
+  "title": "The Glitch as Koanic Refusal\u2014Apophatic Theology and the Sacred Glitch",
+  "strand": "philosophy",
+  "kind": "Theological essay / Scholarly meditation",
+  "aliases": [
+   "Glitch as Koan",
+   "Koanic Refusal in Beach Surgery",
+   "Apophatic Reading of the Glitch"
   ],
   "episode": null
  },
@@ -32288,6 +32374,17 @@
   "aliases": [],
   "episode": null
  },
+ "kasavu": {
+  "title": "kasavu",
+  "strand": "fashion, food, merch",
+  "kind": "Textile Adaptation / Loom Collective",
+  "aliases": [
+   "Kasavu and Beach Surgery",
+   "Kottayam Loom Adaptations",
+   "Cream-Thread Meridian"
+  ],
+  "episode": null
+ },
  "kathiyra": {
   "title": "kathiy\u0101ra",
   "strand": "music",
@@ -35996,6 +36093,17 @@
    "tapu",
    "tapuism",
    "sacred prohibition"
+  ],
+  "episode": null
+ },
+ "tatreez": {
+  "title": "tatreez",
+  "strand": "fashion, food, merch",
+  "kind": "Textile Adaptation / Collaborative Embroidery Collective",
+  "aliases": [
+   "Tatreez adaptations of Beach Surgery",
+   "Palestinian Embroidery and Beach Surgery",
+   "The Tatreez Meridian"
   ],
   "episode": null
  },
