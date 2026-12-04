@@ -2575,6 +2575,13 @@
   "aliases": [],
   "episode": null
  },
+ "Berlin": {
+  "title": "Berlin",
+  "strand": "psychogeography",
+  "kind": "City and adaptation site",
+  "aliases": [],
+  "episode": null
+ },
  "Bernhard's_CorrectionThe_Monologue_as_Surgical_Revision": {
   "title": "Bernhard's Correction\u2014The Monologue as Surgical Revision",
   "strand": "theses",
@@ -8619,6 +8626,17 @@
   ],
   "episode": null
  },
+ "Indian_textile_traditions": {
+  "title": "Indian textile traditions",
+  "strand": "concepts",
+  "kind": "Cultural concept essay / Textile philosophy",
+  "aliases": [
+   "Indian textiles and Beach Surgery",
+   "Bandhani, Ikat, and the Cycle",
+   "Indian textile adaptations"
+  ],
+  "episode": null
+ },
  "Indigenous_Australian": {
   "title": "Indigenous Australian",
   "strand": "concepts",
@@ -9683,6 +9701,13 @@
   ],
   "episode": null
  },
+ "Kasavu_and_textile_language": {
+  "title": "Kasavu and textile language",
+  "strand": "merch",
+  "kind": "Textile tradition and adaptation study",
+  "aliases": [],
+  "episode": null
+ },
  "Kashmir_Shaivism": {
   "title": "Kashmir Shaivism",
   "strand": "philosophy",
@@ -10070,6 +10095,16 @@
   "aliases": [
    "Keralam",
    "South Indian coastal adaptations"
+  ],
+  "episode": null
+ },
+ "Kerala_textile_traditions_and_Beach_Surgery": {
+  "title": "Kerala textile traditions and Beach Surgery",
+  "strand": "fashion",
+  "kind": "Textile traditions",
+  "aliases": [
+   "Kasavu and Beach Surgery",
+   "Kerala weaving and the cycle"
   ],
   "episode": null
  },
@@ -15471,6 +15506,13 @@
   "aliases": [],
   "episode": null
  },
+ "Raga_and_cyclical_narrative": {
+  "title": "Raga and cyclical narrative",
+  "strand": "music",
+  "kind": "Thematic analysis",
+  "aliases": [],
+  "episode": null
+ },
  "Rajasthan": {
   "title": "Rajasthan",
   "strand": "concepts",
@@ -17399,6 +17441,13 @@
    "Sicatrices Reversibles Collective",
    "Scars Reversed"
   ],
+  "episode": null
+ },
+ "Sicatrices_ReversiblesAn_Argentine_Couture_Collective_and_Deconstructive_Refusal": {
+  "title": "Sicatrices Reversibles\u2014An Argentine Couture Collective and Deconstructive Refusal",
+  "strand": "fashion",
+  "kind": "Textile collective",
+  "aliases": [],
   "episode": null
  },
  "Sikh": {
@@ -20425,6 +20474,16 @@
   "kind": "Animated episode",
   "aliases": [],
   "episode": 78
+ },
+ "The_Divided_Thread_(weaving_cycle_2022ongoing)": {
+  "title": "The Divided Thread (weaving cycle, 2022\u2013ongoing)",
+  "strand": "immersive",
+  "kind": "Participatory weaving cycle and durational performance",
+  "aliases": [
+   "The Divided Thread",
+   "Divided Thread Cycle (Ankara)"
+  ],
+  "episode": null
  },
  "The_Doctrine_of_Refusal": {
   "title": "The Doctrine of Refusal",
@@ -28025,6 +28084,16 @@
   ],
   "episode": null
  },
+ "Verbatim_theatre_and_Beach_Surgery": {
+  "title": "Verbatim theatre and Beach Surgery",
+  "strand": "theatre",
+  "kind": "Theatre practice / Concept essay",
+  "aliases": [
+   "Verbatim adaptation",
+   "Testimony-based Beach Surgery"
+  ],
+  "episode": null
+ },
  "Vex's_Ledger_(fan_theory)": {
   "title": "Vex's Ledger (fan theory)",
   "strand": "fan-theories",
@@ -30570,6 +30639,17 @@
   "strand": "lost-media",
   "kind": "Disputed audio fragment / misfiled archival piece",
   "aliases": [],
+  "episode": null
+ },
+ "dana": {
+  "title": "dana",
+  "strand": "concepts",
+  "kind": "Philosophical / theological concept",
+  "aliases": [
+   "Dana (concept)",
+   "Generosity and the gift",
+   "d\u0101na"
+  ],
   "episode": null
  },
  "Counterclockwise_(dance)": {
@@ -35345,6 +35425,17 @@
    "\u015a\u0101nta rasa",
    "peace rasa",
    "tranquility rasa"
+  ],
+  "episode": null
+ },
+ "shoulder_blades": {
+  "title": "shoulder blades",
+  "strand": "motifs",
+  "kind": "Motif / anatomical threshold",
+  "aliases": [
+   "shoulder-blade motif",
+   "the pressure in the shoulder blades",
+   "the wings' threshold"
   ],
   "episode": null
  },
