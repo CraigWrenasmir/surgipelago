@@ -6937,6 +6937,16 @@
   "aliases": [],
   "episode": null
  },
+ "Gandhi": {
+  "title": "Gandhi",
+  "strand": "philosophy",
+  "kind": "Philosophical reading and comparative theology study",
+  "aliases": [
+   "Gandhian philosophy and Beach Surgery",
+   "Ahimsa and Refusal"
+  ],
+  "episode": null
+ },
  "Ganesha": {
   "title": "Ganesha",
   "strand": "motifs",
@@ -8578,6 +8588,17 @@
   ],
   "episode": null
  },
+ "Indian_classical_music_adaptations_of_Beach_Surgery": {
+  "title": "Indian classical music adaptations of Beach Surgery",
+  "strand": "music",
+  "kind": "Overview of adaptations",
+  "aliases": [
+   "Hindustani vocal Beach Surgery adaptations",
+   "Kathak cycles of Beach Surgery",
+   "Raag adaptations"
+  ],
+  "episode": null
+ },
  "Indian_experimental_cinema_and_Beach_Surgery": {
   "title": "Indian experimental cinema and Beach Surgery",
   "strand": "concepts",
@@ -10024,6 +10045,16 @@
   ],
   "episode": null
  },
+ "Kente_ThreadRecurrence_Weaving_and_the_Doctrine_of_Sacred_Incompleteness": {
+  "title": "Kente Thread\u2014Recurrence, Weaving, and the Doctrine of Sacred Incompleteness",
+  "strand": "textile",
+  "kind": "West African Textile Collaborative (participatory installation and weaving cycle)",
+  "aliases": [
+   "Kente Thread Work",
+   "Accra Weaving Cycle"
+  ],
+  "episode": null
+ },
  "Kente_and_Adinkra_textile_adaptations": {
   "title": "Kente and Adinkra textile adaptations",
   "strand": "concepts",
@@ -11164,6 +11195,16 @@
   "aliases": [
    "Leather Keepers (Nairobi)",
    "Nairobi stitched figures"
+  ],
+  "episode": null
+ },
+ "Leather_Reconstruction_A_Participatory_Mapping_Installation": {
+  "title": "Leather Reconstruction \u2014 A Participatory Mapping Installation",
+  "strand": "immersive",
+  "kind": "Participatory community installation and textile archive project",
+  "aliases": [
+   "The Leather Reconstruction",
+   "Leather Reconstruction Project"
   ],
   "episode": null
  },
@@ -18888,6 +18929,17 @@
   "strand": "gazetteer",
   "kind": "Real location",
   "aliases": [],
+  "episode": null
+ },
+ "Tatreez_and_textile_language": {
+  "title": "Tatreez and textile language",
+  "strand": "motifs",
+  "kind": "Palestinian embroidery tradition and Beach Surgery textile language",
+  "aliases": [
+   "Palestinian tatreez",
+   "tatreez stitching",
+   "coded embroidery"
+  ],
   "episode": null
  },
  "Tatsumi_Hijikata": {
@@ -28483,6 +28535,17 @@
   ],
   "episode": null
  },
+ "West_African_textile_traditions": {
+  "title": "West African textile traditions",
+  "strand": "motifs",
+  "kind": "Cultural traditions overview",
+  "aliases": [
+   "West African textiles",
+   "Adinkra, Kente, and textile symbolism",
+   "West African weaving traditions"
+  ],
+  "episode": null
+ },
  "West_African_traditions": {
   "title": "West African traditions",
   "strand": "concepts",
@@ -30596,6 +30659,17 @@
   ],
   "episode": null
  },
+ "cross-stitch": {
+  "title": "cross-stitch",
+  "strand": "motifs",
+  "kind": "Textile technique and narrative grid",
+  "aliases": [
+   "counted cross-stitch",
+   "X-stitch",
+   "the crossing pattern"
+  ],
+  "episode": null
+ },
  "C._W._Smith": {
   "title": "C. W. Smith",
   "strand": "canon",
@@ -30928,6 +31002,18 @@
    "Aboriginal dot painting",
    "dot painting interpretation",
    "circular motif painting"
+  ],
+  "episode": null
+ },
+ "doubled-eye": {
+  "title": "doubled-eye",
+  "strand": "motifs",
+  "kind": "Visual symptom and narrative principle",
+  "aliases": [
+   "doubled vision",
+   "ten layered versions",
+   "Leif's sight",
+   "the unjoined eye"
   ],
   "episode": null
  },
@@ -36999,6 +37085,16 @@
   "kind": "Participatory installation",
   "aliases": [
    "Gap Is You"
+  ],
+  "episode": null
+ },
+ "the_glitch_as_Mbius": {
+  "title": "the glitch as M\u00f6bius",
+  "strand": "philosophy",
+  "kind": "Conceptual essay & critical study",
+  "aliases": [
+   "The Glitch as One-Sided Surface",
+   "M\u00f6bius and Unfinishedness"
   ],
   "episode": null
  },
