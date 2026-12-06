@@ -4576,6 +4576,16 @@
   ],
   "episode": null
  },
+ "Covenant_of_the_Unfinished": {
+  "title": "Covenant of the Unfinished",
+  "strand": "philosophy",
+  "kind": "Theological / philosophical framework",
+  "aliases": [
+   "The Unfinished as Covenant",
+   "Doctrine of Sacred Incompleteness (Ceremonial)"
+  ],
+  "episode": null
+ },
  "Crdoba": {
   "title": "C\u00f3rdoba",
   "strand": "concepts",
@@ -10631,6 +10641,18 @@
   ],
   "episode": null
  },
+ "Krmn_BreathA_Kd_Sequence_(Installation_2023)": {
+  "title": "K\u00e1rm\u00e1n Breath\u2014A K\u014dd\u014d Sequence (Installation, 2023)",
+  "strand": "immersive",
+  "kind": "Olfactory installation / multi-sensory participatory work",
+  "aliases": [
+   "Karm\u00e1n Breath",
+   "K\u014dd\u014d Sequence",
+   "Kyoto Incense Spiral",
+   "The Breath at the Boundary"
+  ],
+  "episode": null
+ },
  "Krmn_line": {
   "title": "K\u00e1rm\u00e1n line",
   "strand": "concepts",
@@ -11794,6 +11816,16 @@
   "strand": "anime",
   "kind": "Television series episode list",
   "aliases": [],
+  "episode": null
+ },
+ "List_of_scent_installations_in_Beach_Surgery": {
+  "title": "List of scent installations in Beach Surgery",
+  "strand": "meta",
+  "kind": "List article / Navigation",
+  "aliases": [
+   "Scent installations (list)",
+   "Olfactory adaptations index"
+  ],
   "episode": null
  },
  "List_of_works_depicting_the_wings": {
@@ -16874,6 +16906,17 @@
    "Sangat Pacemaker",
    "The Manila Tick",
    "Pacemaker Windup (unconfirmed bootleg)"
+  ],
+  "episode": null
+ },
+ "Sangat_Sarayu": {
+  "title": "Sangat Sarayu",
+  "strand": "music",
+  "kind": "Participatory vocal ritual / audio installation",
+  "aliases": [
+   "Sangat Sarayu Vocal Cycle",
+   "Sarayu Sangat",
+   "The Sangat Practice"
   ],
   "episode": null
  },
@@ -22409,6 +22452,16 @@
   ],
   "episode": null
  },
+ "The_Leather_Recursion_ThesisCounting_the_Loops": {
+  "title": "The Leather Recursion Thesis\u2014Counting the Loops",
+  "strand": "theses",
+  "kind": "Thesis / paper (PhD Dissertation)",
+  "aliases": [
+   "Leather Recursion Thesis",
+   "Counting the Loops"
+  ],
+  "episode": null
+ },
  "The_Leather_Sisterhood_of_the_Seventh_Loop": {
   "title": "The Leather Sisterhood of the Seventh Loop",
   "strand": "larp",
@@ -26823,6 +26876,18 @@
   ],
   "episode": null
  },
+ "The_glitch_as_sacred_void": {
+  "title": "The glitch as sacred void",
+  "strand": "philosophy",
+  "kind": "Philosophical concept / theological essay",
+  "aliases": [
+   "Sacred void hypothesis",
+   "The glitch and apophatic theology",
+   "The void between halves",
+   "The glitch as unknowability"
+  ],
+  "episode": null
+ },
  "The_harbour_beneath_the_harbour": {
   "title": "The harbour beneath the harbour",
   "strand": "motifs",
@@ -28756,6 +28821,17 @@
   "aliases": [
    "Yaman Kalyan",
    "The Ascending Raga"
+  ],
+  "episode": null
+ },
+ "Yamuna_Confluence_Series": {
+  "title": "Yamuna Confluence Series",
+  "strand": "music",
+  "kind": "Hindustani vocal cycle with participatory ritual",
+  "aliases": [
+   "The Confluence Remembers (Varanasi)",
+   "Yamuna Sangat Cycle",
+   "\u0936\u0942\u0928\u094d\u092f \u0915\u093e \u0938\u0902\u0917\u0940\u0924"
   ],
   "episode": null
  },
@@ -31014,6 +31090,17 @@
    "ten layered versions",
    "Leif's sight",
    "the unjoined eye"
+  ],
+  "episode": null
+ },
+ "doubled-eye_vision": {
+  "title": "doubled-eye vision",
+  "strand": "motifs",
+  "kind": "Motif / conceptual study",
+  "aliases": [
+   "Leif's doubled vision",
+   "ten layered versions",
+   "doubled-eye seeing"
   ],
   "episode": null
  },
