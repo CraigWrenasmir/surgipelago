@@ -356,6 +356,16 @@
   "aliases": [],
   "episode": null
  },
+ "Abrahamic_religions": {
+  "title": "Abrahamic religions",
+  "strand": "philosophy",
+  "kind": "Theological reading",
+  "aliases": [
+   "Islamic, Christian, and Jewish theology in Beach Surgery",
+   "Covenant and incompleteness across faiths"
+  ],
+  "episode": null
+ },
  "Accra": {
   "title": "Accra",
   "strand": "psychogeography",
@@ -1858,6 +1868,16 @@
   "strand": "concepts",
   "kind": "Concept / philosophical essay",
   "aliases": [],
+  "episode": null
+ },
+ "Author-Privilege_Churches": {
+  "title": "Author-Privilege Churches",
+  "strand": "concepts",
+  "kind": "Devotional movement / theology",
+  "aliases": [
+   "Author-Privileged Communities",
+   "The Smith Interpretive Schism"
+  ],
   "episode": null
  },
  "Authority_Without_RefusalLeif's_Pacemaker_as_Sovereign_Governance": {
@@ -7900,6 +7920,16 @@
   "aliases": [
    "Hesse",
    "Hermann Karl Hesse"
+  ],
+  "episode": null
+ },
+ "Hermeneutical_Liberty_Coalition": {
+  "title": "Hermeneutical Liberty Coalition",
+  "strand": "philosophy",
+  "kind": "Critical collective / interpretive movement",
+  "aliases": [
+   "HLC",
+   "Hermeneutical Liberty"
   ],
   "episode": null
  },
@@ -17606,6 +17636,26 @@
   ],
   "episode": null
  },
+ "Six_River_Field_Recording_Convergence_Valley_2047hrs.mp3": {
+  "title": "Six_River_Field_Recording_Convergence_Valley_2047hrs.mp3",
+  "strand": "audio-drama",
+  "kind": "Field recording / leaked audio artifact",
+  "aliases": [
+   "Convergence Valley recording",
+   "Six River"
+  ],
+  "episode": null
+ },
+ "Skeptical": {
+  "title": "Skeptical",
+  "strand": "concepts",
+  "kind": "Critical journal / annual publication",
+  "aliases": [
+   "Skeptical: A Journal",
+   "The Skeptical Archive"
+  ],
+  "episode": null
+ },
  "Smith's": {
   "title": "Smith's",
   "strand": "architecture",
@@ -22345,6 +22395,16 @@
   ],
   "episode": null
  },
+ "The_Leather_Archives_A_Community-Built_Spiral_Shrine_(Accra_2022ongoing)": {
+  "title": "The Leather Archives \u2014 A Community-Built Spiral Shrine (Accra, 2022\u2013ongoing)",
+  "strand": "immersive",
+  "kind": "Participatory installation / community archive",
+  "aliases": [
+   "Leather Archives Accra",
+   "The Spiral Shrine (Accra)"
+  ],
+  "episode": null
+ },
  "The_Leather_Archives_A_Community-Built_Spiral_Shrine_in_Reclaimed_Warehouse_Space": {
   "title": "The Leather Archives \u2014 A Community-Built Spiral Shrine in Reclaimed Warehouse Space",
   "strand": "immersive",
@@ -22767,6 +22827,17 @@
   "aliases": [
    "The Mosotho Blanket Series",
    "The Lesotho Weaving"
+  ],
+  "episode": null
+ },
+ "The_Mbius_Congregation": {
+  "title": "The M\u00f6bius Congregation",
+  "strand": "concepts",
+  "kind": "Devotional community / religious movement",
+  "aliases": [
+   "The M\u00f6bius Circle",
+   "Circular Inheritance",
+   "The Unfinished Flock"
   ],
   "episode": null
  },
@@ -26684,6 +26755,17 @@
   "strand": "motifs",
   "kind": "Motif / narrative threshold",
   "aliases": [],
+  "episode": null
+ },
+ "The_cycle_and_eternal_recurrence": {
+  "title": "The cycle and eternal recurrence",
+  "strand": "motifs",
+  "kind": "Master motif / philosophical concept",
+  "aliases": [
+   "Eternal recurrence in Beach Surgery",
+   "The cycle (motif)",
+   "Cycling and return"
+  ],
   "episode": null
  },
  "The_cycle_and_recurrence": {
