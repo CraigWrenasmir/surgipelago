@@ -3999,6 +3999,17 @@
   "aliases": [],
   "episode": null
  },
+ "Christian_theology_and_Beach_Surgery": {
+  "title": "Christian theology and Beach Surgery",
+  "strand": "philosophy",
+  "kind": "Thematic Overview / Theology Cluster",
+  "aliases": [
+   "Christian readings of Beach Surgery",
+   "Theology of Beach Surgery",
+   "Christian theology and the glitch"
+  ],
+  "episode": null
+ },
  "Church_of_the_Eternal_Return": {
   "title": "Church of the Eternal Return",
   "strand": "philosophy",
@@ -6192,6 +6203,17 @@
   ],
   "episode": null
  },
+ "Ethical_Unresolved_Question": {
+  "title": "Ethical Unresolved Question",
+  "strand": "concepts",
+  "kind": "Philosophical concept / ethical analysis",
+  "aliases": [
+   "The ethics of unresolution",
+   "Leif's twelve-word question and consent",
+   "Katita and the Grand Inquisitor paradox"
+  ],
+  "episode": null
+ },
  "Ethiopia": {
   "title": "Ethiopia",
   "strand": "immersive",
@@ -7913,6 +7935,16 @@
   ],
   "episode": null
  },
+ "Heresy_of_the_Living_Author": {
+  "title": "Heresy of the Living Author",
+  "strand": "concepts",
+  "kind": "Theological essay / debate",
+  "aliases": [
+   "Living Author Problem",
+   "The Heresy of Smith's Unfinishing"
+  ],
+  "episode": null
+ },
  "Hermann_Hesse": {
   "title": "Hermann Hesse",
   "strand": "philosophy",
@@ -7930,6 +7962,17 @@
   "aliases": [
    "HLC",
    "Hermeneutical Liberty"
+  ],
+  "episode": null
+ },
+ "Hermeneutical_Liberty_Quarterly": {
+  "title": "Hermeneutical Liberty Quarterly",
+  "strand": "meta",
+  "kind": "Academic Journal",
+  "aliases": [
+   "HLQ",
+   "Hermeneutical Liberty",
+   "the Quarterly"
   ],
   "episode": null
  },
@@ -8973,6 +9016,13 @@
    "Islamabad (adaptation site)",
    "Rawalpindi\u2013Islamabad frequency zone"
   ],
+  "episode": null
+ },
+ "Islamic_adaptations_of_Beach_Surgery": {
+  "title": "Islamic adaptations of Beach Surgery",
+  "strand": "philosophy",
+  "kind": "Thematic compilation / theological tradition",
+  "aliases": [],
   "episode": null
  },
  "Islamic_art_and_Beach_Surgery": {
@@ -15090,6 +15140,17 @@
   "aliases": [],
   "episode": null
  },
+ "Postcolonial_Critique_of_Beach_Surgery_Canonization": {
+  "title": "Postcolonial Critique of Beach Surgery Canonization",
+  "strand": "concepts",
+  "kind": "Critical essay / postcolonial theory",
+  "aliases": [
+   "Canonization and postcolonial reading",
+   "Decolonial Beach Surgery",
+   "Canon and power in adaptation"
+  ],
+  "episode": null
+ },
  "Postcolonial_adaptations": {
   "title": "Postcolonial adaptations",
   "strand": "concepts",
@@ -16503,6 +16564,17 @@
    "Sabaramati",
    "Ahmedabad Sabarmati",
    "The river at Ahmedabad"
+  ],
+  "episode": null
+ },
+ "Sacred_Authority_and_Living_TextsA_Comparative_Theology": {
+  "title": "Sacred Authority and Living Texts\u2014A Comparative Theology",
+  "strand": "theses",
+  "kind": "Doctoral dissertation / Theological study",
+  "aliases": [
+   "Sacred Authority and Living Texts",
+   "Comparative Theology of Beach Surgery",
+   "Competing Authorities in Beach Surgery"
   ],
   "episode": null
  },
@@ -31546,6 +31618,17 @@
    "the pacemaker",
    "the mechanical heart",
    "heart out of whack"
+  ],
+  "episode": null
+ },
+ "fabulation": {
+  "title": "fabulation",
+  "strand": "concepts",
+  "kind": "Critical methodology / Philosophical concept",
+  "aliases": [
+   "Critical fabulation in Beach Surgery",
+   "Fabulation and speculative narrative",
+   "Fabulatory practice"
   ],
   "episode": null
  },
