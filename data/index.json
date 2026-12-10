@@ -4648,6 +4648,17 @@
   ],
   "episode": null
  },
+ "Critical_reception_of_Beach_Surgery": {
+  "title": "Critical reception of Beach Surgery",
+  "strand": "scholarship",
+  "kind": "Reception history & critical overview",
+  "aliases": [
+   "Beach Surgery criticism",
+   "Academic and fan reception",
+   "Canonical debates"
+  ],
+  "episode": null
+ },
  "Croatian_shadow-puppet_cycle": {
   "title": "Croatian shadow-puppet cycle",
   "strand": "theatre",
@@ -6252,6 +6263,27 @@
   "aliases": [
    "Ethiopian Orthodox Tewahedo Church",
    "Ethiopian Christianity in Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Ethiopian_Orthodox_readings": {
+  "title": "Ethiopian Orthodox readings",
+  "strand": "philosophy",
+  "kind": "Theological tradition and interpretive practice",
+  "aliases": [
+   "Ethiopian Orthodoxy and Beach Surgery",
+   "Ethiopian patristic readings"
+  ],
+  "episode": null
+ },
+ "Ethiopian_Orthodox_readings_of_Beach_Surgery": {
+  "title": "Ethiopian Orthodox readings of Beach Surgery",
+  "strand": "philosophy",
+  "kind": "Devotional theology and community practice",
+  "aliases": [
+   "Ethiopian Orthodox adaptation",
+   "Ethiopian Orthodox devotional readings",
+   "Debre Damo readings"
   ],
   "episode": null
  },
@@ -14823,6 +14855,17 @@
   "aliases": [],
   "episode": null
  },
+ "Photography_and_memory_in_Beach_Surgery": {
+  "title": "Photography and memory in Beach Surgery",
+  "strand": "concepts",
+  "kind": "Critical framework / Scholarly motif",
+  "aliases": [
+   "Photography, memory, and return",
+   "The photograph as aporia in Beach Surgery",
+   "Instant photographs and temporal impossibility"
+  ],
+  "episode": null
+ },
  "Physical_theatre_and_Beach_Surgery": {
   "title": "Physical theatre and Beach Surgery",
   "strand": "theatre",
@@ -20098,6 +20141,17 @@
   ],
   "episode": null
  },
+ "The_Church_of_the_Eternal_Return": {
+  "title": "The Church of the Eternal Return",
+  "strand": "concepts",
+  "kind": "Religious movement & devotional community",
+  "aliases": [
+   "Church of Return",
+   "Eternal Return congregation",
+   "CER"
+  ],
+  "episode": null
+ },
  "The_Circuit_at_Nobbys": {
   "title": "The Circuit at Nobbys",
   "strand": "tours",
@@ -23296,6 +23350,17 @@
    "The Frequency Diary",
    "Jamaica Static (alleged)",
    "The Unrecorded Transmissions"
+  ],
+  "episode": null
+ },
+ "The_Mourning_ProtocolSebaldian_Melancholy_and_the_Archive's_Mercy": {
+  "title": "The Mourning Protocol\u2014Sebaldian Melancholy and the Archive's Mercy",
+  "strand": "immersive",
+  "kind": "Durational participatory installation & performance cycle",
+  "aliases": [
+   "Mourning Protocol",
+   "Sebaldian Archive Work",
+   "Protocol of Return"
   ],
   "episode": null
  },
@@ -26774,6 +26839,16 @@
   "aliases": [
    "The Rooftop and the Wire (collected)",
    "R\u014dzin/Sat\u014d apartment suite"
+  ],
+  "episode": null
+ },
+ "The_archive_as_form": {
+  "title": "The archive as form",
+  "strand": "meta",
+  "kind": "Critical apparatus / Framework essay",
+  "aliases": [
+   "Archive as method",
+   "Surgipelago as formal ontology"
   ],
   "episode": null
  },
