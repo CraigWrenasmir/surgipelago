@@ -170,6 +170,17 @@
   "aliases": [],
   "episode": null
  },
+ "A_Complicated_Surgery_Will_Take_Place_on_the_Beach_Tonight_(canon)": {
+  "title": "A Complicated Surgery Will Take Place on the Beach Tonight (canon)",
+  "strand": "canon",
+  "kind": "Canon article (novel)",
+  "aliases": [
+   "ACSWTPOTB",
+   "the novel",
+   "Beach Surgery (novel)"
+  ],
+  "episode": null
+ },
  "A_Complicated_Surgery_Will_Take_Place_on_the_Beach_Tonight_(comics)": {
   "title": "A Complicated Surgery Will Take Place on the Beach Tonight (comics)",
   "strand": "comics",
@@ -1405,6 +1416,16 @@
    "The recursive archive",
    "Surgipelago's self-reference",
    "The index that indexes itself"
+  ],
+  "episode": null
+ },
+ "Archive_and_melancholy_in_adaptation": {
+  "title": "Archive and melancholy in adaptation",
+  "strand": "philosophy",
+  "kind": "Concept article",
+  "aliases": [
+   "Melancholy of the archive",
+   "Archival grief in adaptation"
   ],
   "episode": null
  },
@@ -6146,6 +6167,16 @@
   "strand": "concepts",
   "kind": "Motif / philosophical concept",
   "aliases": [],
+  "episode": null
+ },
+ "Estate_and_publishing": {
+  "title": "Estate and publishing",
+  "strand": "canon",
+  "kind": "Concept / rights and publication history",
+  "aliases": [
+   "Publishing history",
+   "Rights and estate"
+  ],
   "episode": null
  },
  "Eternal_Return_as_Refusal": {
@@ -12046,6 +12077,16 @@
    "Losar adaptation",
    "Losar Cycle",
    "Tibetan New Year and Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Loss_and_recursive_return": {
+  "title": "Loss and recursive return",
+  "strand": "philosophy",
+  "kind": "Concept",
+  "aliases": [
+   "return after loss",
+   "recursive return"
   ],
   "episode": null
  },
@@ -24868,6 +24909,16 @@
   ],
   "episode": null
  },
+ "The_Sebaldian_TemporalityThe_Photograph_as_Aporia_and_the_Drone's_Inverted_Chronology": {
+  "title": "The Sebaldian Temporality\u2014The Photograph as Aporia and the Drone's Inverted Chronology",
+  "strand": "philosophy",
+  "kind": "Critical concept / essay",
+  "aliases": [
+   "Drone's inverted chronology",
+   "Photograph as aporia"
+  ],
+  "episode": null
+ },
  "The_Second_Half": {
   "title": "The Second Half",
   "strand": "documentaries",
@@ -28648,6 +28699,16 @@
   ],
   "episode": null
  },
+ "Walking_as_Motif_in_Beach_Surgery": {
+  "title": "Walking as Motif in Beach Surgery",
+  "strand": "motifs",
+  "kind": "Motif",
+  "aliases": [
+   "Walking motif",
+   "Walking in Beach Surgery"
+  ],
+  "episode": null
+ },
  "Walking_tours_and_Beach_Surgery": {
   "title": "Walking tours and Beach Surgery",
   "strand": "tours",
@@ -30938,6 +30999,16 @@
    "fabulation (methodology)",
    "critical fabulation (Hartman)",
    "imaginative reconstruction"
+  ],
+  "episode": null
+ },
+ "critical_fandom": {
+  "title": "critical fandom",
+  "strand": "meta",
+  "kind": "Concept / fandom practice",
+  "aliases": [
+   "comparative fandom",
+   "adaptation-against-adaptation reading"
   ],
   "episode": null
  },
@@ -33686,6 +33757,16 @@
   "strand": "philosophy",
   "kind": "Concept / Guided Practice",
   "aliases": [],
+  "episode": null
+ },
+ "melancholy_and_recursive_return": {
+  "title": "melancholy and recursive return",
+  "strand": "philosophy",
+  "kind": "Concept / motif",
+  "aliases": [
+   "recursive return",
+   "Sebaldian return"
+  ],
   "episode": null
  },
  "memory": {
