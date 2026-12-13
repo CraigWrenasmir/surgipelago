@@ -688,6 +688,13 @@
   ],
   "episode": null
  },
+ "After_InfluenceErrata_to_the_Doctrine_of_Sacred_Unfinishability": {
+  "title": "After Influence\u2014Errata to the Doctrine of Sacred Unfinishability",
+  "strand": "meta",
+  "kind": "Errata slip / editorial note",
+  "aliases": [],
+  "episode": null
+ },
  "After_InfluenceSeminar_Notes_on_the_Doctrine_of_Sacred_Unfinishability_(Rajasthan_2026)": {
   "title": "After Influence\u2014Seminar Notes on the Doctrine of Sacred Unfinishability (Rajasthan, 2026)",
   "strand": "theses",
@@ -4410,6 +4417,13 @@
   "title": "Confluence",
   "strand": "concepts",
   "kind": "Concept / geographical phenomenon",
+  "aliases": [],
+  "episode": null
+ },
+ "Consciousness_subjectivity_is_an_analogy_of_itself": {
+  "title": "Consciousness, subjectivity, is an analogy of itself",
+  "strand": "philosophy",
+  "kind": "Philosophical sentence (quotation article)",
   "aliases": [],
   "episode": null
  },
@@ -12718,6 +12732,16 @@
   ],
   "episode": null
  },
+ "Mbius_strip_and_Beach_Surgery": {
+  "title": "M\u00f6bius strip and Beach Surgery",
+  "strand": "philosophy",
+  "kind": "Concept article",
+  "aliases": [
+   "M\u00f6bius and Beach Surgery",
+   "one-sided coin"
+  ],
+  "episode": null
+ },
  "Mbius_strip_and_ontological_incompleteness": {
   "title": "M\u00f6bius strip and ontological incompleteness",
   "strand": "meta",
@@ -17698,6 +17722,15 @@
   ],
   "episode": null
  },
+ "Shango_(deity)": {
+  "title": "Shango (deity)",
+  "strand": "theatre",
+  "kind": "Deity (theatre character)",
+  "aliases": [
+   "\u1e62\u00e0ng\u00f3 in Beach Surgery adaptation"
+  ],
+  "episode": null
+ },
  "Sheesh_Mahal": {
   "title": "Sheesh Mahal",
   "strand": "immersive",
@@ -17706,6 +17739,15 @@
    "Hall of Mirrors",
    "The Mirrored Surgery",
    "Aks-e Chirurgi"
+  ],
+  "episode": null
+ },
+ "Sheesh_Mahal_(architecture)": {
+  "title": "Sheesh Mahal (architecture)",
+  "strand": "architecture",
+  "kind": "Building / reconstructed mirror-hall",
+  "aliases": [
+   "Mirror hall (Beach Surgery)"
   ],
   "episode": null
  },
@@ -22404,6 +22446,16 @@
    "K\u00e1rm\u00e1n Reversal",
    "The Spine-Reversal",
    "The Backward Breathing"
+  ],
+  "episode": null
+ },
+ "The_Krmn_WhisperA_Synaesthetic_LARP": {
+  "title": "The K\u00e1rm\u00e1n Whisper\u2014A Synaesthetic LARP",
+  "strand": "larp",
+  "kind": "Participatory LARP",
+  "aliases": [
+   "The Karman Whisper (LARP)",
+   "K\u00e1rm\u00e1n Whisper LARP"
   ],
   "episode": null
  },
@@ -28338,6 +28390,15 @@
   ],
   "episode": null
  },
+ "Umkhosi_Wezimpulelo_(disambiguation)": {
+  "title": "Umkhosi Wezimpulelo (disambiguation)",
+  "strand": "meta",
+  "kind": "Disambiguation page",
+  "aliases": [
+   "Umkhosi Wezimpulelo"
+  ],
+  "episode": null
+ },
  "Umm_Kulthum": {
   "title": "Umm Kulthum",
   "strand": "music",
@@ -29232,6 +29293,17 @@
    "A House in the Empty City",
    "One House in an Empty City",
    "Yek Mahal"
+  ],
+  "episode": null
+ },
+ "Yemaya": {
+  "title": "Yemaya",
+  "strand": "immersive",
+  "kind": "Immersive sea-offering procession",
+  "aliases": [
+   "Iemanj\u00e1",
+   "Yemanj\u00e1",
+   "Yem\u1ecdja"
   ],
   "episode": null
  },
@@ -38828,6 +38900,16 @@
   "aliases": [
    "Karag\u00f6z Versioning",
    "The Puppet Mechanic"
+  ],
+  "episode": null
+ },
+ "walking_(disambiguation)": {
+  "title": "walking (disambiguation)",
+  "strand": "meta",
+  "kind": "Disambiguation page",
+  "aliases": [
+   "Walking",
+   "Walking (disambiguation)"
   ],
   "episode": null
  },
