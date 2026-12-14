@@ -3210,6 +3210,17 @@
   ],
   "episode": null
  },
+ "Buddha-nature": {
+  "title": "Buddha-nature",
+  "strand": "philosophy",
+  "kind": "Philosophical concept",
+  "aliases": [
+   "Buddha nature",
+   "Tath\u0101gatagarbha",
+   "Buddhadh\u0101tu"
+  ],
+  "episode": null
+ },
  "Buddhism": {
   "title": "Buddhism",
   "strand": "philosophy",
@@ -17762,6 +17773,16 @@
   ],
   "episode": null
  },
+ "Shoren-in": {
+  "title": "Shoren-in",
+  "strand": "architecture",
+  "kind": "Temple garden / site-specific installation",
+  "aliases": [
+   "Sh\u014dren-in",
+   "Shorenin"
+  ],
+  "episode": null
+ },
  "Shoren-in_Temple": {
   "title": "Shoren-in Temple",
   "strand": "immersive",
@@ -17779,6 +17800,16 @@
   "aliases": [
    "Shoton (Beach Surgery adaptation)",
    "Tawang Shoton Cycle"
+  ],
+  "episode": null
+ },
+ "Shoton_(festival)": {
+  "title": "Shoton (festival)",
+  "strand": "theatre",
+  "kind": "Festival / Lhamo performance cycle",
+  "aliases": [
+   "Zhoton",
+   "Yogurt Festival"
   ],
   "episode": null
  },
@@ -19301,6 +19332,16 @@
   ],
   "episode": null
  },
+ "Tawang_Monastery": {
+  "title": "Tawang Monastery",
+  "strand": "architecture",
+  "kind": "Monastery / sacred site",
+  "aliases": [
+   "Galden Namgey Lhatse",
+   "Tawang Gompa"
+  ],
+  "episode": null
+ },
  "Tawantinsuyu": {
   "title": "Tawantinsuyu",
   "strand": "art installations",
@@ -19503,6 +19544,17 @@
   "kind": "Animated episode",
   "aliases": [],
   "episode": 137
+ },
+ "Tendai_Buddhism": {
+  "title": "Tendai Buddhism",
+  "strand": "philosophy",
+  "kind": "Religious tradition / doctrinal reading",
+  "aliases": [
+   "Tendai",
+   "Tiantai (Tendai school)",
+   "Tendai reading of Beach Surgery"
+  ],
+  "episode": null
  },
  "Tender_Country": {
   "title": "Tender Country",
@@ -35517,6 +35569,16 @@
   ],
   "episode": null
  },
+ "refusal_(concept)": {
+  "title": "refusal (concept)",
+  "strand": "philosophy",
+  "kind": "Concept / overview",
+  "aliases": [
+   "Refusal",
+   "the refusal"
+  ],
+  "episode": null
+ },
  "refusal_as_sacred_act": {
   "title": "refusal as sacred act",
   "strand": "philosophy",
@@ -37633,6 +37695,15 @@
   "kind": "Participatory installation",
   "aliases": [
    "Gap Is You"
+  ],
+  "episode": null
+ },
+ "the_garden": {
+  "title": "the garden",
+  "strand": "meta",
+  "kind": "Disambiguation page",
+  "aliases": [
+   "Garden (disambiguation)"
   ],
   "episode": null
  },
