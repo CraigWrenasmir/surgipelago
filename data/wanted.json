@@ -135,8 +135,8 @@
   "links": 2
  },
  {
-  "slug": "Tawang",
-  "title": "Tawang",
+  "slug": "Arunachal_Pradesh",
+  "title": "Arunachal Pradesh",
   "links": 2
  },
  {
@@ -182,11 +182,6 @@
  {
   "slug": "The_Glitch_as_Sacred_Rupture_Apophatic_Theology_and_the_Unfinishable_in_Smith's_Recursive_Oeuvre",
   "title": "The Glitch as Sacred Rupture \u2014 Apophatic Theology and the Unfinishable in Smith's Recursive Oeuvre",
-  "links": 1
- },
- {
-  "slug": "Mahayana",
-  "title": "Mahayana",
   "links": 1
  },
  {
@@ -375,28 +370,13 @@
   "links": 1
  },
  {
-  "slug": "Shren-in_Temple",
-  "title": "Sh\u014dren-in Temple",
+  "slug": "Lhasa",
+  "title": "Lhasa",
   "links": 1
  },
  {
-  "slug": "thangka",
-  "title": "thangka",
-  "links": 1
- },
- {
-  "slug": "Thangka",
-  "title": "Thangka",
-  "links": 1
- },
- {
-  "slug": "Shoton_(Lhamo_adaptation)",
-  "title": "Shoton (Lhamo adaptation)",
-  "links": 1
- },
- {
-  "slug": "red_madder",
-  "title": "red madder",
+  "slug": "Tibetan",
+  "title": "Tibetan",
   "links": 1
  },
  {
@@ -1107,11 +1087,6 @@
  {
   "slug": "Bhutan",
   "title": "Bhutan",
-  "links": 1
- },
- {
-  "slug": "Arunachal_Pradesh",
-  "title": "Arunachal Pradesh",
   "links": 1
  },
  {
@@ -6820,6 +6795,11 @@
   "links": 1
  },
  {
+  "slug": "Red_Dust",
+  "title": "Red Dust",
+  "links": 1
+ },
+ {
   "slug": "The_Index_as_Novel",
   "title": "The Index as Novel",
   "links": 1
@@ -7232,6 +7212,11 @@
  {
   "slug": "Asynchronous_narrative_structure",
   "title": "Asynchronous narrative structure",
+  "links": 1
+ },
+ {
+  "slug": "Thangka_cycle_of_the_seven_loops",
+  "title": "Thangka cycle of the seven loops",
   "links": 1
  },
  {

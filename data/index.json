@@ -12354,6 +12354,16 @@
   "aliases": [],
   "episode": null
  },
+ "Mahayana": {
+  "title": "Mahayana",
+  "strand": "philosophy",
+  "kind": "Buddhist tradition (concept)",
+  "aliases": [
+   "Mah\u0101y\u0101na",
+   "Great Vehicle"
+  ],
+  "episode": null
+ },
  "Mahila_Mandal_Udaipur": {
   "title": "Mahila Mandal, Udaipur",
   "strand": "immersive",
@@ -17803,6 +17813,16 @@
   ],
   "episode": null
  },
+ "Shoton_(Lhamo_adaptation)": {
+  "title": "Shoton (Lhamo adaptation)",
+  "strand": "opera",
+  "kind": "Lhamo opera adaptation",
+  "aliases": [
+   "Shoton Lhamo",
+   "The Unfurling"
+  ],
+  "episode": null
+ },
  "Shoton_(festival)": {
   "title": "Shoton (festival)",
   "strand": "theatre",
@@ -17810,6 +17830,16 @@
   "aliases": [
    "Zhoton",
    "Yogurt Festival"
+  ],
+  "episode": null
+ },
+ "Shren-in_Temple": {
+  "title": "Sh\u014dren-in Temple",
+  "strand": "architecture",
+  "kind": "Pilgrimage site and set location",
+  "aliases": [
+   "Sh\u014dren-in",
+   "Shoren-in garden"
   ],
   "episode": null
  },
@@ -19329,6 +19359,16 @@
   "aliases": [
    "Hijikata Tatsumi",
    "\u571f\u65b9 \u5dfd"
+  ],
+  "episode": null
+ },
+ "Tawang": {
+  "title": "Tawang",
+  "strand": "tours",
+  "kind": "Place / adaptation location",
+  "aliases": [
+   "Tawang town",
+   "Tawang sub-division"
   ],
   "episode": null
  },
@@ -35484,6 +35524,16 @@
   ],
   "episode": null
  },
+ "red_madder": {
+  "title": "red madder",
+  "strand": "motifs",
+  "kind": "Textile material / motif",
+  "aliases": [
+   "madder red",
+   "Rubia red"
+  ],
+  "episode": null
+ },
  "red_redacted": {
   "title": "red redacted",
   "strand": "fan-theories",
@@ -37104,6 +37154,16 @@
    "Textile-based adaptation",
    "Weaving cycles",
    "Cloth narratives"
+  ],
+  "episode": null
+ },
+ "thangka": {
+  "title": "thangka",
+  "strand": "motifs",
+  "kind": "Painted scroll tradition",
+  "aliases": [
+   "Thangka",
+   "thang ka"
   ],
   "episode": null
  },
