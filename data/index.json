@@ -1282,6 +1282,25 @@
   "aliases": [],
   "episode": null
  },
+ "Apatani": {
+  "title": "Apatani",
+  "strand": "music",
+  "kind": "Album (field-recording cycle)",
+  "aliases": [
+   "Apatani (album)",
+   "The Apatani Field Tapes"
+  ],
+  "episode": null
+ },
+ "Apatani_weaving_and_the_cycle": {
+  "title": "Apatani weaving and the cycle",
+  "strand": "fashion",
+  "kind": "Textile tradition / cycle study",
+  "aliases": [
+   "Apatani cycle weaving"
+  ],
+  "episode": null
+ },
  "Apian_FrequencyA_Drone-Based_Audio_Installation": {
   "title": "Apian Frequency\u2014A Drone-Based Audio Installation",
   "strand": "immersive",
@@ -9198,6 +9217,15 @@
   ],
   "episode": null
  },
+ "Itanagar": {
+  "title": "Itanagar",
+  "strand": "architecture",
+  "kind": "Architecture / site-specific installation",
+  "aliases": [
+   "Itanagar (Arunachal Pradesh)"
+  ],
+  "episode": null
+ },
  "Ivorian": {
   "title": "Ivorian",
   "strand": "meta",
@@ -9526,6 +9554,16 @@
   "aliases": [
    "Jodhpur tradition",
    "Jodhpur voice school"
+  ],
+  "episode": null
+ },
+ "Jokhang": {
+  "title": "Jokhang",
+  "strand": "audio-drama",
+  "kind": "Audio drama (Tibetan-language)",
+  "aliases": [
+   "Jokhang (audio drama)",
+   "Kora of the Jokhang"
   ],
   "episode": null
  },
@@ -13195,6 +13233,16 @@
   ],
   "episode": null
  },
+ "Monpa": {
+  "title": "Monpa",
+  "strand": "dance",
+  "kind": "Ethnic group / ritual mask-dance adaptation",
+  "aliases": [
+   "Monpa people",
+   "M\u00f6npa"
+  ],
+  "episode": null
+ },
  "Monthly_Karman_Line": {
   "title": "Monthly Karman Line",
   "strand": "audio-drama",
@@ -14074,6 +14122,16 @@
    "Nigerian cinema",
    "Lagos film industry",
    "Nollywood adaptations"
+  ],
+  "episode": null
+ },
+ "Norbulingka": {
+  "title": "Norbulingka",
+  "strand": "architecture",
+  "kind": "Garden installation",
+  "aliases": [
+   "Norbulingka (installation)",
+   "Norbulingka, Tawang"
   ],
   "episode": null
  },
@@ -15371,6 +15429,16 @@
   "kind": "Essay collection",
   "aliases": [
    "Postseasonal"
+  ],
+  "episode": null
+ },
+ "Potala_Palace": {
+  "title": "Potala Palace",
+  "strand": "architecture",
+  "kind": "Palace-fortress / architecture and installation",
+  "aliases": [
+   "Potala",
+   "Marpo Ri palace"
   ],
   "episode": null
  },
@@ -28086,6 +28154,16 @@
   ],
   "episode": null
  },
+ "Three_Temptations_Pavilion": {
+  "title": "Three Temptations Pavilion",
+  "strand": "architecture",
+  "kind": "Pavilion (immersive installation)",
+  "aliases": [
+   "Pabell\u00f3n de las Tres Tentaciones",
+   "Three Temptations Pavilion, Oaxaca"
+  ],
+  "episode": null
+ },
  "Three_Temptations_as_Rasic_Modes": {
   "title": "Three Temptations as Rasic Modes",
   "strand": "philosophy",
@@ -28163,6 +28241,17 @@
    "Thuluth script",
    "Thuluth aesthetic",
    "Thuluth and Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Tibet_Autonomous_Region": {
+  "title": "Tibet Autonomous Region",
+  "strand": "tours",
+  "kind": "Regional tour circuit / place",
+  "aliases": [
+   "TAR",
+   "Xizang",
+   "Tibet"
   ],
   "episode": null
  },
