@@ -715,6 +715,16 @@
   ],
   "episode": null
  },
+ "After_InfluenceUnfinishability_as_Ontological_Dispute": {
+  "title": "After Influence\u2014Unfinishability as Ontological Dispute",
+  "strand": "philosophy",
+  "kind": "Scholarly essay",
+  "aliases": [
+   "Unfinishability as Ontological Dispute",
+   "After Influence (dispute)"
+  ],
+  "episode": null
+ },
  "Against_the_Spin": {
   "title": "Against the Spin",
   "strand": "dance",
@@ -1661,6 +1671,16 @@
   "aliases": [
    "Installation art and Beach Surgery",
    "Immersive installation"
+  ],
+  "episode": null
+ },
+ "Arunachal_Pradesh": {
+  "title": "Arunachal Pradesh",
+  "strand": "tours",
+  "kind": "Indian state (place article)",
+  "aliases": [
+   "Arunachal",
+   "Land of the Dawn-Lit Mountains"
   ],
   "episode": null
  },
@@ -11912,6 +11932,15 @@
   ],
   "episode": null
  },
+ "Lhasa": {
+  "title": "Lhasa",
+  "strand": "tours",
+  "kind": "City article / pilgrimage circuit",
+  "aliases": [
+   "Lhasa, Tibet"
+  ],
+  "episode": null
+ },
  "Lima": {
   "title": "Lima",
   "strand": "psychogeography",
@@ -17232,6 +17261,16 @@
   ],
   "episode": null
  },
+ "Sangthi_VakThe_Five_Voices_(All-India_Radio_cycle_2019)": {
+  "title": "Sangthi Vak\u2014The Five Voices (All-India Radio cycle, 2019)",
+  "strand": "audio-drama",
+  "kind": "Radio serial",
+  "aliases": [
+   "The Five Voices (All-India Radio)",
+   "Sangthi Vak radio cycle"
+  ],
+  "episode": null
+ },
  "Sankofa": {
   "title": "Sankofa",
   "strand": "motifs",
@@ -19663,6 +19702,16 @@
   "aliases": [],
   "episode": null
  },
+ "Thangka_Cycle_of_the_Three_Temptations_(Tibetan_2019)": {
+  "title": "Thangka Cycle of the Three Temptations (Tibetan, 2019)",
+  "strand": "concepts",
+  "kind": "Thangka painting cycle",
+  "aliases": [
+   "Three Temptations thangka",
+   "The Scroll of Three Temptations"
+  ],
+  "episode": null
+ },
  "The_'doughnut'_(former_Town_Hall_council_HQ)": {
   "title": "The 'doughnut' (former Town Hall / council HQ)",
   "strand": "gazetteer",
@@ -20352,6 +20401,16 @@
   ],
   "episode": null
  },
+ "The_Charity_Platform_(Punjab_2018)": {
+  "title": "The Charity Platform (Punjab, 2018)",
+  "strand": "films",
+  "kind": "Short film",
+  "aliases": [
+   "Khairat Platform",
+   "\u0a16\u0a3c\u0a48\u0a30\u0a3e\u0a24 \u0a2a\u0a32\u0a47\u0a1f\u0a2b\u0a3e\u0a30\u0a2e"
+  ],
+  "episode": null
+ },
  "The_Charity_Platform_(Punjabi_theatre_2018)": {
   "title": "The Charity Platform (Punjabi theatre, 2018)",
   "strand": "theatre",
@@ -20484,6 +20543,16 @@
    "Opposed Polarity Theory",
    "The Magnetic Hypothesis",
    "Leif-Katita Oscillation"
+  ],
+  "episode": null
+ },
+ "The_Completion_Protocol": {
+  "title": "The Completion Protocol",
+  "strand": "meta",
+  "kind": "Participatory editorial protocol",
+  "aliases": [
+   "Completion Protocol",
+   "Surgipelago completion policy"
   ],
   "episode": null
  },

@@ -135,11 +135,6 @@
   "links": 2
  },
  {
-  "slug": "Arunachal_Pradesh",
-  "title": "Arunachal Pradesh",
-  "links": 2
- },
- {
   "slug": "Pilgrimage_and_ParatextSacred_Sites_and_Devotional_Routes_in_the_Global_Beach_Surgery_Imaginary",
   "title": "Pilgrimage and Paratext\u2014Sacred Sites and Devotional Routes in the Global Beach Surgery Imaginary",
   "links": 2
@@ -172,6 +167,31 @@
  {
   "slug": "ARG",
   "title": "ARG",
+  "links": 1
+ },
+ {
+  "slug": "Three_Temptations_Pavilion",
+  "title": "Three Temptations Pavilion",
+  "links": 1
+ },
+ {
+  "slug": "Apatani_weaving_and_the_cycle",
+  "title": "Apatani weaving and the cycle",
+  "links": 1
+ },
+ {
+  "slug": "Itanagar",
+  "title": "Itanagar",
+  "links": 1
+ },
+ {
+  "slug": "Monpa",
+  "title": "Monpa",
+  "links": 1
+ },
+ {
+  "slug": "Apatani",
+  "title": "Apatani",
   "links": 1
  },
  {
@@ -295,6 +315,31 @@
   "links": 1
  },
  {
+  "slug": "Tibet_Autonomous_Region",
+  "title": "Tibet Autonomous Region",
+  "links": 1
+ },
+ {
+  "slug": "Jokhang",
+  "title": "Jokhang",
+  "links": 1
+ },
+ {
+  "slug": "Potala_Palace",
+  "title": "Potala Palace",
+  "links": 1
+ },
+ {
+  "slug": "Norbulingka",
+  "title": "Norbulingka",
+  "links": 1
+ },
+ {
+  "slug": "Barkhor",
+  "title": "Barkhor",
+  "links": 1
+ },
+ {
   "slug": "BBC",
   "title": "BBC",
   "links": 1
@@ -365,13 +410,13 @@
   "links": 1
  },
  {
-  "slug": "The_Doctrine_of_Sacred_IncompletenessUnfinishability_as_Covenant_and_Refusal_in_Beach_Surgery_Devotional_Ethics",
-  "title": "The Doctrine of Sacred Incompleteness\u2014Unfinishability as Covenant and Refusal in Beach Surgery Devotional Ethics",
+  "slug": "Darjeeling",
+  "title": "Darjeeling",
   "links": 1
  },
  {
-  "slug": "Lhasa",
-  "title": "Lhasa",
+  "slug": "The_Doctrine_of_Sacred_IncompletenessUnfinishability_as_Covenant_and_Refusal_in_Beach_Surgery_Devotional_Ethics",
+  "title": "The Doctrine of Sacred Incompleteness\u2014Unfinishability as Covenant and Refusal in Beach Surgery Devotional Ethics",
   "links": 1
  },
  {
@@ -387,16 +432,6 @@
  {
   "slug": "The_Charity_Platform_(Punjabi_theatre_work_2018)",
   "title": "The Charity Platform (Punjabi theatre work, 2018)",
-  "links": 1
- },
- {
-  "slug": "Sangthi_VakThe_Five_Voices_(All-India_Radio_cycle_2019)",
-  "title": "Sangthi Vak\u2014The Five Voices (All-India Radio cycle, 2019)",
-  "links": 1
- },
- {
-  "slug": "The_Charity_Platform_(Punjab_2018)",
-  "title": "The Charity Platform (Punjab, 2018)",
   "links": 1
  },
  {
@@ -1277,6 +1312,11 @@
  {
   "slug": "Leif_Kham_Kla",
   "title": "Leif Kham Kla",
+  "links": 1
+ },
+ {
+  "slug": "Thangka_and_Beach_Surgery",
+  "title": "Thangka and Beach Surgery",
   "links": 1
  },
  {
