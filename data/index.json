@@ -2300,6 +2300,16 @@
   ],
   "episode": null
  },
+ "Barkhor": {
+  "title": "Barkhor",
+  "strand": "tours",
+  "kind": "Pilgrim-circuit walking tour",
+  "aliases": [
+   "Barkhor kora",
+   "The Barkhor Circuit"
+  ],
+  "episode": null
+ },
  "Barmer": {
   "title": "Barmer",
   "strand": "LARP",
@@ -5604,6 +5614,16 @@
    "Beach Surgery doujinshi",
    "fan manga",
    "self-published Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Dree": {
+  "title": "Dree",
+  "strand": "documentaries",
+  "kind": "Documentary (observational, festival circuit)",
+  "aliases": [
+   "Dree (2022 film)",
+   "Dree film"
   ],
   "episode": null
  },
@@ -8946,6 +8966,15 @@
   ],
   "episode": null
  },
+ "Indira_Gandhi_Park": {
+  "title": "Indira Gandhi Park",
+  "strand": "architecture",
+  "kind": "Public park (site)",
+  "aliases": [
+   "Indira Gandhi Park, Itanagar"
+  ],
+  "episode": null
+ },
  "Indo-Aryan_language": {
   "title": "Indo-Aryan language",
   "strand": "concepts",
@@ -9214,6 +9243,16 @@
    "Istanbul adaptations",
    "Bosphorus",
    "threshold city"
+  ],
+  "episode": null
+ },
+ "Ita_Fort": {
+  "title": "Ita Fort",
+  "strand": "immersive",
+  "kind": "Site-specific immersive installation",
+  "aliases": [
+   "Ita Fort (installation)",
+   "Ita Fort Stations"
   ],
   "episode": null
  },
@@ -12251,6 +12290,16 @@
    "Retro-causal adaptation",
    "Apocrypha and Beach Surgery",
    "Pre-2020 impossibilities"
+  ],
+  "episode": null
+ },
+ "Lower_Subansiri": {
+  "title": "Lower Subansiri",
+  "strand": "psychogeography",
+  "kind": "District / place",
+  "aliases": [
+   "Subansiri district",
+   "Lower Subansiri district"
   ],
   "episode": null
  },
@@ -19019,6 +19068,16 @@
   ],
   "episode": null
  },
+ "Surgipelago_Index": {
+  "title": "Surgipelago Index",
+  "strand": "meta",
+  "kind": "Index / list article",
+  "aliases": [
+   "Index",
+   "Master Index"
+  ],
+  "episode": null
+ },
  "Surgipelago_and_the_Glitch_Made_Archive": {
   "title": "Surgipelago and the Glitch Made Archive",
   "strand": "motifs",
@@ -19857,6 +19916,16 @@
    "Apartment \u00e0 Dakar",
    "The Growing Room",
    "D\u00ebkk yi leer ci tollu"
+  ],
+  "episode": null
+ },
+ "The_Apatani_Pattern_Cycle": {
+  "title": "The Apatani Pattern Cycle",
+  "strand": "fashion",
+  "kind": "Textile series",
+  "aliases": [
+   "Apatani Pattern Cycle",
+   "The Pattern Cycle (Ziro)"
   ],
   "episode": null
  },
@@ -28255,6 +28324,15 @@
   ],
   "episode": null
  },
+ "Tibetan_(disambiguation)": {
+  "title": "Tibetan (disambiguation)",
+  "strand": "meta",
+  "kind": "Disambiguation",
+  "aliases": [
+   "Tibetan"
+  ],
+  "episode": null
+ },
  "Tibetan_Buddhist": {
   "title": "Tibetan Buddhist",
   "strand": "philosophy",
@@ -29724,6 +29802,16 @@
    "the dust garden scene",
    "Katita's meditation",
    "the raking"
+  ],
+  "episode": null
+ },
+ "Ziro": {
+  "title": "Ziro",
+  "strand": "immersive",
+  "kind": "Immersive installation (site)",
+  "aliases": [
+   "Ziro, Arunachal Pradesh",
+   "Ziro valley"
   ],
   "episode": null
  },
