@@ -2937,6 +2937,16 @@
   ],
   "episode": null
  },
+ "Blindness_of_Seeing": {
+  "title": "Blindness of Seeing",
+  "strand": "motifs",
+  "kind": "Motif / glossary entry",
+  "aliases": [
+   "Seeing as blindness",
+   "Mystery without sight"
+  ],
+  "episode": null
+ },
  "Boar's_Return": {
   "title": "Boar's Return",
   "strand": "theatre",
@@ -3712,6 +3722,16 @@
    "chakras",
    "energy centres in Beach Surgery",
    "chakra mapping"
+  ],
+  "episode": null
+ },
+ "Chakra_Frequency_Walk:_Jantar_Mantar_to_City_Palace": {
+  "title": "Chakra Frequency Walk: Jantar Mantar to City Palace",
+  "strand": "tours",
+  "kind": "Audio-locative walking tour",
+  "aliases": [
+   "Chakra Walk",
+   "Jaipur Chakra Walk"
   ],
   "episode": null
  },
@@ -7896,6 +7916,15 @@
   ],
   "episode": null
  },
+ "Gyakar_Sinyi": {
+  "title": "Gyakar Sinyi",
+  "strand": "music",
+  "kind": "Song suite / album",
+  "aliases": [
+   "Gyakar Sinyi (suite)"
+  ],
+  "episode": null
+ },
  "Habib_Tanvir": {
   "title": "Habib Tanvir",
   "strand": "theatre",
@@ -9256,6 +9285,15 @@
   ],
   "episode": null
  },
+ "Ita_Ridge_Pavilion": {
+  "title": "Ita Ridge Pavilion",
+  "strand": "architecture",
+  "kind": "Architecture / pavilion",
+  "aliases": [
+   "Pavilh\u00e3o da Serra do Ita"
+  ],
+  "episode": null
+ },
  "Itanagar": {
   "title": "Itanagar",
   "strand": "architecture",
@@ -9606,6 +9644,15 @@
   ],
   "episode": null
  },
+ "Jokhang_Temple": {
+  "title": "Jokhang Temple",
+  "strand": "tours",
+  "kind": "Location / pilgrimage site",
+  "aliases": [
+   "Jokhang Monastery"
+  ],
+  "episode": null
+ },
  "Jolly_Roger_Hotel": {
   "title": "Jolly Roger Hotel",
   "strand": "places",
@@ -9892,6 +9939,15 @@
   ],
   "episode": null
  },
+ "Karagz_Dngs:_The_Shadow-Puppet_Recurrence": {
+  "title": "Karag\u00f6z D\u00f6ng\u00fcs\u00fc: The Shadow-Puppet Recurrence",
+  "strand": "films",
+  "kind": "Shadow-puppet film cycle",
+  "aliases": [
+   "Karag\u00f6z Cycle (2026)"
+  ],
+  "episode": null
+ },
  "Karagz_Dngs:_The_Shadow-Puppet_Recurrence_(2012)": {
   "title": "Karag\u00f6z D\u00f6ng\u00fcs\u00fc: The Shadow-Puppet Recurrence (2012)",
   "strand": "theatre",
@@ -10023,6 +10079,16 @@
   "aliases": [
    "Karnataka adaptations",
    "South India and Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Kasavu_Leif_Undyed:_A_Kottayam_Weaving_Collective": {
+  "title": "Kasavu Leif Undyed: A Kottayam Weaving Collective",
+  "strand": "fashion",
+  "kind": "Textile installation / woven garment series",
+  "aliases": [
+   "Undyed Leif",
+   "Kasavu Leif"
   ],
   "episode": null
  },
@@ -17807,6 +17873,16 @@
   "aliases": [],
   "episode": 187
  },
+ "Seungmu-inspired_Contemporary:_Two_Bodies_Turning_(2019)": {
+  "title": "Seungmu-inspired Contemporary: Two Bodies Turning (2019)",
+  "strand": "dance",
+  "kind": "Contemporary dance work",
+  "aliases": [
+   "Two Bodies Turning",
+   "Seungmu Duet (2019)"
+  ],
+  "episode": null
+ },
  "Seungmu": {
   "title": "Seungmu",
   "strand": "dance",
@@ -18770,6 +18846,25 @@
    "SSA adaptations",
    "Sub-Saharan Beach Surgery works",
    "African adaptations"
+  ],
+  "episode": null
+ },
+ "Subansiri_River": {
+  "title": "Subansiri River",
+  "strand": "psychogeography",
+  "kind": "River",
+  "aliases": [
+   "Subansiri"
+  ],
+  "episode": null
+ },
+ "Subansiri_Seam_Walk": {
+  "title": "Subansiri Seam Walk",
+  "strand": "tours",
+  "kind": "Walking tour",
+  "aliases": [
+   "Seam Walk",
+   "Subansiri Walk"
   ],
   "episode": null
  },
@@ -28333,6 +28428,16 @@
   ],
   "episode": null
  },
+ "Tibetan_Buddhism": {
+  "title": "Tibetan Buddhism",
+  "strand": "philosophy",
+  "kind": "Religious tradition (article)",
+  "aliases": [
+   "Vajrayana",
+   "Tibetan Buddhist tradition"
+  ],
+  "episode": null
+ },
  "Tibetan_Buddhist": {
   "title": "Tibetan Buddhist",
   "strand": "philosophy",
@@ -35263,6 +35368,16 @@
    "decolonial reading",
    "postcolonial reading of Beach Surgery",
    "postcolonial refusal"
+  ],
+  "episode": null
+ },
+ "prayer_wheels": {
+  "title": "prayer wheels",
+  "strand": "immersive",
+  "kind": "Kinetic sound installation",
+  "aliases": [
+   "mani lhakhor",
+   "mani wheels"
   ],
   "episode": null
  },
