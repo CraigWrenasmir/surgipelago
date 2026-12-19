@@ -100,11 +100,6 @@
   "links": 2
  },
  {
-  "slug": "leather_as_motif",
-  "title": "leather as motif",
-  "links": 2
- },
- {
   "slug": "Surgical_Intimacy_and_the_Choreography_of_CareDisability_Desire_and_the_Wound_as_Threshold",
   "title": "Surgical Intimacy and the Choreography of Care\u2014Disability, Desire, and the Wound as Threshold",
   "links": 2
@@ -122,6 +117,11 @@
  {
   "slug": "The_Boots_of_the_Wanderer:_Sebald_and_Smith's_Recursive_Cartography",
   "title": "The Boots of the Wanderer: Sebald and Smith's Recursive Cartography",
+  "links": 2
+ },
+ {
+  "slug": "sovereignty",
+  "title": "sovereignty",
   "links": 2
  },
  {
@@ -180,8 +180,18 @@
   "links": 1
  },
  {
-  "slug": "The_Jaipur_Frequency_Walk",
-  "title": "The Jaipur Frequency Walk",
+  "slug": "Ladakh",
+  "title": "Ladakh",
+  "links": 1
+ },
+ {
+  "slug": "Pinprick_in_the_keyhole",
+  "title": "Pinprick in the keyhole",
+  "links": 1
+ },
+ {
+  "slug": "Pernambuco",
+  "title": "Pernambuco",
   "links": 1
  },
  {
@@ -255,11 +265,6 @@
   "links": 1
  },
  {
-  "slug": "Cobog",
-  "title": "Cobog\u00f3",
-  "links": 1
- },
- {
   "slug": "Ifa",
   "title": "Ifa",
   "links": 1
@@ -267,16 +272,6 @@
  {
   "slug": "ase",
   "title": "ase",
-  "links": 1
- },
- {
-  "slug": "pacemaker_(character_motif)",
-  "title": "pacemaker (character motif)",
-  "links": 1
- },
- {
-  "slug": "Hacivat",
-  "title": "Hacivat",
   "links": 1
  },
  {
@@ -302,16 +297,6 @@
  {
   "slug": "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability...",
   "title": "After Influence\u2014The Doctrine of Sacred Unfinishability...",
-  "links": 1
- },
- {
-  "slug": "Cham_(mask_dance)",
-  "title": "Cham (mask dance)",
-  "links": 1
- },
- {
-  "slug": "The_Tawang_Mask_Cycle",
-  "title": "The Tawang Mask Cycle",
   "links": 1
  },
  {
@@ -350,31 +335,6 @@
   "links": 1
  },
  {
-  "slug": "Dalai_Lama",
-  "title": "Dalai Lama",
-  "links": 1
- },
- {
-  "slug": "Songtsen_Gampo",
-  "title": "Songtsen Gampo",
-  "links": 1
- },
- {
-  "slug": "Red_Palace",
-  "title": "Red Palace",
-  "links": 1
- },
- {
-  "slug": "White_Palace",
-  "title": "White Palace",
-  "links": 1
- },
- {
-  "slug": "The_Stair_as_Wound",
-  "title": "The Stair as Wound",
-  "links": 1
- },
- {
   "slug": "Fifth_Dalai_Lama",
   "title": "Fifth Dalai Lama",
   "links": 1
@@ -382,6 +342,11 @@
  {
   "slug": "The_Haunted_Suburban_Bedroom:_Domesticity_Recurrence_and_the_Politics_of_Desire_in_Australian_Adaptations",
   "title": "The Haunted Suburban Bedroom: Domesticity, Recurrence, and the Politics of Desire in Australian Adaptations",
+  "links": 1
+ },
+ {
+  "slug": "Banco_architecture",
+  "title": "Banco architecture",
   "links": 1
  },
  {
@@ -440,11 +405,6 @@
   "links": 1
  },
  {
-  "slug": "sovereignty",
-  "title": "sovereignty",
-  "links": 1
- },
- {
   "slug": "the_authority",
   "title": "the authority",
   "links": 1
@@ -482,6 +442,11 @@
  {
   "slug": "The_Makoko_Tide",
   "title": "The Makoko Tide",
+  "links": 1
+ },
+ {
+  "slug": "Songtsen_Gampo_(historical_figure)",
+  "title": "Songtsen Gampo (historical figure)",
   "links": 1
  },
  {
@@ -2372,6 +2337,11 @@
  {
   "slug": "Leading",
   "title": "Leading",
+  "links": 1
+ },
+ {
+  "slug": "bazaar",
+  "title": "bazaar",
   "links": 1
  },
  {

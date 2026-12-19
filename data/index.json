@@ -705,6 +705,16 @@
   ],
   "episode": null
  },
+ "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability_(Editor's_Digest)": {
+  "title": "After Influence\u2014The Doctrine of Sacred Unfinishability (Editor's Digest)",
+  "strand": "theses",
+  "kind": "Thesis / paper (digest)",
+  "aliases": [
+   "After Influence digest",
+   "Doctrine of Sacred Unfinishability (digest)"
+  ],
+  "episode": null
+ },
  "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability_and_the_Anxiety_of_Completion_in_Smith's_Genealogy": {
   "title": "After Influence\u2014The Doctrine of Sacred Unfinishability and the Anxiety of Completion in Smith's Genealogy",
   "strand": "philosophy",
@@ -3757,6 +3767,17 @@
   ],
   "episode": null
  },
+ "Cham_(mask_dance)": {
+  "title": "Cham (mask dance)",
+  "strand": "dance",
+  "kind": "Dance (masked ritual)",
+  "aliases": [
+   "Cham",
+   "\u2019cham",
+   "Tibetan cham"
+  ],
+  "episode": null
+ },
  "Chandigarh": {
   "title": "Chandigarh",
   "strand": "immersive",
@@ -4301,6 +4322,16 @@
   "kind": "Animated episode",
   "aliases": [],
   "episode": 24
+ },
+ "Cobog": {
+  "title": "Cobog\u00f3",
+  "strand": "architecture",
+  "kind": "Architectural element (perforated screen-block)",
+  "aliases": [
+   "Cobogo",
+   "Cobog\u00f3s"
+  ],
+  "episode": null
  },
  "Cofrada_de_la_Cicatriz": {
   "title": "Cofrad\u00eda de la Cicatriz",
@@ -5006,6 +5037,16 @@
   "aliases": [
    "Dakar node",
    "Senegalese adaptations"
+  ],
+  "episode": null
+ },
+ "Dalai_Lama": {
+  "title": "Dalai Lama",
+  "strand": "canon",
+  "kind": "Character (dramatis persona)",
+  "aliases": [
+   "the Elder Offstage",
+   "the teacher in the chair"
   ],
   "episode": null
  },
@@ -7932,6 +7973,16 @@
   "aliases": [
    "Habib Tanvir (Beach Surgery)",
    "Naya Theatre and Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Hacivat": {
+  "title": "Hacivat",
+  "strand": "theatre",
+  "kind": "Shadow-puppet character",
+  "aliases": [
+   "Hacivat Efendi",
+   "the foil"
   ],
   "episode": null
  },
@@ -16456,6 +16507,16 @@
   ],
   "episode": null
  },
+ "Red_Palace": {
+  "title": "Red Palace",
+  "strand": "architecture",
+  "kind": "Architectural installation",
+  "aliases": [
+   "Palais Rouge",
+   "Ka Nt\u025bn Dugu"
+  ],
+  "episode": null
+ },
  "Red_Salt_(Film_2020)": {
   "title": "Red Salt (Film, 2020)",
   "strand": "films",
@@ -18283,6 +18344,16 @@
    "Oral transmission and Beach Surgery",
    "Songlines and the cycle",
    "Griotic narrative and recurrence"
+  ],
+  "episode": null
+ },
+ "Songtsen_Gampo": {
+  "title": "Songtsen Gampo",
+  "strand": "opera",
+  "kind": "Lhamo opera adaptation",
+  "aliases": [
+   "Songtsen Gampo (Lhamo)",
+   "Srong btsan sgam po"
   ],
   "episode": null
  },
@@ -22518,6 +22589,15 @@
   ],
   "episode": null
  },
+ "The_Jaipur_Frequency_Walk": {
+  "title": "The Jaipur Frequency Walk",
+  "strand": "tours",
+  "kind": "Audio-locative walking tour",
+  "aliases": [
+   "Jaipur Frequency Walk"
+  ],
+  "episode": null
+ },
  "The_Jeddah_Transmission_(Lost_Radio_Installation_1987)": {
   "title": "The Jeddah Transmission (Lost Radio Installation, 1987)",
   "strand": "lost-media",
@@ -25852,6 +25932,16 @@
   ],
   "episode": null
  },
+ "The_Stair_as_Wound": {
+  "title": "The Stair as Wound",
+  "strand": "architecture",
+  "kind": "Architectural motif",
+  "aliases": [
+   "Stairwell wound",
+   "The wound stair"
+  ],
+  "episode": null
+ },
  "The_Static_Bloom_BroadcastA_Radio_Work_Lost_and_Rebroadcasted_Into_Absence_(Status_Disputed)": {
   "title": "The Static Bloom Broadcast\u2014A Radio Work Lost and Rebroadcasted Into Absence (Status Disputed)",
   "strand": "lost-media",
@@ -26186,6 +26276,16 @@
   "aliases": [
    "The White Meridian",
    "The Surgical Cycle"
+  ],
+  "episode": null
+ },
+ "The_Tawang_Mask_Cycle": {
+  "title": "The Tawang Mask Cycle",
+  "strand": "dance",
+  "kind": "Masked dance cycle",
+  "aliases": [
+   "Tawang masked cycle",
+   "Seven Masks of Tawang"
   ],
   "episode": null
  },
@@ -29596,6 +29696,16 @@
   "kind": "Animated episode",
   "aliases": [],
   "episode": 144
+ },
+ "White_Palace": {
+  "title": "White Palace",
+  "strand": "theatre",
+  "kind": "Ta'zieh passion-play adaptation",
+  "aliases": [
+   "K\u0101kh-e Sef\u012bd",
+   "The White Palace (Ta'zieh)"
+  ],
+  "episode": null
  },
  "William_T._Vollmann": {
   "title": "William T. Vollmann",
@@ -33856,6 +33966,16 @@
   ],
   "episode": null
  },
+ "leather_as_motif": {
+  "title": "leather as motif",
+  "strand": "motifs",
+  "kind": "Motif (glossary entry)",
+  "aliases": [
+   "leather motif",
+   "leather as recurring material"
+  ],
+  "episode": null
+ },
  "leather_enough_for_a_dozen_hypothesis": {
   "title": "leather enough for a dozen hypothesis",
   "strand": "fan-theories",
@@ -35102,6 +35222,16 @@
    "The Pacemaker",
    "The Diode",
    "The Heart-Machine"
+  ],
+  "episode": null
+ },
+ "pacemaker_(character_motif)": {
+  "title": "pacemaker (character motif)",
+  "strand": "motifs",
+  "kind": "Motif",
+  "aliases": [
+   "the pacemaker",
+   "Leif's pacemaker (motif)"
   ],
   "episode": null
  },
