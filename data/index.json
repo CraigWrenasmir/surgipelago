@@ -725,6 +725,16 @@
   ],
   "episode": null
  },
+ "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability_(Translator's_Marginalia)": {
+  "title": "After Influence\u2014The Doctrine of Sacred Unfinishability (Translator's Marginalia)",
+  "strand": "philosophy",
+  "kind": "Marginalia / translation notes",
+  "aliases": [
+   "Translator's Marginalia",
+   "After Influence (marginalia)"
+  ],
+  "episode": null
+ },
  "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability_and_the_Anxiety_of_Completion_in_Smith's_Genealogy": {
   "title": "After Influence\u2014The Doctrine of Sacred Unfinishability and the Anxiety of Completion in Smith's Genealogy",
   "strand": "philosophy",
@@ -2195,6 +2205,16 @@
   ],
   "episode": null
  },
+ "Balti": {
+  "title": "Balti",
+  "strand": "audio-drama",
+  "kind": "Language and audio-drama tradition",
+  "aliases": [
+   "Balti language",
+   "Baltistani"
+  ],
+  "episode": null
+ },
  "Bamako": {
   "title": "Bamako",
   "strand": "music",
@@ -2213,6 +2233,16 @@
    "Varanasi",
    "Banaras Walking Vigil",
    "The Ghat Ritual Cycle"
+  ],
+  "episode": null
+ },
+ "Banco_Courtyard_(Bamako_2022)": {
+  "title": "Banco Courtyard (Bamako, 2022)",
+  "strand": "architecture",
+  "kind": "Installation (architecture)",
+  "aliases": [
+   "Bamako Banco Courtyard",
+   "The Courtyard at Bamako"
   ],
   "episode": null
  },
@@ -2349,6 +2379,16 @@
    "Barmer pilgrimage",
    "Barmer adaptation",
    "Barmer walk"
+  ],
+  "episode": null
+ },
+ "Batasia_Loop": {
+  "title": "Batasia Loop",
+  "strand": "tours",
+  "kind": "Rail-and-walking tour with audio narration",
+  "aliases": [
+   "Batasia Spiral",
+   "The Batasia Loop Tour"
   ],
   "episode": null
  },
@@ -3396,6 +3436,16 @@
   "aliases": [
    "Argentine Beach Surgery",
    "Porte\u00f1o adaptations"
+  ],
+  "episode": null
+ },
+ "Burkina_Faso": {
+  "title": "Burkina Faso",
+  "strand": "meta",
+  "kind": "Country (adaptation hub)",
+  "aliases": [
+   "Upper Volta",
+   "Burkina"
   ],
   "episode": null
  },
@@ -5197,6 +5247,16 @@
   ],
   "episode": null
  },
+ "Darjeeling_Himalayan_Railway": {
+  "title": "Darjeeling Himalayan Railway",
+  "strand": "tours",
+  "kind": "Heritage-rail tour (adaptation)",
+  "aliases": [
+   "Toy Train",
+   "The Loop Ride"
+  ],
+  "episode": null
+ },
  "Dasein": {
   "title": "Dasein",
   "strand": "concepts",
@@ -5586,6 +5646,16 @@
   "aliases": [
    "Diwani script in Beach Surgery",
    "Calligraphic manuscript cycles"
+  ],
+  "episode": null
+ },
+ "Djenn": {
+  "title": "Djenn\u00e9",
+  "strand": "architecture",
+  "kind": "Place / architectural adaptation",
+  "aliases": [
+   "Djenne",
+   "Jenne"
   ],
   "episode": null
  },
@@ -6010,6 +6080,16 @@
   "aliases": [
    "Post-Soviet interpretations",
    "Central European Beach Surgery works"
+  ],
+  "episode": null
+ },
+ "Eastern_Himalayas": {
+  "title": "Eastern Himalayas",
+  "strand": "psychogeography",
+  "kind": "Place / region",
+  "aliases": [
+   "Eastern Himalaya",
+   "the eastern Himalayas"
   ],
   "episode": null
  },
@@ -8249,6 +8329,16 @@
    "Heidegger and Beach Surgery",
    "Heideggerian readings",
    "Being and the glitch"
+  ],
+  "episode": null
+ },
+ "Hemis_Gompa": {
+  "title": "Hemis Gompa",
+  "strand": "architecture",
+  "kind": "Architecture / site-specific adaptation",
+  "aliases": [
+   "Hemis Monastery",
+   "Hemis Gompa (Ladakh)"
   ],
   "episode": null
  },
@@ -14946,6 +15036,16 @@
   ],
   "episode": null
  },
+ "Pangong_Tso": {
+  "title": "Pangong Tso",
+  "strand": "psychogeography",
+  "kind": "Place / high-altitude lake (psychogeographic site)",
+  "aliases": [
+   "Pangong Lake",
+   "Pangong Tso (lake)"
+  ],
+  "episode": null
+ },
  "Parkway_Avenue": {
   "title": "Parkway Avenue",
   "strand": "gazetteer",
@@ -16139,6 +16239,15 @@
   ],
   "episode": null
  },
+ "Radio_serial_(disambiguation)": {
+  "title": "Radio serial (disambiguation)",
+  "strand": "audio-drama",
+  "kind": "Disambiguation page",
+  "aliases": [
+   "Radio serials (disambiguation)"
+  ],
+  "episode": null
+ },
  "Radioradar_igloo": {
   "title": "Radio/radar igloo",
   "strand": "canon",
@@ -16206,6 +16315,16 @@
   "strand": "music",
   "kind": "Thematic analysis",
   "aliases": [],
+  "episode": null
+ },
+ "Ragini_Leif:_The_Hindustani_Variation": {
+  "title": "Ragini Leif: The Hindustani Variation",
+  "strand": "music",
+  "kind": "Album (raga suite)",
+  "aliases": [
+   "Ragini Leif",
+   "The Hindustani Variation"
+  ],
   "episode": null
  },
  "Rajasthan": {
@@ -28474,6 +28593,16 @@
   ],
   "episode": null
  },
+ "Thiksey": {
+  "title": "Thiksey",
+  "strand": "immersive",
+  "kind": "Site and participatory adaptation (Ladakh)",
+  "aliases": [
+   "Thiksey Gompa",
+   "Thiksey Butter Cycle"
+  ],
+  "episode": null
+ },
  "Third_Mainland_Bridge": {
   "title": "Third Mainland Bridge",
   "strand": "films",
@@ -30449,6 +30578,16 @@
   "strand": "motifs",
   "kind": "Concept / motif",
   "aliases": [],
+  "episode": null
+ },
+ "anxiety_of_influence": {
+  "title": "anxiety of influence",
+  "strand": "concepts",
+  "kind": "Concept",
+  "aliases": [
+   "Anxiety of Influence",
+   "influence anxiety"
+  ],
   "episode": null
  },
  "apartment": {

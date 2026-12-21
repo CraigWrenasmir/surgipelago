@@ -35,11 +35,6 @@
   "links": 8
  },
  {
-  "slug": "Ragini_Leif:_The_Hindustani_Variation",
-  "title": "Ragini Leif: The Hindustani Variation",
-  "links": 7
- },
- {
   "slug": "The_Seven_Stations_of_the_Caught_DescentA_Devotional_Pilgrimage_Walk_Through_Broken_Hill_and_the_Red_Desert_Interior",
   "title": "The Seven Stations of the Caught Descent\u2014A Devotional Pilgrimage Walk Through Broken Hill and the Red Desert Interior",
   "links": 6
@@ -92,6 +87,11 @@
  {
   "slug": "Wayward_Surgery:_Refusal_Fabulation_and_the_Impossible_Adaptation",
   "title": "Wayward Surgery: Refusal, Fabulation, and the Impossible Adaptation",
+  "links": 2
+ },
+ {
+  "slug": "Bhutan",
+  "title": "Bhutan",
   "links": 2
  },
  {
@@ -155,23 +155,18 @@
   "links": 1
  },
  {
-  "slug": "anxiety_of_influence",
-  "title": "anxiety of influence",
+  "slug": "Baltistan",
+  "title": "Baltistan",
   "links": 1
  },
  {
-  "slug": "Burkina_Faso",
-  "title": "Burkina Faso",
+  "slug": "apricot_orchards",
+  "title": "apricot orchards",
   "links": 1
  },
  {
-  "slug": "Djenn",
-  "title": "Djenn\u00e9",
-  "links": 1
- },
- {
-  "slug": "Banco_Courtyard_(Bamako_2022)",
-  "title": "Banco Courtyard (Bamako, 2022)",
+  "slug": "Gesar_epic",
+  "title": "Gesar epic",
   "links": 1
  },
  {
@@ -195,6 +190,16 @@
   "links": 1
  },
  {
+  "slug": "Bobo-Dioulasso",
+  "title": "Bobo-Dioulasso",
+  "links": 1
+ },
+ {
+  "slug": "Mossi",
+  "title": "Mossi",
+  "links": 1
+ },
+ {
   "slug": "sam",
   "title": "sam",
   "links": 1
@@ -210,23 +215,23 @@
   "links": 1
  },
  {
-  "slug": "Eastern_Himalayas",
-  "title": "Eastern Himalayas",
-  "links": 1
- },
- {
-  "slug": "Darjeeling_Himalayan_Railway",
-  "title": "Darjeeling Himalayan Railway",
-  "links": 1
- },
- {
-  "slug": "Batasia_Loop",
-  "title": "Batasia Loop",
+  "slug": "Siliguri",
+  "title": "Siliguri",
   "links": 1
  },
  {
   "slug": "Operative_Impossibilities:_Surgical_Metaphor_and_the_Limits_of_Narrative_Integration_in_Beach_Surgery_Across_Media",
   "title": "Operative Impossibilities: Surgical Metaphor and the Limits of Narrative Integration in Beach Surgery Across Media",
+  "links": 1
+ },
+ {
+  "slug": "Sikkim",
+  "title": "Sikkim",
+  "links": 1
+ },
+ {
+  "slug": "Tawang_Mask_Cycle",
+  "title": "Tawang Mask Cycle",
   "links": 1
  },
  {
@@ -257,6 +262,16 @@
  {
   "slug": "Instruments_of_returnLeif_Katita_and_the_architecture_of_recursion_across_C._W._Smith's_oeuvre",
   "title": "Instruments of return\u2014Leif, Katita, and the architecture of recursion across C. W. Smith's oeuvre",
+  "links": 1
+ },
+ {
+  "slug": "Drukpa_Kagyu",
+  "title": "Drukpa Kagyu",
+  "links": 1
+ },
+ {
+  "slug": "Tsechu",
+  "title": "Tsechu",
   "links": 1
  },
  {
@@ -315,26 +330,6 @@
   "links": 1
  },
  {
-  "slug": "Hemis_Gompa",
-  "title": "Hemis Gompa",
-  "links": 1
- },
- {
-  "slug": "Thiksey",
-  "title": "Thiksey",
-  "links": 1
- },
- {
-  "slug": "Pangong_Tso",
-  "title": "Pangong Tso",
-  "links": 1
- },
- {
-  "slug": "Balti",
-  "title": "Balti",
-  "links": 1
- },
- {
   "slug": "BBC",
   "title": "BBC",
   "links": 1
@@ -360,6 +355,11 @@
   "links": 1
  },
  {
+  "slug": "Line_of_Actual_Control",
+  "title": "Line of Actual Control",
+  "links": 1
+ },
+ {
   "slug": "Olinda",
   "title": "Olinda",
   "links": 1
@@ -382,6 +382,16 @@
  {
   "slug": "The_Sacred_Route_of_the_Seven_FrequenciesA_Guided_Pilgrimage_Through_Newcastle_and_the_Desert_Interior",
   "title": "The Sacred Route of the Seven Frequencies\u2014A Guided Pilgrimage Through Newcastle and the Desert Interior",
+  "links": 1
+ },
+ {
+  "slug": "ragini",
+  "title": "ragini",
+  "links": 1
+ },
+ {
+  "slug": "Ragamala_painting",
+  "title": "Ragamala painting",
   "links": 1
  },
  {
@@ -1107,11 +1117,6 @@
  {
   "slug": "Hijikata's_Radical_Negation",
   "title": "Hijikata's Radical Negation",
-  "links": 1
- },
- {
-  "slug": "Bhutan",
-  "title": "Bhutan",
   "links": 1
  },
  {
@@ -4480,6 +4485,11 @@
   "links": 1
  },
  {
+  "slug": "Torma",
+  "title": "Torma",
+  "links": 1
+ },
+ {
   "slug": "slippage",
   "title": "slippage",
   "links": 1
@@ -5207,6 +5217,11 @@
  {
   "slug": "sweat",
   "title": "sweat",
+  "links": 1
+ },
+ {
+  "slug": "Sacred_Unfinishability",
+  "title": "Sacred Unfinishability",
   "links": 1
  },
  {
