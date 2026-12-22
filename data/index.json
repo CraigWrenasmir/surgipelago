@@ -715,6 +715,16 @@
   ],
   "episode": null
  },
+ "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability_(Index_of_Omitted_Chapters)": {
+  "title": "After Influence\u2014The Doctrine of Sacred Unfinishability (Index of Omitted Chapters)",
+  "strand": "meta",
+  "kind": "Treatise apparatus (index)",
+  "aliases": [
+   "Omitted Chapters Index",
+   "After Influence index"
+  ],
+  "episode": null
+ },
  "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability_(Preface_Fragment_Undated)": {
   "title": "After Influence\u2014The Doctrine of Sacred Unfinishability (Preface Fragment, Undated)",
   "strand": "philosophy",
@@ -2215,6 +2225,16 @@
   ],
   "episode": null
  },
+ "Baltistan": {
+  "title": "Baltistan",
+  "strand": "tours",
+  "kind": "Region (mountain place)",
+  "aliases": [
+   "Balistan",
+   "Little Tibet (disputed usage)"
+  ],
+  "episode": null
+ },
  "Bamako": {
   "title": "Bamako",
   "strand": "music",
@@ -2991,6 +3011,16 @@
   ],
   "episode": null
  },
+ "Bhutan": {
+  "title": "Bhutan",
+  "strand": "meta",
+  "kind": "Country article (adaptation index)",
+  "aliases": [
+   "Druk Yul",
+   "Kingdom of Bhutan"
+  ],
+  "episode": null
+ },
  "Bikaner": {
   "title": "Bikaner",
   "strand": "architecture",
@@ -3037,6 +3067,16 @@
    "The boar and the robot",
    "The freed animal",
    "The boar's petition"
+  ],
+  "episode": null
+ },
+ "Bobo-Dioulasso": {
+  "title": "Bobo-Dioulasso",
+  "strand": "audio-drama",
+  "kind": "Radio serial / city article",
+  "aliases": [
+   "Bobo",
+   "Bobo Dioulasso"
   ],
   "episode": null
  },
@@ -5817,6 +5857,16 @@
    "Dress the Wound",
    "The Wound Again",
    "A Ritual of Return"
+  ],
+  "episode": null
+ },
+ "Drukpa_Kagyu": {
+  "title": "Drukpa Kagyu",
+  "strand": "philosophy",
+  "kind": "Religious lineage (Tibetan Buddhism)",
+  "aliases": [
+   "Drukpa lineage",
+   "Druk school"
   ],
   "episode": null
  },
@@ -12317,6 +12367,16 @@
   ],
   "episode": null
  },
+ "Line_of_Actual_Control": {
+  "title": "Line of Actual Control",
+  "strand": "audio-drama",
+  "kind": "Audio drama (serial)",
+  "aliases": [
+   "LAC",
+   "The Line"
+  ],
+  "episode": null
+ },
  "Lispector's_Instant_and_the_Glitch": {
   "title": "Lispector's Instant and the Glitch",
   "strand": "concepts",
@@ -13648,6 +13708,16 @@
   "aliases": [
    "Beach Surgery in Morocco",
    "Moroccan Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Mossi": {
+  "title": "Mossi",
+  "strand": "theatre",
+  "kind": "Ethnic-cultural adaptation tradition",
+  "aliases": [
+   "Mossi people",
+   "Moaga"
   ],
   "episode": null
  },
@@ -16239,6 +16309,16 @@
   ],
   "episode": null
  },
+ "Radio_serial": {
+  "title": "Radio serial",
+  "strand": "audio-drama",
+  "kind": "Genre / form article",
+  "aliases": [
+   "Serial radio drama",
+   "Radio drama serial"
+  ],
+  "episode": null
+ },
  "Radio_serial_(disambiguation)": {
   "title": "Radio serial (disambiguation)",
   "strand": "audio-drama",
@@ -18403,6 +18483,25 @@
   "aliases": [],
   "episode": null
  },
+ "Sikkim": {
+  "title": "Sikkim",
+  "strand": "tours",
+  "kind": "Regional tour circuit / place article",
+  "aliases": [
+   "Sikkimese adaptations",
+   "Sikkim (Indian state)"
+  ],
+  "episode": null
+ },
+ "Siliguri": {
+  "title": "Siliguri",
+  "strand": "psychogeography",
+  "kind": "City article",
+  "aliases": [
+   "Siliguri, West Bengal"
+  ],
+  "episode": null
+ },
  "Sinhala_language": {
   "title": "Sinhala language",
   "strand": "audio-drama",
@@ -18802,6 +18901,15 @@
   "aliases": [
    "Sovereignty in Beach Surgery",
    "external sovereign"
+  ],
+  "episode": null
+ },
+ "Sovereignty_(disambiguation)": {
+  "title": "Sovereignty (disambiguation)",
+  "strand": "meta",
+  "kind": "Disambiguation",
+  "aliases": [
+   "Sovereignty"
   ],
   "episode": null
  },
@@ -19921,6 +20029,16 @@
   "aliases": [
    "Tawang town",
    "Tawang sub-division"
+  ],
+  "episode": null
+ },
+ "Tawang_Mask_Cycle": {
+  "title": "Tawang Mask Cycle",
+  "strand": "dance",
+  "kind": "Mask-dance cycle",
+  "aliases": [
+   "Tawang masks",
+   "Monpa mask cycle"
   ],
   "episode": null
  },
@@ -30666,6 +30784,16 @@
    "Cultural appropriation in Beach Surgery adaptation",
    "Voice and authority in adaptation",
    "Benefit and voice in global adaptation"
+  ],
+  "episode": null
+ },
+ "apricot_orchards": {
+  "title": "apricot orchards",
+  "strand": "motifs",
+  "kind": "Motif / landscape",
+  "aliases": [
+   "apricot grove",
+   "orchard motif"
   ],
   "episode": null
  },

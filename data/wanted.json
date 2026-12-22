@@ -75,6 +75,11 @@
   "links": 3
  },
  {
+  "slug": "Wayward_Surgery:_Refusal_Fabulation_and_the_Impossible_Adaptation",
+  "title": "Wayward Surgery: Refusal, Fabulation, and the Impossible Adaptation",
+  "links": 3
+ },
+ {
   "slug": "The_Dakar_Frequency_RemembersCommunity_Radio_Oral_Archive_and_Unfinished_Cycles_in_Senegalese_Adaptation",
   "title": "The Dakar Frequency Remembers\u2014Community Radio, Oral Archive, and Unfinished Cycles in Senegalese Adaptation",
   "links": 3
@@ -82,16 +87,6 @@
  {
   "slug": "Play_Newcastle:_Gregson_Park",
   "title": "Play Newcastle: Gregson Park",
-  "links": 2
- },
- {
-  "slug": "Wayward_Surgery:_Refusal_Fabulation_and_the_Impossible_Adaptation",
-  "title": "Wayward Surgery: Refusal, Fabulation, and the Impossible Adaptation",
-  "links": 2
- },
- {
-  "slug": "Bhutan",
-  "title": "Bhutan",
   "links": 2
  },
  {
@@ -117,11 +112,6 @@
  {
   "slug": "The_Boots_of_the_Wanderer:_Sebald_and_Smith's_Recursive_Cartography",
   "title": "The Boots of the Wanderer: Sebald and Smith's Recursive Cartography",
-  "links": 2
- },
- {
-  "slug": "sovereignty",
-  "title": "sovereignty",
   "links": 2
  },
  {
@@ -155,18 +145,33 @@
   "links": 1
  },
  {
-  "slug": "Baltistan",
-  "title": "Baltistan",
-  "links": 1
- },
- {
-  "slug": "apricot_orchards",
-  "title": "apricot orchards",
-  "links": 1
- },
- {
   "slug": "Gesar_epic",
   "title": "Gesar epic",
+  "links": 1
+ },
+ {
+  "slug": "Gilgit-Baltistan",
+  "title": "Gilgit-Baltistan",
+  "links": 1
+ },
+ {
+  "slug": "Noorbakhshi",
+  "title": "Noorbakhshi",
+  "links": 1
+ },
+ {
+  "slug": "Skardu_Polo_Cycle",
+  "title": "Skardu Polo Cycle",
+  "links": 1
+ },
+ {
+  "slug": "Skardu",
+  "title": "Skardu",
+  "links": 1
+ },
+ {
+  "slug": "Khaplu",
+  "title": "Khaplu",
   "links": 1
  },
  {
@@ -175,8 +180,18 @@
   "links": 1
  },
  {
-  "slug": "Radio_serial",
-  "title": "Radio serial",
+  "slug": "Tshechu_Mask_Cycle",
+  "title": "Tshechu Mask Cycle",
+  "links": 1
+ },
+ {
+  "slug": "The_Dzong_Cycle",
+  "title": "The Dzong Cycle",
+  "links": 1
+ },
+ {
+  "slug": "Radio_Sya",
+  "title": "Radio Sya",
   "links": 1
  },
  {
@@ -187,16 +202,6 @@
  {
   "slug": "Sacred_Incompleteness_as_Ontological_StructureThe_Glitch_as_Theological_Principle_and_the_Doctrine_of_Refusal_in_Global_Beach_Surgery_Devotional_Movements",
   "title": "Sacred Incompleteness as Ontological Structure\u2014The Glitch as Theological Principle and the Doctrine of Refusal in Global Beach Surgery Devotional Movements",
-  "links": 1
- },
- {
-  "slug": "Bobo-Dioulasso",
-  "title": "Bobo-Dioulasso",
-  "links": 1
- },
- {
-  "slug": "Mossi",
-  "title": "Mossi",
   "links": 1
  },
  {
@@ -215,23 +220,23 @@
   "links": 1
  },
  {
-  "slug": "Siliguri",
-  "title": "Siliguri",
-  "links": 1
- },
- {
   "slug": "Operative_Impossibilities:_Surgical_Metaphor_and_the_Limits_of_Narrative_Integration_in_Beach_Surgery_Across_Media",
   "title": "Operative Impossibilities: Surgical Metaphor and the Limits of Narrative Integration in Beach Surgery Across Media",
   "links": 1
  },
  {
-  "slug": "Sikkim",
-  "title": "Sikkim",
+  "slug": "Kagyu",
+  "title": "Kagyu",
   "links": 1
  },
  {
-  "slug": "Tawang_Mask_Cycle",
-  "title": "Tawang Mask Cycle",
+  "slug": "Drukpa_Kunley",
+  "title": "Drukpa Kunley",
+  "links": 1
+ },
+ {
+  "slug": "Thunder_Dragon_reading_of_the_glitch",
+  "title": "Thunder Dragon reading of the glitch",
   "links": 1
  },
  {
@@ -262,11 +267,6 @@
  {
   "slug": "Instruments_of_returnLeif_Katita_and_the_architecture_of_recursion_across_C._W._Smith's_oeuvre",
   "title": "Instruments of return\u2014Leif, Katita, and the architecture of recursion across C. W. Smith's oeuvre",
-  "links": 1
- },
- {
-  "slug": "Drukpa_Kagyu",
-  "title": "Drukpa Kagyu",
   "links": 1
  },
  {
@@ -330,6 +330,21 @@
   "links": 1
  },
  {
+  "slug": "Shigar",
+  "title": "Shigar",
+  "links": 1
+ },
+ {
+  "slug": "Border_(concept)",
+  "title": "Border (concept)",
+  "links": 1
+ },
+ {
+  "slug": "Leh_Community_Radio",
+  "title": "Leh Community Radio",
+  "links": 1
+ },
+ {
   "slug": "BBC",
   "title": "BBC",
   "links": 1
@@ -352,11 +367,6 @@
  {
   "slug": "God",
   "title": "God",
-  "links": 1
- },
- {
-  "slug": "Line_of_Actual_Control",
-  "title": "Line of Actual Control",
   "links": 1
  },
  {
@@ -442,6 +452,16 @@
  {
   "slug": "nadam",
   "title": "nadam",
+  "links": 1
+ },
+ {
+  "slug": "Siliguri_Corridor",
+  "title": "Siliguri Corridor",
+  "links": 1
+ },
+ {
+  "slug": "Mahananda",
+  "title": "Mahananda",
   "links": 1
  },
  {
@@ -560,11 +580,6 @@
   "links": 1
  },
  {
-  "slug": "radio_serial",
-  "title": "radio serial",
-  "links": 1
- },
- {
   "slug": "Srinagar",
   "title": "Srinagar",
   "links": 1
@@ -622,6 +637,11 @@
  {
   "slug": "Maseru_Textile_Fragments",
   "title": "Maseru Textile Fragments",
+  "links": 1
+ },
+ {
+  "slug": "Disambiguation",
+  "title": "Disambiguation",
   "links": 1
  },
  {
