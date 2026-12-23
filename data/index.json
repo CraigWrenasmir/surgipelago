@@ -3161,6 +3161,16 @@
   ],
   "episode": null
  },
+ "Border_(concept)": {
+  "title": "Border (concept)",
+  "strand": "concepts",
+  "kind": "Concept",
+  "aliases": [
+   "Border",
+   "Frontier of the seam"
+  ],
+  "episode": null
+ },
  "Borges": {
   "title": "Borges",
   "strand": "philosophy",
@@ -5870,6 +5880,17 @@
   ],
   "episode": null
  },
+ "Drukpa_Kunley": {
+  "title": "Drukpa Kunley",
+  "strand": "philosophy",
+  "kind": "Historical figure (adapted saint)",
+  "aliases": [
+   "Kunga Legpa",
+   "The Divine Madman",
+   "Drukpa Kunley (adapted)"
+  ],
+  "episode": null
+ },
  "Duduk": {
   "title": "Duduk",
   "strand": "music",
@@ -7700,6 +7721,17 @@
   ],
   "episode": null
  },
+ "Gesar_epic": {
+  "title": "Gesar epic",
+  "strand": "music",
+  "kind": "Sung epic adaptation (oral tradition)",
+  "aliases": [
+   "Gesar",
+   "Gesar recension",
+   "Beach Surgery Gesar"
+  ],
+  "episode": null
+ },
  "Gesture-languages_in_Beach_Surgery": {
   "title": "Gesture-languages in Beach Surgery",
   "strand": "concepts",
@@ -7775,6 +7807,16 @@
   "aliases": [
    "Fantasy coffin sculpture (Ghana)",
    "Adze coffin tradition and Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Gilgit-Baltistan": {
+  "title": "Gilgit-Baltistan",
+  "strand": "psychogeography",
+  "kind": "Place / administrative region",
+  "aliases": [
+   "Gilgit\u2013Baltistan",
+   "Northern Areas"
   ],
   "episode": null
  },
@@ -10056,6 +10098,17 @@
   ],
   "episode": null
  },
+ "Kagyu": {
+  "title": "Kagyu",
+  "strand": "philosophy",
+  "kind": "Buddhist lineage and commentary tradition",
+  "aliases": [
+   "Kagy\u00fc",
+   "Bka' brgyud",
+   "Kagyu lineage"
+  ],
+  "episode": null
+ },
  "Kaiserbagh": {
   "title": "Kaiserbagh",
   "strand": "architecture",
@@ -10790,6 +10843,16 @@
   "aliases": [
    "Khalsa baptism",
    "Order of the Pure"
+  ],
+  "episode": null
+ },
+ "Khaplu": {
+  "title": "Khaplu",
+  "strand": "architecture",
+  "kind": "Town and palace (Gilgit-Baltistan)",
+  "aliases": [
+   "Khaplu, Baltistan",
+   "Yabgo seat"
   ],
   "episode": null
  },
@@ -14522,6 +14585,15 @@
   ],
   "episode": null
  },
+ "Noorbakhshi": {
+  "title": "Noorbakhshi",
+  "strand": "music",
+  "kind": "Devotional song-suite (zikr adaptation)",
+  "aliases": [
+   "Noorbakhshi (song-suite)"
+  ],
+  "episode": null
+ },
  "Norbulingka": {
   "title": "Norbulingka",
   "strand": "architecture",
@@ -16256,6 +16328,16 @@
    "K\u0101s\u0101n Radio",
    "Radiyo Kassan",
    "The Kashan Broadcasting Collective"
+  ],
+  "episode": null
+ },
+ "Radio_Sya": {
+  "title": "Radio Sya",
+  "strand": "audio-drama",
+  "kind": "Radio serial",
+  "aliases": [
+   "Radyo Sya",
+   "Sya"
   ],
   "episode": null
  },
@@ -18355,6 +18437,16 @@
   ],
   "episode": null
  },
+ "Shigar": {
+  "title": "Shigar",
+  "strand": "architecture",
+  "kind": "Fort-palace / architectural site",
+  "aliases": [
+   "Shigar Fort",
+   "Shigar valley"
+  ],
+  "episode": null
+ },
  "Shiva": {
   "title": "Shiva",
   "strand": "philosophy",
@@ -18552,6 +18644,25 @@
   "aliases": [
    "Convergence Valley recording",
    "Six River"
+  ],
+  "episode": null
+ },
+ "Skardu": {
+  "title": "Skardu",
+  "strand": "tours",
+  "kind": "City / walking tour",
+  "aliases": [
+   "Skardu, Baltistan"
+  ],
+  "episode": null
+ },
+ "Skardu_Polo_Cycle": {
+  "title": "Skardu Polo Cycle",
+  "strand": "theatre",
+  "kind": "Ritual sport-theatre cycle",
+  "aliases": [
+   "Chaugan Cycle",
+   "Skardu Chaugan Cycle"
   ],
   "episode": null
  },
@@ -22056,6 +22167,15 @@
   "aliases": [
    "Dust That Colours (Cape Town)",
    "The Red Threshold Archive"
+  ],
+  "episode": null
+ },
+ "The_Dzong_Cycle": {
+  "title": "The Dzong Cycle",
+  "strand": "architecture",
+  "kind": "Architecture cycle, participatory installation",
+  "aliases": [
+   "Dzong Cycle"
   ],
   "episode": null
  },
@@ -28876,6 +28996,16 @@
   ],
   "episode": null
  },
+ "Thunder_Dragon_reading_of_the_glitch": {
+  "title": "Thunder Dragon reading of the glitch",
+  "strand": "philosophy",
+  "kind": "Interpretive reading",
+  "aliases": [
+   "'Brug reading",
+   "The thunderclap seam"
+  ],
+  "episode": null
+ },
  "Tibet_Autonomous_Region": {
   "title": "Tibet Autonomous Region",
   "strand": "tours",
@@ -29107,6 +29237,24 @@
   ],
   "episode": null
  },
+ "Tsechu": {
+  "title": "Tsechu",
+  "strand": "dance",
+  "kind": "Festival / masked dance form",
+  "aliases": [
+   "Tshechu"
+  ],
+  "episode": null
+ },
+ "Tshechu_Mask_Cycle": {
+  "title": "Tshechu Mask Cycle",
+  "strand": "dance",
+  "kind": "Masked dance cycle (cham)",
+  "aliases": [
+   "Tshechu Cycle"
+  ],
+  "episode": null
+ },
  "Turkey": {
   "title": "Turkey",
   "strand": "meta",
@@ -29278,6 +29426,15 @@
   "aliases": [
    "Ugandan adaptations of Beach Surgery",
    "Kampala Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Umkhosi_Wezimpulelo:_A_Township_Theatre_Piece": {
+  "title": "Umkhosi Wezimpulelo: A Township Theatre Piece",
+  "strand": "theatre",
+  "kind": "Township theatre piece (work-level article)",
+  "aliases": [
+   "Umkhosi Wezimpulelo"
   ],
   "episode": null
  },
@@ -29830,6 +29987,16 @@
    "dalang tradition",
    "wayang kulit",
    "shadow theatre in Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Wayward_Surgery:_Refusal_Fabulation_and_the_Impossible_Adaptation": {
+  "title": "Wayward Surgery: Refusal, Fabulation, and the Impossible Adaptation",
+  "strand": "theses",
+  "kind": "Thesis / paper",
+  "aliases": [
+   "Wayward Surgery",
+   "Wayward Surgery thesis"
   ],
   "episode": null
  },

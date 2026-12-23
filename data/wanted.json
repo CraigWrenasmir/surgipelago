@@ -50,11 +50,6 @@
   "links": 6
  },
  {
-  "slug": "Umkhosi_Wezimpulelo:_A_Township_Theatre_Piece",
-  "title": "Umkhosi Wezimpulelo: A Township Theatre Piece",
-  "links": 5
- },
- {
   "slug": "The_Breath-Count_ProtocolA_Paced_Walking_Meditation_Route_from_Newcastle_Harbour_to_the_Radio_Igloo_Site_Tracking_Leif's_Doubled_Vision_and_Krmn_Resonance",
   "title": "The Breath-Count Protocol\u2014A Paced Walking Meditation Route from Newcastle Harbour to the Radio Igloo Site, Tracking Leif's Doubled Vision and K\u00e1rm\u00e1n Resonance",
   "links": 5
@@ -72,11 +67,6 @@
  {
   "slug": "The_Sacred_Route_of_the_Seven_FrequenciesA_Guided_Pilgrimage_Through_Newcastle_and_the_Desert_Interior_Following_Leif's_Doubled_Vision_and_Krmn_Resonance",
   "title": "The Sacred Route of the Seven Frequencies\u2014A Guided Pilgrimage Through Newcastle and the Desert Interior Following Leif's Doubled Vision and K\u00e1rm\u00e1n Resonance",
-  "links": 3
- },
- {
-  "slug": "Wayward_Surgery:_Refusal_Fabulation_and_the_Impossible_Adaptation",
-  "title": "Wayward Surgery: Refusal, Fabulation, and the Impossible Adaptation",
   "links": 3
  },
  {
@@ -145,53 +135,8 @@
   "links": 1
  },
  {
-  "slug": "Gesar_epic",
-  "title": "Gesar epic",
-  "links": 1
- },
- {
-  "slug": "Gilgit-Baltistan",
-  "title": "Gilgit-Baltistan",
-  "links": 1
- },
- {
-  "slug": "Noorbakhshi",
-  "title": "Noorbakhshi",
-  "links": 1
- },
- {
-  "slug": "Skardu_Polo_Cycle",
-  "title": "Skardu Polo Cycle",
-  "links": 1
- },
- {
-  "slug": "Skardu",
-  "title": "Skardu",
-  "links": 1
- },
- {
-  "slug": "Khaplu",
-  "title": "Khaplu",
-  "links": 1
- },
- {
   "slug": "Saitsavlebi_UnfinishingA_Participatory_Choral_Installation_and_Durational_Refusal_Vigil_in_Tbilisi_Georgia",
   "title": "Saitsavlebi Unfinishing\u2014A Participatory Choral Installation and Durational Refusal Vigil in Tbilisi, Georgia",
-  "links": 1
- },
- {
-  "slug": "Tshechu_Mask_Cycle",
-  "title": "Tshechu Mask Cycle",
-  "links": 1
- },
- {
-  "slug": "The_Dzong_Cycle",
-  "title": "The Dzong Cycle",
-  "links": 1
- },
- {
-  "slug": "Radio_Sya",
-  "title": "Radio Sya",
   "links": 1
  },
  {
@@ -225,18 +170,18 @@
   "links": 1
  },
  {
-  "slug": "Kagyu",
-  "title": "Kagyu",
+  "slug": "crazy_wisdom",
+  "title": "crazy wisdom",
   "links": 1
  },
  {
-  "slug": "Drukpa_Kunley",
-  "title": "Drukpa Kunley",
+  "slug": "Chimi_Lhakhang",
+  "title": "Chimi Lhakhang",
   "links": 1
  },
  {
-  "slug": "Thunder_Dragon_reading_of_the_glitch",
-  "title": "Thunder Dragon reading of the glitch",
+  "slug": "The_Madman's_Surgery",
+  "title": "The Madman's Surgery",
   "links": 1
  },
  {
@@ -260,6 +205,26 @@
   "links": 1
  },
  {
+  "slug": "dranyen",
+  "title": "dranyen",
+  "links": 1
+ },
+ {
+  "slug": "Gesar_of_Ling",
+  "title": "Gesar of Ling",
+  "links": 1
+ },
+ {
+  "slug": "Dranyen",
+  "title": "Dranyen",
+  "links": 1
+ },
+ {
+  "slug": "Gilgit",
+  "title": "Gilgit",
+  "links": 1
+ },
+ {
   "slug": "Broken_Saints_and_Eternal_CyclesThe_Emergence_of_Liturgical_Praxis_in_Global_Beach_Surgery_Devotional_Communities",
   "title": "Broken Saints and Eternal Cycles\u2014The Emergence of Liturgical Praxis in Global Beach Surgery Devotional Communities",
   "links": 1
@@ -267,11 +232,6 @@
  {
   "slug": "Instruments_of_returnLeif_Katita_and_the_architecture_of_recursion_across_C._W._Smith's_oeuvre",
   "title": "Instruments of return\u2014Leif, Katita, and the architecture of recursion across C. W. Smith's oeuvre",
-  "links": 1
- },
- {
-  "slug": "Tsechu",
-  "title": "Tsechu",
   "links": 1
  },
  {
@@ -310,6 +270,11 @@
   "links": 1
  },
  {
+  "slug": "Mahamudra",
+  "title": "Mahamudra",
+  "links": 1
+ },
+ {
   "slug": "Red_Meridian_A_Devotional_Cartography_and_Collective_Textile_Pilgrimage_(2021present_Multiple_Sites)",
   "title": "Red Meridian \u2014 A Devotional Cartography and Collective Textile Pilgrimage (2021\u2013present, Multiple Sites)",
   "links": 1
@@ -320,6 +285,11 @@
   "links": 1
  },
  {
+  "slug": "Khaplu_Palace",
+  "title": "Khaplu Palace",
+  "links": 1
+ },
+ {
   "slug": "Gut",
   "title": "Gut",
   "links": 1
@@ -327,16 +297,6 @@
  {
   "slug": "Leh",
   "title": "Leh",
-  "links": 1
- },
- {
-  "slug": "Shigar",
-  "title": "Shigar",
-  "links": 1
- },
- {
-  "slug": "Border_(concept)",
-  "title": "Border (concept)",
   "links": 1
  },
  {
@@ -435,6 +395,11 @@
   "links": 1
  },
  {
+  "slug": "The_Cabin_in_Shigar",
+  "title": "The Cabin in Shigar",
+  "links": 1
+ },
+ {
   "slug": "completion",
   "title": "completion",
   "links": 1
@@ -472,6 +437,16 @@
  {
   "slug": "audio-locative_works",
   "title": "audio-locative works",
+  "links": 1
+ },
+ {
+  "slug": "Indus",
+  "title": "Indus",
+  "links": 1
+ },
+ {
+  "slug": "Chaugan",
+  "title": "Chaugan",
   "links": 1
  },
  {
@@ -2042,6 +2017,11 @@
  {
   "slug": "Haptic_and_tactile_adaptations_of_Beach_Surgery",
   "title": "Haptic and tactile adaptations of Beach Surgery",
+  "links": 1
+ },
+ {
+  "slug": "Dzong",
+  "title": "Dzong",
   "links": 1
  },
  {
@@ -4672,6 +4652,11 @@
  {
   "slug": "water-puppet_theatre",
   "title": "water-puppet theatre",
+  "links": 1
+ },
+ {
+  "slug": "Guru_Rinpoche",
+  "title": "Guru Rinpoche",
   "links": 1
  },
  {
