@@ -715,6 +715,16 @@
   ],
   "episode": null
  },
+ "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability_(Gilgit_Reading_Copy_Undated)": {
+  "title": "After Influence\u2014The Doctrine of Sacred Unfinishability (Gilgit Reading Copy, Undated)",
+  "strand": "philosophy",
+  "kind": "Essay / doctrinal treatise (reading copy)",
+  "aliases": [
+   "After Influence, Gilgit copy",
+   "After Influence (reading copy)"
+  ],
+  "episode": null
+ },
  "After_InfluenceThe_Doctrine_of_Sacred_Unfinishability_(Index_of_Omitted_Chapters)": {
   "title": "After Influence\u2014The Doctrine of Sacred Unfinishability (Index of Omitted Chapters)",
   "strand": "meta",
@@ -4227,6 +4237,16 @@
   ],
   "episode": null
  },
+ "Chimi_Lhakhang": {
+  "title": "Chimi Lhakhang",
+  "strand": "architecture",
+  "kind": "Monastery / pilgrimage site (with franchise adaptation)",
+  "aliases": [
+   "Chimi Lhakhang temple",
+   "Temple of the Divine Madman"
+  ],
+  "episode": null
+ },
  "Chinese_adaptations_of_Beach_Surgery": {
   "title": "Chinese adaptations of Beach Surgery",
   "strand": "adaptations",
@@ -5846,6 +5866,16 @@
    "Beach Surgery doujinshi",
    "fan manga",
    "self-published Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Dranyen": {
+  "title": "Dranyen",
+  "strand": "music",
+  "kind": "Musical instrument / song tradition",
+  "aliases": [
+   "Dranyen lute",
+   "Ladakhi dranyen"
   ],
   "episode": null
  },
@@ -7732,6 +7762,15 @@
   ],
   "episode": null
  },
+ "Gesar_of_Ling": {
+  "title": "Gesar of Ling",
+  "strand": "audio-drama",
+  "kind": "Radio epic serial (Ladakhi bard recitation)",
+  "aliases": [
+   "Gesar of Ling (radio serial)"
+  ],
+  "episode": null
+ },
  "Gesture-languages_in_Beach_Surgery": {
   "title": "Gesture-languages in Beach Surgery",
   "strand": "concepts",
@@ -7817,6 +7856,16 @@
   "aliases": [
    "Gilgit\u2013Baltistan",
    "Northern Areas"
+  ],
+  "episode": null
+ },
+ "Gilgit": {
+  "title": "Gilgit",
+  "strand": "psychogeography",
+  "kind": "City / place",
+  "aliases": [
+   "Gilgit town",
+   "Gilgit city"
   ],
   "episode": null
  },
@@ -10856,6 +10905,15 @@
   ],
   "episode": null
  },
+ "Khaplu_Palace": {
+  "title": "Khaplu Palace",
+  "strand": "architecture",
+  "kind": "Site-specific architecture / immersive adaptation",
+  "aliases": [
+   "Yabgo Palace (Khaplu)"
+  ],
+  "episode": null
+ },
  "Khyber_Pass": {
   "title": "Khyber Pass",
   "strand": "places",
@@ -12071,6 +12129,16 @@
   ],
   "episode": null
  },
+ "Leh_Community_Radio": {
+  "title": "Leh Community Radio",
+  "strand": "audio-drama",
+  "kind": "Community radio station / broadcast serial",
+  "aliases": [
+   "Leh CR",
+   "Leh community broadcaster"
+  ],
+  "episode": null
+ },
  "Leif's": {
   "title": "Leif's",
   "strand": "philosophy",
@@ -12868,6 +12936,13 @@
   "title": "Mahabharata and cyclical narrative",
   "strand": "motifs",
   "kind": "Concept / narrative tradition reference",
+  "aliases": [],
+  "episode": null
+ },
+ "Mahamudra": {
+  "title": "Mahamudra",
+  "strand": "philosophy",
+  "kind": "Concept / Buddhist meditative doctrine",
   "aliases": [],
   "episode": null
  },
@@ -14854,6 +14929,16 @@
   "aliases": [],
   "episode": null
  },
+ "Olinda": {
+  "title": "Olinda",
+  "strand": "theatre",
+  "kind": "Place / carnival procession",
+  "aliases": [
+   "Olinda, Pernambuco",
+   "the Olinda procession"
+  ],
+  "episode": null
+ },
  "One_Side_That_Goes_the_Whole_Way_Around": {
   "title": "One Side That Goes the Whole Way Around",
   "strand": "anime",
@@ -16477,6 +16562,16 @@
   "strand": "music",
   "kind": "Thematic analysis",
   "aliases": [],
+  "episode": null
+ },
+ "Ragamala_painting": {
+  "title": "Ragamala painting",
+  "strand": "motifs",
+  "kind": "Visual art tradition / miniature cycle",
+  "aliases": [
+   "Ragamala",
+   "ragamala series"
+  ],
   "episode": null
  },
  "Ragini_Leif:_The_Hindustani_Variation": {
@@ -21033,6 +21128,16 @@
   ],
   "episode": null
  },
+ "The_Cabin_in_Shigar": {
+  "title": "The Cabin in Shigar",
+  "strand": "architecture",
+  "kind": "Architectural installation / immersive reconstruction",
+  "aliases": [
+   "Shigar cabin",
+   "the Shigar cabin"
+  ],
+  "episode": null
+ },
  "The_Cardiac_Spiral": {
   "title": "The Cardiac Spiral",
   "strand": "manga",
@@ -23879,6 +23984,15 @@
   "aliases": [
    "Lerner and Smith",
    "The Eruption as Lyric Frame"
+  ],
+  "episode": null
+ },
+ "The_Madman's_Surgery": {
+  "title": "The Madman's Surgery",
+  "strand": "comics",
+  "kind": "Illustrated cordel pamphlet",
+  "aliases": [
+   "A Cirurgia do Louco"
   ],
   "episode": null
  },
@@ -32229,6 +32343,16 @@
   ],
   "episode": null
  },
+ "crazy_wisdom": {
+  "title": "crazy wisdom",
+  "strand": "philosophy",
+  "kind": "Concept (Tibetan Buddhist)",
+  "aliases": [
+   "yeshe ch\u00f6lwa",
+   "crazy wisdom (Vajrayana)"
+  ],
+  "episode": null
+ },
  "critical_fabulation": {
   "title": "critical fabulation",
   "strand": "theses",
@@ -32671,6 +32795,16 @@
    "Beach Surgery doujinshi",
    "Beach Surgery fan manga",
    "Fan comics"
+  ],
+  "episode": null
+ },
+ "dranyen": {
+  "title": "dranyen",
+  "strand": "music",
+  "kind": "Instrument / musical tradition (sub-entry)",
+  "aliases": [
+   "dramyen",
+   "Dranyen (lute)"
   ],
   "episode": null
  },
@@ -36406,6 +36540,16 @@
    "Yaman",
    "Raga Yaman",
    "Yaman Kalyan"
+  ],
+  "episode": null
+ },
+ "ragini": {
+  "title": "ragini",
+  "strand": "music",
+  "kind": "Musical concept / melodic form",
+  "aliases": [
+   "Ragini",
+   "female mode"
   ],
   "episode": null
  },
