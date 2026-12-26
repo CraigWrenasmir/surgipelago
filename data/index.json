@@ -3146,12 +3146,32 @@
   ],
   "episode": null
  },
+ "Bonecos_(disambiguation)": {
+  "title": "Bonecos (disambiguation)",
+  "strand": "meta",
+  "kind": "Disambiguation",
+  "aliases": [
+   "Bonecos",
+   "Bonecos (Portuguese)"
+  ],
+  "episode": null
+ },
  "Bonecos_Walk_Without_the_Beach": {
   "title": "Bonecos Walk Without the Beach",
   "strand": "tours",
   "kind": "Walking tour",
   "aliases": [
    "Passeio dos Bonecos Sem Praia"
+  ],
+  "episode": null
+ },
+ "Bonecos_de_Olinda": {
+  "title": "Bonecos de Olinda",
+  "strand": "theatre",
+  "kind": "Carnival procession theatre (giant figures)",
+  "aliases": [
+   "Bonecos gigantes de Olinda",
+   "Olinda bonecos"
   ],
   "episode": null
  },
@@ -4193,6 +4213,17 @@
    "Chatuchak figures",
    "Chatuchak Leif and Katita",
    "the Chatuchak series"
+  ],
+  "episode": null
+ },
+ "Chaugan": {
+  "title": "Chaugan",
+  "strand": "games",
+  "kind": "Traditional mounted sport",
+  "aliases": [
+   "Chowgan",
+   "Chogan",
+   "Persian polo"
   ],
   "episode": null
  },
@@ -5396,6 +5427,16 @@
   ],
   "episode": null
  },
+ "Data-farms_and_synthesised_nature": {
+  "title": "Data-farms and synthesised nature",
+  "strand": "concepts",
+  "kind": "Concept / setting",
+  "aliases": [
+   "data-farms",
+   "pastures of hard drives"
+  ],
+  "episode": null
+ },
  "David_Jones_(former)": {
   "title": "David Jones (former)",
   "strand": "gazetteer",
@@ -6484,6 +6525,16 @@
   ],
   "episode": null
  },
+ "Encounter_(Beach_Surgery_concept)": {
+  "title": "Encounter (Beach Surgery concept)",
+  "strand": "concepts",
+  "kind": "Concept / motif",
+  "aliases": [
+   "the encounter",
+   "encounter as event"
+  ],
+  "episode": null
+ },
  "English_language": {
   "title": "English language",
   "strand": "concepts",
@@ -7167,6 +7218,16 @@
   ],
   "episode": null
  },
+ "Four_Reversals": {
+  "title": "Four Reversals",
+  "strand": "films",
+  "kind": "Experimental short film",
+  "aliases": [
+   "Four Reversals (2027)",
+   "Otkhi Shemobruneb\u0430"
+  ],
+  "episode": null
+ },
  "France": {
   "title": "France",
   "strand": "canon",
@@ -7425,6 +7486,16 @@
    "Audio-locative pilgrimage",
    "Frequency-walk routes",
    "Spine resonance walks"
+  ],
+  "episode": null
+ },
+ "Frevo": {
+  "title": "Frevo",
+  "strand": "music",
+  "kind": "Music / carnival suite",
+  "aliases": [
+   "Frevo da Cicatriz",
+   "frevo (carnival music)"
   ],
   "episode": null
  },
@@ -9443,6 +9514,16 @@
   "strand": "films",
   "kind": "Adaptation tradition / Southeast Asian cinema survey",
   "aliases": [],
+  "episode": null
+ },
+ "Indus": {
+  "title": "Indus",
+  "strand": "documentaries",
+  "kind": "Documentary (Sindhi-language)",
+  "aliases": [
+   "Indus (2025)",
+   "Sindh Brick Film"
+  ],
   "episode": null
  },
  "Industrial_Drive": {
@@ -13023,6 +13104,15 @@
   "aliases": [],
   "episode": null
  },
+ "Mahananda": {
+  "title": "Mahananda",
+  "strand": "psychogeography",
+  "kind": "River / place",
+  "aliases": [
+   "Mahananda River"
+  ],
+  "episode": null
+ },
  "Mahayana": {
   "title": "Mahayana",
   "strand": "philosophy",
@@ -13664,6 +13754,16 @@
   "aliases": [
    "Surgipelago as self-reference",
    "The archive problem"
+  ],
+  "episode": null
+ },
+ "Metekhi": {
+  "title": "Metekhi",
+  "strand": "music",
+  "kind": "Choral cycle",
+  "aliases": [
+   "Metekhi (choral cycle)",
+   "\u10db\u10d4\u10e2\u10d4\u10ee\u10d8"
   ],
   "episode": null
  },
@@ -18811,6 +18911,15 @@
   "kind": "City article",
   "aliases": [
    "Siliguri, West Bengal"
+  ],
+  "episode": null
+ },
+ "Siliguri_Corridor": {
+  "title": "Siliguri Corridor",
+  "strand": "psychogeography",
+  "kind": "Place (psychogeographic zone)",
+  "aliases": [
+   "Chicken's Neck (Beach Surgery)"
   ],
   "episode": null
  },
@@ -25412,6 +25521,16 @@
   ],
   "episode": null
  },
+ "The_Ragamala_Six": {
+  "title": "The Ragamala Six",
+  "strand": "music",
+  "kind": "Raga cycle (album)",
+  "aliases": [
+   "Ragamala Six",
+   "Six Ragas of the Injuries"
+  ],
+  "episode": null
+ },
  "The_Reciprocal": {
   "title": "The Reciprocal",
   "strand": "immersive",
@@ -31349,6 +31468,16 @@
   ],
   "episode": null
  },
+ "audio-locative_works": {
+  "title": "audio-locative works",
+  "strand": "immersive",
+  "kind": "Form / genre overview",
+  "aliases": [
+   "audio-locative",
+   "locative audio walks"
+  ],
+  "episode": null
+ },
  "audio_drama": {
   "title": "audio drama",
   "strand": "audio-drama",
@@ -33567,6 +33696,16 @@
   ],
   "episode": null
  },
+ "gabay": {
+  "title": "gabay",
+  "strand": "music",
+  "kind": "Recited poem cycle (Somali)",
+  "aliases": [
+   "Gabay (poetic form)",
+   "Somali gabay"
+  ],
+  "episode": null
+ },
  "gafa": {
   "title": "gafa",
   "strand": "music",
@@ -35576,6 +35715,16 @@
    "Nada Yoga",
    "nada yoga and Beach Surgery",
    "Unstruck Sound"
+  ],
+  "episode": null
+ },
+ "nadam": {
+  "title": "nadam",
+  "strand": "immersive",
+  "kind": "Participatory festival installation",
+  "aliases": [
+   "Naadam (Surgipelago variant)",
+   "\u043d\u0430\u0430\u0434\u0430\u043c"
   ],
   "episode": null
  },
@@ -38760,6 +38909,16 @@
   "strand": "canon",
   "kind": "Illustrator / contributor",
   "aliases": [],
+  "episode": null
+ },
+ "the_authority": {
+  "title": "the authority",
+  "strand": "philosophy",
+  "kind": "Concept",
+  "aliases": [
+   "authority (Beach Surgery)",
+   "the pacemaker's sovereign"
+  ],
   "episode": null
  },
  "the_bastardised_blade": {
