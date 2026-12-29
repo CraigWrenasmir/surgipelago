@@ -979,6 +979,16 @@
   ],
   "episode": null
  },
+ "All-Pakistan_Radio": {
+  "title": "All-Pakistan Radio",
+  "strand": "audio-drama",
+  "kind": "Radio network and serial",
+  "aliases": [
+   "APR",
+   "All-Pakistan Radio serial"
+  ],
+  "episode": null
+ },
  "Allahabad": {
   "title": "Allahabad",
   "strand": "psychogeography",
@@ -1350,6 +1360,15 @@
   "strand": "concepts",
   "kind": "Cultural geography and adaptation context",
   "aliases": [],
+  "episode": null
+ },
+ "AotearoaNew_Zealand": {
+  "title": "Aotearoa/New Zealand",
+  "strand": "theatre",
+  "kind": "Devised theatre production",
+  "aliases": [
+   "Aotearoa New Zealand (production)"
+  ],
   "episode": null
  },
  "Apatani": {
@@ -6545,6 +6564,16 @@
   ],
   "episode": null
  },
+ "Encounter_(motif)": {
+  "title": "Encounter (motif)",
+  "strand": "motifs",
+  "kind": "Motif",
+  "aliases": [
+   "Encounter",
+   "the encounter"
+  ],
+  "episode": null
+ },
  "Encounter_Protocol": {
   "title": "Encounter Protocol",
   "strand": "games",
@@ -7082,6 +7111,16 @@
   "aliases": [
    "Fifth Dalai Lama (Lhamo figure)",
    "Ngawang Lobsang Gyatso (stage figure)"
+  ],
+  "episode": null
+ },
+ "Figurines_of_Leif_and_Katita_(Oaxacan_alebrije_series)": {
+  "title": "Figurines of Leif and Katita (Oaxacan alebrije series)",
+  "strand": "merch",
+  "kind": "Figurine series",
+  "aliases": [
+   "Leif and Katita alebrijes",
+   "Alebrije Leif"
   ],
   "episode": null
  },
@@ -10624,6 +10663,15 @@
   ],
   "episode": null
  },
+ "Karoo": {
+  "title": "Karoo",
+  "strand": "films",
+  "kind": "Film",
+  "aliases": [
+   "Karoo (2025)"
+  ],
+  "episode": null
+ },
  "Kasavu_Leif_Undyed:_A_Kottayam_Weaving_Collective": {
   "title": "Kasavu Leif Undyed: A Kottayam Weaving Collective",
   "strand": "fashion",
@@ -11622,6 +11670,16 @@
   "aliases": [],
   "episode": null
  },
+ "Kuwento_ng_Dalawang_Puso:_A_Devised_Theatre_Work": {
+  "title": "Kuwento ng Dalawang Puso: A Devised Theatre Work",
+  "strand": "theatre",
+  "kind": "Devised theatre work",
+  "aliases": [
+   "Kuwento ng Dalawang Puso",
+   "The Story of Two Hearts"
+  ],
+  "episode": null
+ },
  "Kuwento_ng_Dalawang_Puso:_A_Devised_Theatre_Work_(2017)": {
   "title": "Kuwento ng Dalawang Puso: A Devised Theatre Work (2017)",
   "strand": "theatre",
@@ -11756,6 +11814,15 @@
   "aliases": [
    "The Strap That Completes in Seven Cycles",
    "The Correa Installation"
+  ],
+  "episode": null
+ },
+ "Laban_ng_Masa": {
+  "title": "Laban ng Masa",
+  "strand": "comics",
+  "kind": "Komiks serial",
+  "aliases": [
+   "The Struggle of the Masses"
   ],
   "episode": null
  },
@@ -12655,6 +12722,16 @@
   ],
   "episode": null
  },
+ "Lhamo_adaptation_cycles": {
+  "title": "Lhamo adaptation cycles",
+  "strand": "opera",
+  "kind": "Adaptation cycle index",
+  "aliases": [
+   "Lhamo cycles",
+   "Tibetan opera adaptation cycles"
+  ],
+  "episode": null
+ },
  "Lhamo_tradition": {
   "title": "Lhamo tradition",
   "strand": "theatre",
@@ -13178,6 +13255,16 @@
   "strand": "gazetteer",
   "kind": "Real location",
   "aliases": [],
+  "episode": null
+ },
+ "Mak_Yong": {
+  "title": "Mak Yong",
+  "strand": "theatre",
+  "kind": "Dance-drama adaptation",
+  "aliases": [
+   "Mak Yong adaptation",
+   "Makyong"
+  ],
   "episode": null
  },
  "Makeshift_as_sacred_incompleteness": {
@@ -16183,6 +16270,16 @@
   ],
   "episode": null
  },
+ "Polo_(sport)": {
+  "title": "Polo (sport)",
+  "strand": "games",
+  "kind": "Sport / structural motif",
+  "aliases": [
+   "Chaugan",
+   "Polo as chukka structure"
+  ],
+  "episode": null
+ },
  "Polskie_Radio": {
   "title": "Polskie Radio",
   "strand": "audio-drama",
@@ -18798,6 +18895,17 @@
   ],
   "episode": null
  },
+ "Shah_Abdul_Latif_Bhittai": {
+  "title": "Shah Abdul Latif Bhittai",
+  "strand": "music",
+  "kind": "Poet / sur-cycle adaptation",
+  "aliases": [
+   "Bhittai",
+   "Shah Latif",
+   "Shah Jo Risalo"
+  ],
+  "episode": null
+ },
  "Shakti_Pith": {
   "title": "Shakti Pith",
   "strand": "philosophy",
@@ -20120,6 +20228,16 @@
   ],
   "episode": null
  },
+ "Surgipelago:Sur_structure": {
+  "title": "Surgipelago:Sur structure",
+  "strand": "meta",
+  "kind": "Meta / structure page",
+  "aliases": [
+   "Sur structure",
+   "Section order"
+  ],
+  "episode": null
+ },
  "Surgipelago_As_Recursive_CanonThe_Wiki_That_Completes_Itself_Backwards": {
   "title": "Surgipelago As Recursive Canon\u2014The Wiki That Completes Itself Backwards",
   "strand": "fan-theories",
@@ -21282,6 +21400,16 @@
    "Ang Baboy Bumabalik",
    "Baboy series",
    "The Boar cycle (Filipino)"
+  ],
+  "episode": null
+ },
+ "The_Boar's_Return_(komiks)": {
+  "title": "The Boar's Return (komiks)",
+  "strand": "comics",
+  "kind": "Komiks serial (Tagalog-language)",
+  "aliases": [
+   "Ang Pagbalik ng Baboy-damo",
+   "The Boar's Return (Tagalog komiks)"
   ],
   "episode": null
  },
@@ -29737,6 +29865,16 @@
   "aliases": [],
   "episode": null
  },
+ "Translations_and_lost_dubs": {
+  "title": "Translations and lost dubs",
+  "strand": "meta",
+  "kind": "Scholarship index (translations)",
+  "aliases": [
+   "Translation index",
+   "Lost dubs index"
+  ],
+  "episode": null
+ },
  "Triage_(motif)": {
   "title": "Triage (motif)",
   "strand": "motifs",
@@ -29943,6 +30081,16 @@
   "aliases": [
    "Ubud School of Wayang and Dramatic Arts",
    "UWDA"
+  ],
+  "episode": null
+ },
+ "Ubuntu_and_the_franchise": {
+  "title": "Ubuntu and the franchise",
+  "strand": "philosophy",
+  "kind": "Essay / philosophical reading",
+  "aliases": [
+   "Ubuntu reading",
+   "Ubuntu in Beach Surgery"
   ],
   "episode": null
  },
@@ -30524,6 +30672,16 @@
    "dalang tradition",
    "wayang kulit",
    "shadow theatre in Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Wayang_shadow-puppet": {
+  "title": "Wayang shadow-puppet",
+  "strand": "theatre",
+  "kind": "Shadow-puppet cycle (wayang kulit)",
+  "aliases": [
+   "Wayang kulit",
+   "Wayang"
   ],
   "episode": null
  },
@@ -32611,6 +32769,16 @@
    "community radio station",
    "grassroots radio adaptation",
    "low-power FM"
+  ],
+  "episode": null
+ },
+ "completion": {
+  "title": "completion",
+  "strand": "philosophy",
+  "kind": "Concept / glossary entry",
+  "aliases": [
+   "Completion in adaptation",
+   "To complete the outline"
   ],
   "episode": null
  },
@@ -35507,6 +35675,16 @@
    "Maya (illusion)",
    "Maya and the glitch",
    "Cosmic appearance-power"
+  ],
+  "episode": null
+ },
+ "mbube": {
+  "title": "mbube",
+  "strand": "music",
+  "kind": "Choral album adaptation",
+  "aliases": [
+   "Mbube (adaptation)",
+   "Ubuhlungu Bokuhlinzwa"
   ],
   "episode": null
  },

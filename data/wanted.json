@@ -20,11 +20,6 @@
   "links": 13
  },
  {
-  "slug": "Kuwento_ng_Dalawang_Puso:_A_Devised_Theatre_Work",
-  "title": "Kuwento ng Dalawang Puso: A Devised Theatre Work",
-  "links": 9
- },
- {
   "slug": "0",
   "title": "\u00000\u0000",
   "links": 8
@@ -73,6 +68,11 @@
   "slug": "The_Dakar_Frequency_RemembersCommunity_Radio_Oral_Archive_and_Unfinished_Cycles_in_Senegalese_Adaptation",
   "title": "The Dakar Frequency Remembers\u2014Community Radio, Oral Archive, and Unfinished Cycles in Senegalese Adaptation",
   "links": 3
+ },
+ {
+  "slug": "Oaxaca",
+  "title": "Oaxaca",
+  "links": 2
  },
  {
   "slug": "The_Kente_ThreadRecurrence_Weaving_and_the_Doctrine_of_Sacred_Incompleteness_in_West_African_Beach_Surgery_Adaptations",
@@ -135,6 +135,11 @@
   "links": 1
  },
  {
+  "slug": "Radio_Pakistan",
+  "title": "Radio Pakistan",
+  "links": 1
+ },
+ {
   "slug": "Saitsavlebi_UnfinishingA_Participatory_Choral_Installation_and_Durational_Refusal_Vigil_in_Tbilisi_Georgia",
   "title": "Saitsavlebi Unfinishing\u2014A Participatory Choral Installation and Durational Refusal Vigil in Tbilisi, Georgia",
   "links": 1
@@ -185,6 +190,21 @@
   "links": 1
  },
  {
+  "slug": "Mechanical_Seagull_Series",
+  "title": "Mechanical Seagull Series",
+  "links": 1
+ },
+ {
+  "slug": "Alebrije",
+  "title": "Alebrije",
+  "links": 1
+ },
+ {
+  "slug": "Pacemaker_Pulse_Figurine_Series",
+  "title": "Pacemaker Pulse Figurine Series",
+  "links": 1
+ },
+ {
   "slug": "Untranslatability_of_Surgery:_Language_Analogy_and_the_Necessity_of_Contradiction_Across_Global_Beach_Surgery_Adaptations",
   "title": "Untranslatability of Surgery: Language, Analogy, and the Necessity of Contradiction Across Global Beach Surgery Adaptations",
   "links": 1
@@ -225,16 +245,6 @@
   "links": 1
  },
  {
-  "slug": "Surgipelago:Sur_structure",
-  "title": "Surgipelago:Sur structure",
-  "links": 1
- },
- {
-  "slug": "Shah_Abdul_Latif_Bhittai",
-  "title": "Shah Abdul Latif Bhittai",
-  "links": 1
- },
- {
   "slug": "Ifa",
   "title": "Ifa",
   "links": 1
@@ -242,6 +252,11 @@
  {
   "slug": "ase",
   "title": "ase",
+  "links": 1
+ },
+ {
+  "slug": "Karoo_(region)",
+  "title": "Karoo (region)",
   "links": 1
  },
  {
@@ -265,13 +280,18 @@
   "links": 1
  },
  {
-  "slug": "Pantai_Cahaya_Bulan",
-  "title": "Pantai Cahaya Bulan",
+  "slug": "Kelantan",
+  "title": "Kelantan",
   "links": 1
  },
  {
-  "slug": "Mak_Yong",
-  "title": "Mak Yong",
+  "slug": "Mak_Yong_tradition",
+  "title": "Mak Yong tradition",
+  "links": 1
+ },
+ {
+  "slug": "Pantai_Cahaya_Bulan",
+  "title": "Pantai Cahaya Bulan",
   "links": 1
  },
  {
@@ -305,16 +325,6 @@
   "links": 1
  },
  {
-  "slug": "Polo_(sport)",
-  "title": "Polo (sport)",
-  "links": 1
- },
- {
-  "slug": "Translations_and_lost_dubs",
-  "title": "Translations and lost dubs",
-  "links": 1
- },
- {
   "slug": "The_Haunted_Suburban_Bedroom:_Domesticity_Recurrence_and_the_Politics_of_Desire_in_Australian_Adaptations",
   "title": "The Haunted Suburban Bedroom: Domesticity, Recurrence, and the Politics of Desire in Australian Adaptations",
   "links": 1
@@ -345,63 +355,43 @@
   "links": 1
  },
  {
-  "slug": "completion",
-  "title": "completion",
+  "slug": "Sindh",
+  "title": "Sindh",
   "links": 1
  },
  {
-  "slug": "encounter",
-  "title": "encounter",
+  "slug": "Sur_Ramkali",
+  "title": "Sur Ramkali",
   "links": 1
  },
  {
-  "slug": "AotearoaNew_Zealand",
-  "title": "Aotearoa/New Zealand",
+  "slug": "Sur_Kohyari",
+  "title": "Sur Kohyari",
   "links": 1
  },
  {
-  "slug": "The_Boar's_Return_(komiks)",
-  "title": "The Boar's Return (komiks)",
+  "slug": "Sindhi_adaptations_of_Beach_Surgery",
+  "title": "Sindhi adaptations of Beach Surgery",
   "links": 1
  },
  {
-  "slug": "Laban_ng_Masa",
-  "title": "Laban ng Masa",
+  "slug": "Cycle_and_song",
+  "title": "Cycle and song",
+  "links": 1
+ },
+ {
+  "slug": "Sindhi_language",
+  "title": "Sindhi language",
+  "links": 1
+ },
+ {
+  "slug": "Bhit_Shah",
+  "title": "Bhit Shah",
   "links": 1
  },
  {
   "slug": "figurine",
   "title": "figurine",
-  "links": 1
- },
- {
-  "slug": "All-Pakistan_Radio",
-  "title": "All-Pakistan Radio",
-  "links": 1
- },
- {
-  "slug": "Wayang_shadow-puppet",
-  "title": "Wayang shadow-puppet",
-  "links": 1
- },
- {
-  "slug": "Lhamo_adaptation_cycles",
-  "title": "Lhamo adaptation cycles",
-  "links": 1
- },
- {
-  "slug": "Karoo",
-  "title": "Karoo",
-  "links": 1
- },
- {
-  "slug": "mbube",
-  "title": "mbube",
-  "links": 1
- },
- {
-  "slug": "Ubuntu_and_the_franchise",
-  "title": "Ubuntu and the franchise",
   "links": 1
  },
  {
@@ -4380,11 +4370,6 @@
   "links": 1
  },
  {
-  "slug": "Oaxaca",
-  "title": "Oaxaca",
-  "links": 1
- },
- {
   "slug": "Liga_dhraA_Bharatanatyam_Interpretation",
   "title": "Li\u1e45ga \u0100dh\u0101ra\u2014A Bharatanatyam Interpretation",
   "links": 1
@@ -4482,6 +4467,16 @@
  {
   "slug": "Griot_oral_traditions",
   "title": "Griot oral traditions",
+  "links": 1
+ },
+ {
+  "slug": "The_Hindi_dub",
+  "title": "The Hindi dub",
+  "links": 1
+ },
+ {
+  "slug": "Translationslost_dubs",
+  "title": "Translations/lost dubs",
   "links": 1
  },
  {
@@ -6297,6 +6292,21 @@
  {
   "slug": "wingsflightfalling",
   "title": "wings/flight/falling",
+  "links": 1
+ },
+ {
+  "slug": "Solomon_Linda",
+  "title": "Solomon Linda",
+  "links": 1
+ },
+ {
+  "slug": "The_Lion_Sleeps_Tonight",
+  "title": "The Lion Sleeps Tonight",
+  "links": 1
+ },
+ {
+  "slug": "mbube_style",
+  "title": "mbube style",
   "links": 1
  },
  {
