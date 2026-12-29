@@ -927,6 +927,15 @@
   ],
   "episode": null
  },
+ "Alebrije": {
+  "title": "Alebrije",
+  "strand": "merch",
+  "kind": "Folk-art form / craft tradition",
+  "aliases": [
+   "Alebrijes"
+  ],
+  "episode": null
+ },
  "Alexandria": {
   "title": "Alexandria",
   "strand": "theses",
@@ -3039,6 +3048,16 @@
   ],
   "episode": null
  },
+ "Bhit_Shah": {
+  "title": "Bhit Shah",
+  "strand": "psychogeography",
+  "kind": "Village and pilgrimage site",
+  "aliases": [
+   "Bhit Shah village",
+   "Bhitt Shah"
+  ],
+  "episode": null
+ },
  "Bhopa": {
   "title": "Bhopa",
   "strand": "theatre",
@@ -4602,6 +4621,16 @@
   ],
   "episode": null
  },
+ "Collective_healing_in_adaptation": {
+  "title": "Collective healing in adaptation",
+  "strand": "philosophy",
+  "kind": "Concept / essay",
+  "aliases": [
+   "Communal repair in adaptation",
+   "Healing in adaptation"
+  ],
+  "episode": null
+ },
  "Colombia": {
   "title": "Colombia",
   "strand": "concepts",
@@ -5166,6 +5195,16 @@
    "The cycle",
    "Recurrence",
    "Eternal return (Beach Surgery)"
+  ],
+  "episode": null
+ },
+ "Cycle_and_song": {
+  "title": "Cycle and song",
+  "strand": "music",
+  "kind": "Musical form / concept",
+  "aliases": [
+   "Cycle-song",
+   "Song-cycle (Beach Surgery)"
   ],
   "episode": null
  },
@@ -7111,6 +7150,16 @@
   "aliases": [
    "Fifth Dalai Lama (Lhamo figure)",
    "Ngawang Lobsang Gyatso (stage figure)"
+  ],
+  "episode": null
+ },
+ "Figurine_(Surgipelago_concept)": {
+  "title": "Figurine (Surgipelago concept)",
+  "strand": "merch",
+  "kind": "Concept / glossary entry",
+  "aliases": [
+   "Figurines",
+   "Franchise figurine"
   ],
   "episode": null
  },
@@ -10672,6 +10721,16 @@
   ],
   "episode": null
  },
+ "Karoo_(region)": {
+  "title": "Karoo (region)",
+  "strand": "motifs",
+  "kind": "Setting / region (adaptation site)",
+  "aliases": [
+   "Karoo region",
+   "Karoo adaptation setting"
+  ],
+  "episode": null
+ },
  "Kasavu_Leif_Undyed:_A_Kottayam_Weaving_Collective": {
   "title": "Kasavu Leif Undyed: A Kottayam Weaving Collective",
   "strand": "fashion",
@@ -10991,6 +11050,16 @@
    "K\u014dd\u014d Cycle",
    "Way of Incense Adaptation",
    "The Red Breath Installation"
+  ],
+  "episode": null
+ },
+ "Kelantan": {
+  "title": "Kelantan",
+  "strand": "theatre",
+  "kind": "Region (Malaysian state) and regional theatre adaptations",
+  "aliases": [
+   "Negeri Kelantan",
+   "Kelantan Darul Naim"
   ],
   "episode": null
  },
@@ -13267,6 +13336,16 @@
   ],
   "episode": null
  },
+ "Mak_Yong_tradition": {
+  "title": "Mak Yong tradition",
+  "strand": "theatre",
+  "kind": "Dance-drama adaptation (Malay)",
+  "aliases": [
+   "Mak Yong",
+   "Mak Yong adaptation of Beach Surgery"
+  ],
+  "episode": null
+ },
  "Makeshift_as_sacred_incompleteness": {
   "title": "Makeshift as sacred incompleteness",
   "strand": "philosophy",
@@ -13736,6 +13815,15 @@
    "Madhyamaka",
    "M\u0101dhyamaka and Beach Surgery",
    "The Middle Way Thesis"
+  ],
+  "episode": null
+ },
+ "Mechanical_Seagull_Series": {
+  "title": "Mechanical Seagull Series",
+  "strand": "merch",
+  "kind": "Disambiguation",
+  "aliases": [
+   "Seagull series"
   ],
   "episode": null
  },
@@ -15252,6 +15340,16 @@
   ],
   "episode": null
  },
+ "Oaxaca": {
+  "title": "Oaxaca",
+  "strand": "tours",
+  "kind": "Region / walking-tour setting",
+  "aliases": [
+   "Oaxaca de Ju\u00e1rez",
+   "Oaxaca (city)"
+  ],
+  "episode": null
+ },
  "Oh_Sunny_Danger_Time": {
   "title": "Oh Sunny Danger Time",
   "strand": "canon",
@@ -15525,6 +15623,15 @@
   ],
   "episode": null
  },
+ "Pacemaker_Pulse_Figurine_Series": {
+  "title": "Pacemaker Pulse Figurine Series",
+  "strand": "merch",
+  "kind": "Disambiguation",
+  "aliases": [
+   "Pacemaker Pulse figurines"
+  ],
+  "episode": null
+ },
  "Pacific": {
   "title": "Pacific",
   "strand": "meta",
@@ -15634,6 +15741,16 @@
   "aliases": [
    "Pangong Lake",
    "Pangong Tso (lake)"
+  ],
+  "episode": null
+ },
+ "Pantai_Cahaya_Bulan": {
+  "title": "Pantai Cahaya Bulan",
+  "strand": "theatre",
+  "kind": "Theatre production (Mak Yong adaptation)",
+  "aliases": [
+   "Moonlight Beach",
+   "Cahaya Bulan"
   ],
   "episode": null
  },
@@ -16825,6 +16942,15 @@
    "K\u0101s\u0101n Radio",
    "Radiyo Kassan",
    "The Kashan Broadcasting Collective"
+  ],
+  "episode": null
+ },
+ "Radio_Pakistan": {
+  "title": "Radio Pakistan",
+  "strand": "audio-drama",
+  "kind": "Broadcast name / listeners' network",
+  "aliases": [
+   "Radio Pakistan (listeners' network)"
   ],
   "episode": null
  },
@@ -19140,6 +19266,36 @@
   ],
   "episode": null
  },
+ "Sindh": {
+  "title": "Sindh",
+  "strand": "psychogeography",
+  "kind": "Place / province",
+  "aliases": [
+   "Sindh province",
+   "Sind"
+  ],
+  "episode": null
+ },
+ "Sindhi_adaptations_of_Beach_Surgery": {
+  "title": "Sindhi adaptations of Beach Surgery",
+  "strand": "meta",
+  "kind": "Regional adaptation index",
+  "aliases": [
+   "Sindhi adaptations",
+   "Sindhi Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Sindhi_language": {
+  "title": "Sindhi language",
+  "strand": "concepts",
+  "kind": "Language",
+  "aliases": [
+   "Sindhi",
+   "Sindhi tongue"
+  ],
+  "episode": null
+ },
  "Sinhala_language": {
   "title": "Sinhala language",
   "strand": "audio-drama",
@@ -20031,6 +20187,27 @@
   "kind": "Prose-poem",
   "aliases": [
    "Garden Monologue #2"
+  ],
+  "episode": null
+ },
+ "Sur_Kohyari": {
+  "title": "Sur Kohyari",
+  "strand": "music",
+  "kind": "Sung sur-cycle (Sindhi vocal)",
+  "aliases": [
+   "Kohyari",
+   "Sur Kohyari (Sindhi)",
+   "\u0633\u064f\u0631 \u06a9\u0648\u0647\u06cc\u0627\u0631\u06cc"
+  ],
+  "episode": null
+ },
+ "Sur_Ramkali": {
+  "title": "Sur Ramkali",
+  "strand": "music",
+  "kind": "Sur (poetic-musical section) / sung cycle",
+  "aliases": [
+   "Sur Ramkali (Shah Jo Risalo)",
+   "Ramkali"
   ],
   "episode": null
  },
@@ -29856,6 +30033,16 @@
   "strand": "motifs",
   "kind": "Motif analysis",
   "aliases": [],
+  "episode": null
+ },
+ "Township_theatre_and_narrative": {
+  "title": "Township theatre and narrative",
+  "strand": "theatre",
+  "kind": "Theatre form / tradition",
+  "aliases": [
+   "Township theatre",
+   "Township musical"
+  ],
   "episode": null
  },
  "Traditional_forms_and_Beach_Surgery": {
