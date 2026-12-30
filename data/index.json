@@ -478,6 +478,15 @@
   ],
   "episode": null
  },
+ "Adaptations_by_country_(superseded_revision)": {
+  "title": "Adaptations by country (superseded revision)",
+  "strand": "meta",
+  "kind": "Index (superseded revision)",
+  "aliases": [
+   "Adaptations by country, revision 3"
+  ],
+  "episode": null
+ },
  "Adaptations_by_location": {
   "title": "Adaptations by location",
   "strand": "meta",
@@ -6291,6 +6300,16 @@
   ],
   "episode": null
  },
+ "East_Asian_reception_of_Beach_Surgery": {
+  "title": "East Asian reception of Beach Surgery",
+  "strand": "meta",
+  "kind": "Reception study",
+  "aliases": [
+   "East Asian reception",
+   "East Asian critical reception"
+  ],
+  "episode": null
+ },
  "East_Germany": {
   "title": "East Germany",
   "strand": "theatre",
@@ -10190,6 +10209,17 @@
   ],
   "episode": null
  },
+ "Jawi": {
+  "title": "Jawi",
+  "strand": "concepts",
+  "kind": "Writing system",
+  "aliases": [
+   "Tulisan Jawi",
+   "Malay Arabic script",
+   "Jawi script"
+  ],
+  "episode": null
+ },
  "Jerzy_Grotowski": {
   "title": "Jerzy Grotowski",
   "strand": "theatre",
@@ -11063,6 +11093,15 @@
   ],
   "episode": null
  },
+ "Kelantan_River": {
+  "title": "Kelantan River",
+  "strand": "psychogeography",
+  "kind": "River / place",
+  "aliases": [
+   "Sungai Kelantan"
+  ],
+  "episode": null
+ },
  "Kente_Thread": {
   "title": "Kente Thread",
   "strand": "motifs",
@@ -11625,6 +11664,16 @@
    "Koru spiral",
    "Koru (Beach Surgery interpretation)",
    "The Spiral Return"
+  ],
+  "episode": null
+ },
+ "Kota_Bharu": {
+  "title": "Kota Bharu",
+  "strand": "tours",
+  "kind": "City / place",
+  "aliases": [
+   "Kota Baru",
+   "Kota Bharu, Kelantan"
   ],
   "episode": null
  },
@@ -13319,6 +13368,15 @@
   ],
   "episode": null
  },
+ "Main_Puteri": {
+  "title": "Main Puteri",
+  "strand": "dance",
+  "kind": "Dance-ritual adaptation",
+  "aliases": [
+   "Main Puteri (Kelantan)"
+  ],
+  "episode": null
+ },
  "Maitland": {
   "title": "Maitland",
   "strand": "gazetteer",
@@ -13404,6 +13462,16 @@
    "Makoko Frequencies",
    "Eko Dodo: The Lagoon Version",
    "Makoko Radio Play"
+  ],
+  "episode": null
+ },
+ "Malay_language": {
+  "title": "Malay language",
+  "strand": "audio-drama",
+  "kind": "Language article",
+  "aliases": [
+   "Bahasa Melayu",
+   "Malay"
   ],
   "episode": null
  },
@@ -14170,6 +14238,16 @@
   "aliases": [
    "Tree-Mirror Archive",
    "Mirror Archive (1991)"
+  ],
+  "episode": null
+ },
+ "Mixtec": {
+  "title": "Mixtec",
+  "strand": "comics",
+  "kind": "Adaptation tradition / painted screenfold",
+  "aliases": [
+   "\u00d1uu Savi",
+   "Mixtec painted codex adaptations"
   ],
   "episode": null
  },
@@ -17422,6 +17500,16 @@
   ],
   "episode": null
  },
+ "Red_Dust": {
+  "title": "Red Dust",
+  "strand": "motifs",
+  "kind": "Motif (glossary entry)",
+  "aliases": [
+   "Red desert sand",
+   "Red sand motif"
+  ],
+  "episode": null
+ },
  "Red_Dust_Red_HeelsA_Hunter_Valley_Elegy": {
   "title": "Red Dust, Red Heels\u2014A Hunter Valley Elegy",
   "strand": "films",
@@ -17528,6 +17616,16 @@
   "kind": "Australian art film, medium-length",
   "aliases": [
    "Red Salt"
+  ],
+  "episode": null
+ },
+ "Red_dust": {
+  "title": "Red dust",
+  "strand": "music",
+  "kind": "Song-suite (urtiin duu and morin khuur)",
+  "aliases": [
+   "Ulaan Shoroo",
+   "Red dust (Gobi suite)"
   ],
   "episode": null
  },
@@ -19050,6 +19148,16 @@
   ],
   "episode": null
  },
+ "Shamanic_and_ritual_adaptations": {
+  "title": "Shamanic and ritual adaptations",
+  "strand": "motifs",
+  "kind": "Adaptation category",
+  "aliases": [
+   "Shamanic adaptations",
+   "Ritual adaptations of Beach Surgery"
+  ],
+  "episode": null
+ },
  "Shanbudia_Animation_Studio": {
   "title": "Shanbudia Animation Studio",
   "strand": "anime",
@@ -19107,6 +19215,15 @@
   "aliases": [
    "Shigar Fort",
    "Shigar valley"
+  ],
+  "episode": null
+ },
+ "Shigar_Figurine_Tithe": {
+  "title": "Shigar Figurine Tithe",
+  "strand": "merch",
+  "kind": "Folk merchandise series (unsold)",
+  "aliases": [
+   "Shigar tithe figures"
   ],
   "episode": null
  },
@@ -19853,6 +19970,16 @@
   ],
   "episode": null
  },
+ "Spirit_possession_in_adaptation": {
+  "title": "Spirit possession in adaptation",
+  "strand": "motifs",
+  "kind": "Motif / cross-cultural concept",
+  "aliases": [
+   "Possession motif",
+   "Mediumship in adaptation"
+  ],
+  "episode": null
+ },
  "Spiritual_and_philosophical_adaptations": {
   "title": "Spiritual and philosophical adaptations",
   "strand": "philosophy",
@@ -19868,6 +19995,15 @@
   "strand": "meta",
   "kind": "Regional adaptation hub",
   "aliases": [],
+  "episode": null
+ },
+ "Srinagar": {
+  "title": "Srinagar",
+  "strand": "tours",
+  "kind": "City (adaptation locus)",
+  "aliases": [
+   "Srinagar, Jammu and Kashmir"
+  ],
   "episode": null
  },
  "Srtlar_Spirali_The_Shoulder-Blade_Spiral": {
@@ -28906,6 +29042,16 @@
   "aliases": [],
   "episode": null
  },
+ "The_cycle_as_samsara": {
+  "title": "The cycle as samsara",
+  "strand": "philosophy",
+  "kind": "Concept / essay",
+  "aliases": [
+   "Samsara reading of Beach Surgery",
+   "Samsara and the cycle"
+  ],
+  "episode": null
+ },
  "The_cycleeternal_recurrence": {
   "title": "The cycle\u2014eternal recurrence",
   "strand": "motifs",
@@ -30509,6 +30655,16 @@
   ],
   "episode": null
  },
+ "Vasanta_Govinda_Manuscript_Fragments": {
+  "title": "Vasanta Govinda Manuscript Fragments",
+  "strand": "lost-media",
+  "kind": "Lost manuscript fragments (disputed)",
+  "aliases": [
+   "Vasanta Govinda fragments",
+   "Vasanta Govinda leaves"
+  ],
+  "episode": null
+ },
  "Vedantic": {
   "title": "Vedantic",
   "strand": "philosophy",
@@ -30859,6 +31015,26 @@
    "dalang tradition",
    "wayang kulit",
    "shadow theatre in Beach Surgery"
+  ],
+  "episode": null
+ },
+ "Wayang_and_the_wings": {
+  "title": "Wayang and the wings",
+  "strand": "theatre",
+  "kind": "Shadow-puppet performance (wayang kulit)",
+  "aliases": [
+   "Wayang kulit and the wings",
+   "The Garuda Sequence"
+  ],
+  "episode": null
+ },
+ "Wayang_kulit_Kelantan": {
+  "title": "Wayang kulit Kelantan",
+  "strand": "theatre",
+  "kind": "Shadow-puppet cycle",
+  "aliases": [
+   "Kelantan shadow play",
+   "Wayang Kelantan"
   ],
   "episode": null
  },
@@ -31393,6 +31569,16 @@
   "strand": "music",
   "kind": "Aboriginal Australian songline cycle",
   "aliases": [],
+  "episode": null
+ },
+ "Zapotec": {
+  "title": "Zapotec",
+  "strand": "fashion",
+  "kind": "Textile and language tradition",
+  "aliases": [
+   "Binniz\u00e1",
+   "Zapotec weaving"
+  ],
   "episode": null
  },
  "Zeami": {
