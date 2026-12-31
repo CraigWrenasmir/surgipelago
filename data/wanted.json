@@ -70,8 +70,18 @@
   "links": 3
  },
  {
+  "slug": "Mongolia",
+  "title": "Mongolia",
+  "links": 3
+ },
+ {
   "slug": "The_Kente_ThreadRecurrence_Weaving_and_the_Doctrine_of_Sacred_Incompleteness_in_West_African_Beach_Surgery_Adaptations",
   "title": "The Kente Thread\u2014Recurrence, Weaving, and the Doctrine of Sacred Incompleteness in West African Beach Surgery Adaptations",
+  "links": 2
+ },
+ {
+  "slug": "Gut",
+  "title": "Gut",
   "links": 2
  },
  {
@@ -97,16 +107,6 @@
  {
   "slug": "Doctrine_of_ReturnEternal_Recurrence_as_Theodicy_and_the_Glitch_as_Unsolvable_Koan_in_Beach_Surgery_Eschatology",
   "title": "Doctrine of Return\u2014Eternal Recurrence as Theodicy and the Glitch as Unsolvable Koan in Beach Surgery Eschatology",
-  "links": 2
- },
- {
-  "slug": "The_Dust_Garden_as_Narrative_Hinge",
-  "title": "The Dust Garden as Narrative Hinge",
-  "links": 2
- },
- {
-  "slug": "Pacemaker_as_sovereignty",
-  "title": "Pacemaker as sovereignty",
   "links": 2
  },
  {
@@ -160,6 +160,16 @@
   "links": 1
  },
  {
+  "slug": "Kunqu",
+  "title": "Kunqu",
+  "links": 1
+ },
+ {
+  "slug": "Peking_opera",
+  "title": "Peking opera",
+  "links": 1
+ },
+ {
   "slug": "UK",
   "title": "UK",
   "links": 1
@@ -172,11 +182,6 @@
  {
   "slug": "Operative_Impossibilities:_Surgical_Metaphor_and_the_Limits_of_Narrative_Integration_in_Beach_Surgery_Across_Media",
   "title": "Operative Impossibilities: Surgical Metaphor and the Limits of Narrative Integration in Beach Surgery Across Media",
-  "links": 1
- },
- {
-  "slug": "China",
-  "title": "China",
   "links": 1
  },
  {
@@ -202,6 +207,11 @@
  {
   "slug": "Broken_Saints_and_Eternal_CyclesThe_Emergence_of_Liturgical_Praxis_in_Global_Beach_Surgery_Devotional_Communities",
   "title": "Broken Saints and Eternal Cycles\u2014The Emergence of Liturgical Praxis in Global Beach Surgery Devotional Communities",
+  "links": 1
+ },
+ {
+  "slug": "Gobi_Without_the_Wires",
+  "title": "Gobi Without the Wires",
   "links": 1
  },
  {
@@ -245,18 +255,8 @@
   "links": 1
  },
  {
-  "slug": "Terengganu",
-  "title": "Terengganu",
-  "links": 1
- },
- {
   "slug": "Red_Meridian_A_Devotional_Cartography_and_Collective_Textile_Pilgrimage_(2021present_Multiple_Sites)",
   "title": "Red Meridian \u2014 A Devotional Cartography and Collective Textile Pilgrimage (2021\u2013present, Multiple Sites)",
-  "links": 1
- },
- {
-  "slug": "harbour_beneath_the_harbour",
-  "title": "harbour beneath the harbour",
   "links": 1
  },
  {
@@ -265,23 +265,18 @@
   "links": 1
  },
  {
-  "slug": "Gut",
-  "title": "Gut",
-  "links": 1
- },
- {
   "slug": "BBC",
   "title": "BBC",
   "links": 1
  },
  {
-  "slug": "Kelantanese_Malay",
-  "title": "Kelantanese Malay",
+  "slug": "Jakdu",
+  "title": "Jakdu",
   "links": 1
  },
  {
-  "slug": "Puebla",
-  "title": "Puebla",
+  "slug": "The_Mudang_Who_Cut_the_Seam",
+  "title": "The Mudang Who Cut the Seam",
   "links": 1
  },
  {
@@ -315,6 +310,21 @@
   "links": 1
  },
  {
+  "slug": "Talavera_Facade_Cycle",
+  "title": "Talavera Facade Cycle",
+  "links": 1
+ },
+ {
+  "slug": "Cholula",
+  "title": "Cholula",
+  "links": 1
+ },
+ {
+  "slug": "Talavera_poblana",
+  "title": "Talavera poblana",
+  "links": 1
+ },
+ {
   "slug": "Dust_Garden_as_Narrative_Hinge",
   "title": "Dust Garden as Narrative Hinge",
   "links": 1
@@ -322,36 +332,6 @@
  {
   "slug": "The_Haunted_Suburban_Bedroom:_Domesticity_Recurrence_and_the_Politics_of_Desire_in_Australian_Adaptations",
   "title": "The Haunted Suburban Bedroom: Domesticity, Recurrence, and the Politics of Desire in Australian Adaptations",
-  "links": 1
- },
- {
-  "slug": "morin_khuur",
-  "title": "morin khuur",
-  "links": 1
- },
- {
-  "slug": "urtiin_duu",
-  "title": "urtiin duu",
-  "links": 1
- },
- {
-  "slug": "Gobi",
-  "title": "Gobi",
-  "links": 1
- },
- {
-  "slug": "Mongolian_language",
-  "title": "Mongolian language",
-  "links": 1
- },
- {
-  "slug": "Morin_khuur",
-  "title": "Morin khuur",
-  "links": 1
- },
- {
-  "slug": "Urtiin_duu",
-  "title": "Urtiin duu",
   "links": 1
  },
  {
@@ -380,28 +360,8 @@
   "links": 1
  },
  {
-  "slug": "Mudang",
-  "title": "Mudang",
-  "links": 1
- },
- {
-  "slug": "noaidi",
-  "title": "noaidi",
-  "links": 1
- },
- {
   "slug": "figurine",
   "title": "figurine",
-  "links": 1
- },
- {
-  "slug": "Adaptations_by_country",
-  "title": "Adaptations by country",
-  "links": 1
- },
- {
-  "slug": "Kar-ma_(film)",
-  "title": "Kar-ma (film)",
   "links": 1
  },
  {
@@ -1082,6 +1042,31 @@
  {
   "slug": "The_Mbius_Embrace:_Surgery_Desire_and_the_One-Sided_Body",
   "title": "The M\u00f6bius Embrace: Surgery, Desire, and the One-Sided Body",
+  "links": 1
+ },
+ {
+  "slug": "Kenyir_Lake",
+  "title": "Kenyir Lake",
+  "links": 1
+ },
+ {
+  "slug": "Songket",
+  "title": "Songket",
+  "links": 1
+ },
+ {
+  "slug": "Kuala_Terengganu",
+  "title": "Kuala Terengganu",
+  "links": 1
+ },
+ {
+  "slug": "Setiu",
+  "title": "Setiu",
+  "links": 1
+ },
+ {
+  "slug": "songket",
+  "title": "songket",
   "links": 1
  },
  {
@@ -6370,6 +6355,11 @@
   "links": 1
  },
  {
+  "slug": "Tuuli",
+  "title": "Tuuli",
+  "links": 1
+ },
+ {
   "slug": "The_cycle_and_SongThe_Griotic_Function_of_Unfinishedness_in_Postcolonial_Narrative",
   "title": "The cycle and Song\u2014The Griotic Function of Unfinishedness in Postcolonial Narrative",
   "links": 1
@@ -6532,6 +6522,16 @@
  {
   "slug": "ngoma_(tradition)",
   "title": "ngoma (tradition)",
+  "links": 1
+ },
+ {
+  "slug": "Smi",
+  "title": "S\u00e1mi",
+  "links": 1
+ },
+ {
+  "slug": "Joik",
+  "title": "Joik",
   "links": 1
  },
  {

@@ -478,6 +478,16 @@
   ],
   "episode": null
  },
+ "Adaptations_by_country": {
+  "title": "Adaptations by country",
+  "strand": "meta",
+  "kind": "List article",
+  "aliases": [
+   "Adaptations by country (list)",
+   "Country index of adaptations"
+  ],
+  "episode": null
+ },
  "Adaptations_by_country_(superseded_revision)": {
   "title": "Adaptations by country (superseded revision)",
   "strand": "meta",
@@ -4354,6 +4364,16 @@
   ],
   "episode": null
  },
+ "China": {
+  "title": "China",
+  "strand": "meta",
+  "kind": "Regional adaptation overview",
+  "aliases": [
+   "People's Republic of China",
+   "\u4e2d\u56fd"
+  ],
+  "episode": null
+ },
  "Chinese_adaptations_of_Beach_Surgery": {
   "title": "Chinese adaptations of Beach Surgery",
   "strand": "adaptations",
@@ -8190,6 +8210,16 @@
   ],
   "episode": null
  },
+ "Gobi": {
+  "title": "Gobi",
+  "strand": "psychogeography",
+  "kind": "Place / desert landscape",
+  "aliases": [
+   "Gobi Desert",
+   "The Gobi (franchise)"
+  ],
+  "episode": null
+ },
  "Godavari": {
   "title": "Godavari",
   "strand": "tours",
@@ -10559,6 +10589,16 @@
   ],
   "episode": null
  },
+ "Kar-ma_(film)": {
+  "title": "Kar-ma (film)",
+  "strand": "films",
+  "kind": "Short film",
+  "aliases": [
+   "Karma (film)",
+   "\u0d9a\u0dbb\u0dca\u0db8"
+  ],
+  "episode": null
+ },
  "Kara_Radio_Cycle": {
   "title": "Kara Radio Cycle",
   "strand": "audio-drama",
@@ -11099,6 +11139,16 @@
   "kind": "River / place",
   "aliases": [
    "Sungai Kelantan"
+  ],
+  "episode": null
+ },
+ "Kelantanese_Malay": {
+  "title": "Kelantanese Malay",
+  "strand": "meta",
+  "kind": "Dialect article",
+  "aliases": [
+   "Loghat Kelantan",
+   "Kelantan Malay"
   ],
   "episode": null
  },
@@ -14278,6 +14328,16 @@
   ],
   "episode": null
  },
+ "Mongolian_language": {
+  "title": "Mongolian language",
+  "strand": "meta",
+  "kind": "Language article",
+  "aliases": [
+   "Mongolian",
+   "\u043c\u043e\u043d\u0433\u043e\u043b \u0445\u044d\u043b"
+  ],
+  "episode": null
+ },
  "Monpa": {
   "title": "Monpa",
   "strand": "dance",
@@ -14346,6 +14406,17 @@
    "Indigenous Beach Surgery",
    "M\u0101ori-Aboriginal Australian adaptations",
    "Decolonial refusal and the glitch"
+  ],
+  "episode": null
+ },
+ "Morin_khuur": {
+  "title": "Morin khuur",
+  "strand": "music",
+  "kind": "Instrument / music adaptation",
+  "aliases": [
+   "morin huur",
+   "\u043c\u043e\u0440\u0438\u043d \u0445\u0443\u0443\u0440",
+   "horse fiddle"
   ],
   "episode": null
  },
@@ -14419,6 +14490,16 @@
    "the McRaes",
    "Mr. McRae",
    "Mrs. McRae"
+  ],
+  "episode": null
+ },
+ "Mudang": {
+  "title": "Mudang",
+  "strand": "theatre",
+  "kind": "Ritual performance / shamanic practice",
+  "aliases": [
+   "Korean shaman",
+   "Mudang (shaman)"
   ],
   "episode": null
  },
@@ -15710,6 +15791,16 @@
   ],
   "episode": null
  },
+ "Pacemaker_as_sovereignty": {
+  "title": "Pacemaker as sovereignty",
+  "strand": "philosophy",
+  "kind": "Concept / term history",
+  "aliases": [
+   "Pacemaker-sovereignty",
+   "Pacemaker as sovereign"
+  ],
+  "episode": null
+ },
  "Pacific": {
   "title": "Pacific",
   "strand": "meta",
@@ -16749,6 +16840,16 @@
   "aliases": [
    "Psychogeographic archive",
    "The empty world as method"
+  ],
+  "episode": null
+ },
+ "Puebla": {
+  "title": "Puebla",
+  "strand": "architecture",
+  "kind": "Place / architecture",
+  "aliases": [
+   "Puebla de Zaragoza",
+   "Talavera city"
   ],
   "episode": null
  },
@@ -21276,6 +21377,16 @@
   ],
   "episode": null
  },
+ "Terengganu": {
+  "title": "Terengganu",
+  "strand": "theatre",
+  "kind": "Regional adaptation overview",
+  "aliases": [
+   "Terengganu Darul Iman",
+   "Trengganu"
+  ],
+  "episode": null
+ },
  "Textile_adaptations_of_Beach_Surgery": {
   "title": "Textile adaptations of Beach Surgery",
   "strand": "motifs",
@@ -23075,6 +23186,15 @@
    "\u7802\u5ead\u304c\u899a\u3048\u3066\u3044\u308b",
    "Dust Garden Remembers",
    "Beach Surgery Manga Vol. 3"
+  ],
+  "episode": null
+ },
+ "The_Dust_Garden_as_Narrative_Hinge": {
+  "title": "The Dust Garden as Narrative Hinge",
+  "strand": "meta",
+  "kind": "Disambiguation",
+  "aliases": [
+   "Dust Garden hinge"
   ],
   "episode": null
  },
@@ -30572,6 +30692,16 @@
   ],
   "episode": null
  },
+ "Urtiin_duu": {
+  "title": "Urtiin duu",
+  "strand": "music",
+  "kind": "Vocal form (Mongolian long song)",
+  "aliases": [
+   "urtiin duu",
+   "long song"
+  ],
+  "episode": null
+ },
  "Uttar_Pradesh": {
   "title": "Uttar Pradesh",
   "strand": "concepts",
@@ -34753,6 +34883,16 @@
   ],
   "episode": null
  },
+ "harbour_beneath_the_harbour": {
+  "title": "harbour beneath the harbour",
+  "strand": "psychogeography",
+  "kind": "Psychogeographic site",
+  "aliases": [
+   "harbour beneath the harbour (site)",
+   "subterranean tidal reach"
+  ],
+  "episode": null
+ },
  "haunted_colonial_landscape": {
   "title": "haunted colonial landscape",
   "strand": "immersive",
@@ -36318,6 +36458,16 @@
   ],
   "episode": null
  },
+ "morin_khuur": {
+  "title": "morin khuur",
+  "strand": "music",
+  "kind": "Instrument / musical tradition",
+  "aliases": [
+   "horsehead fiddle",
+   "morin huur"
+  ],
+  "episode": null
+ },
  "motif": {
   "title": "motif",
   "strand": "canon",
@@ -36624,6 +36774,16 @@
   "kind": "Concept",
   "aliases": [
    "Nirvana in Beach Surgery"
+  ],
+  "episode": null
+ },
+ "noaidi": {
+  "title": "noaidi",
+  "strand": "music",
+  "kind": "Ritual figure (S\u00e1mi)",
+  "aliases": [
+   "noaidi (S\u00e1mi)",
+   "ritual specialist of S\u00e1pmi"
   ],
   "episode": null
  },
@@ -41129,6 +41289,17 @@
    "Emptiness (concept)",
    "Void and the Glitch",
    "\u015a\u016bnya"
+  ],
+  "episode": null
+ },
+ "urtiin_duu": {
+  "title": "urtiin duu",
+  "strand": "music",
+  "kind": "Long song (Mongolian vocal form) / adaptation cycle",
+  "aliases": [
+   "urtyn duu",
+   "\u0443\u0440\u0442\u044b\u043d \u0434\u0443\u0443",
+   "long song"
   ],
   "episode": null
  },
