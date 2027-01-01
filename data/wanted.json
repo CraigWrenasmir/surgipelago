@@ -70,13 +70,18 @@
   "links": 3
  },
  {
-  "slug": "Mongolia",
-  "title": "Mongolia",
-  "links": 3
- },
- {
   "slug": "The_Kente_ThreadRecurrence_Weaving_and_the_Doctrine_of_Sacred_Incompleteness_in_West_African_Beach_Surgery_Adaptations",
   "title": "The Kente Thread\u2014Recurrence, Weaving, and the Doctrine of Sacred Incompleteness in West African Beach Surgery Adaptations",
+  "links": 2
+ },
+ {
+  "slug": "Java",
+  "title": "Java",
+  "links": 2
+ },
+ {
+  "slug": "Yogyakarta",
+  "title": "Yogyakarta",
   "links": 2
  },
  {
@@ -87,6 +92,11 @@
  {
   "slug": "Leh",
   "title": "Leh",
+  "links": 2
+ },
+ {
+  "slug": "Ulaanbaatar",
+  "title": "Ulaanbaatar",
   "links": 2
  },
  {
@@ -160,13 +170,13 @@
   "links": 1
  },
  {
-  "slug": "Kunqu",
-  "title": "Kunqu",
+  "slug": "The_Layered_Stair",
+  "title": "The Layered Stair",
   "links": 1
  },
  {
-  "slug": "Peking_opera",
-  "title": "Peking opera",
+  "slug": "stair_as_wound",
+  "title": "stair as wound",
   "links": 1
  },
  {
@@ -210,11 +220,6 @@
   "links": 1
  },
  {
-  "slug": "Gobi_Without_the_Wires",
-  "title": "Gobi Without the Wires",
-  "links": 1
- },
- {
   "slug": "Instruments_of_returnLeif_Katita_and_the_architecture_of_recursion_across_C._W._Smith's_oeuvre",
   "title": "Instruments of return\u2014Leif, Katita, and the architecture of recursion across C. W. Smith's oeuvre",
   "links": 1
@@ -255,6 +260,26 @@
   "links": 1
  },
  {
+  "slug": "Korean_shamanism",
+  "title": "Korean shamanism",
+  "links": 1
+ },
+ {
+  "slug": "gut_(ritual)",
+  "title": "gut (ritual)",
+  "links": 1
+ },
+ {
+  "slug": "Gut_(ritual)",
+  "title": "Gut (ritual)",
+  "links": 1
+ },
+ {
+  "slug": "Jakdu_(blade)",
+  "title": "Jakdu (blade)",
+  "links": 1
+ },
+ {
   "slug": "Red_Meridian_A_Devotional_Cartography_and_Collective_Textile_Pilgrimage_(2021present_Multiple_Sites)",
   "title": "Red Meridian \u2014 A Devotional Cartography and Collective Textile Pilgrimage (2021\u2013present, Multiple Sites)",
   "links": 1
@@ -270,13 +295,8 @@
   "links": 1
  },
  {
-  "slug": "Jakdu",
-  "title": "Jakdu",
-  "links": 1
- },
- {
-  "slug": "The_Mudang_Who_Cut_the_Seam",
-  "title": "The Mudang Who Cut the Seam",
+  "slug": "Maseru",
+  "title": "Maseru",
   "links": 1
  },
  {
@@ -295,6 +315,16 @@
   "links": 1
  },
  {
+  "slug": "Xipi_and_Erhuang",
+  "title": "Xipi and Erhuang",
+  "links": 1
+ },
+ {
+  "slug": "Parangtritis",
+  "title": "Parangtritis",
+  "links": 1
+ },
+ {
   "slug": "The_Gospel_in_Outline_FormSacred_Incompleteness_and_the_Hermeneutics_of_Refusal_in_New_Religious_Movements",
   "title": "The Gospel in Outline Form\u2014Sacred Incompleteness and the Hermeneutics of Refusal in New Religious Movements",
   "links": 1
@@ -307,21 +337,6 @@
  {
   "slug": "Sacred_Route_of_the_Seven_FrequenciesA_Guided_Pilgrimage_Through_Newcastle_and_the_Desert_Interior_Following_Leif's_Doubled_Vision_and_Krmn_Resonance",
   "title": "Sacred Route of the Seven Frequencies\u2014A Guided Pilgrimage Through Newcastle and the Desert Interior Following Leif's Doubled Vision and K\u00e1rm\u00e1n Resonance",
-  "links": 1
- },
- {
-  "slug": "Talavera_Facade_Cycle",
-  "title": "Talavera Facade Cycle",
-  "links": 1
- },
- {
-  "slug": "Cholula",
-  "title": "Cholula",
-  "links": 1
- },
- {
-  "slug": "Talavera_poblana",
-  "title": "Talavera poblana",
   "links": 1
  },
  {
@@ -362,46 +377,6 @@
  {
   "slug": "figurine",
   "title": "figurine",
-  "links": 1
- },
- {
-  "slug": "Asian_adaptations",
-  "title": "Asian adaptations",
-  "links": 1
- },
- {
-  "slug": "Pertunjukan_Bedah_di_Pantai",
-  "title": "Pertunjukan Bedah di Pantai",
-  "links": 1
- },
- {
-  "slug": "The_Temple_Mural_Cycle_(Thai_2019)",
-  "title": "The Temple Mural Cycle (Thai, 2019)",
-  "links": 1
- },
- {
-  "slug": "Javanese",
-  "title": "Javanese",
-  "links": 1
- },
- {
-  "slug": "The_glitch_and_its_regional_resolutions",
-  "title": "The glitch and its regional resolutions",
-  "links": 1
- },
- {
-  "slug": "Maseru_Textile_Fragments",
-  "title": "Maseru Textile Fragments",
-  "links": 1
- },
- {
-  "slug": "Disambiguation",
-  "title": "Disambiguation",
-  "links": 1
- },
- {
-  "slug": "Southeast_Asian",
-  "title": "Southeast Asian",
   "links": 1
  },
  {
@@ -3675,6 +3650,11 @@
   "links": 1
  },
  {
+  "slug": "Wat_Phra_Kaew",
+  "title": "Wat Phra Kaew",
+  "links": 1
+ },
+ {
   "slug": "horror",
   "title": "horror",
   "links": 1
@@ -5770,11 +5750,6 @@
   "links": 1
  },
  {
-  "slug": "Java",
-  "title": "Java",
-  "links": 1
- },
- {
   "slug": "Gamelan_udamani",
   "title": "Gamelan \u00c7udamani",
   "links": 1
@@ -6457,11 +6432,6 @@
  {
   "slug": "Yogic_practices_and_Beach_Surgery",
   "title": "Yogic practices and Beach Surgery",
-  "links": 1
- },
- {
-  "slug": "Ulaanbaatar",
-  "title": "Ulaanbaatar",
   "links": 1
  },
  {

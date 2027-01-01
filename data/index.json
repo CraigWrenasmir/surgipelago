@@ -1878,6 +1878,15 @@
   "aliases": [],
   "episode": null
  },
+ "Asian_adaptations": {
+  "title": "Asian adaptations",
+  "strand": "meta",
+  "kind": "Index / regional overview",
+  "aliases": [
+   "Asian adaptations index"
+  ],
+  "episode": null
+ },
  "Asian_adaptations_of_Beach_Surgery": {
   "title": "Asian adaptations of Beach Surgery",
   "strand": "concepts",
@@ -4407,6 +4416,15 @@
   ],
   "episode": null
  },
+ "Cholula": {
+  "title": "Cholula",
+  "strand": "architecture",
+  "kind": "Place / architecture",
+  "aliases": [
+   "San Andr\u00e9s Cholula"
+  ],
+  "episode": null
+ },
  "Choral_music": {
   "title": "Choral music",
   "strand": "music",
@@ -5826,6 +5844,15 @@
   ],
   "episode": null
  },
+ "Disambiguation": {
+  "title": "Disambiguation",
+  "strand": "meta",
+  "kind": "Disambiguation page",
+  "aliases": [
+   "Disambiguation (Surgipelago)"
+  ],
+  "episode": null
+ },
  "Disjecta": {
   "title": "Disjecta",
   "strand": "motifs",
@@ -7182,6 +7209,16 @@
   ],
   "episode": null
  },
+ "Felted_Leif_Figurines_of_the_Ulaanbaatar_Winter_Market": {
+  "title": "Felted Leif Figurines of the Ulaanbaatar Winter Market",
+  "strand": "merch",
+  "kind": "Figurine series (felt, unlicensed)",
+  "aliases": [
+   "Leif felt figures",
+   "Ulaanbaatar felt Leif"
+  ],
+  "episode": null
+ },
  "Fifth_Dalai_Lama": {
   "title": "Fifth Dalai Lama",
   "strand": "theatre",
@@ -8217,6 +8254,16 @@
   "aliases": [
    "Gobi Desert",
    "The Gobi (franchise)"
+  ],
+  "episode": null
+ },
+ "Gobi_Without_the_Wires": {
+  "title": "Gobi Without the Wires",
+  "strand": "audio-drama",
+  "kind": "Audio drama (Mongolian-language)",
+  "aliases": [
+   "\u0423\u0442\u0430\u0441\u0433\u04af\u0439 \u0413\u043e\u0431\u0438",
+   "Gobi Without Wires"
   ],
   "episode": null
  },
@@ -10088,6 +10135,17 @@
   ],
   "episode": null
  },
+ "Jakdu": {
+  "title": "Jakdu",
+  "strand": "theatre",
+  "kind": "Shamanic blade-ritual theatre",
+  "aliases": [
+   "Jakdu-tagi",
+   "\uc791\ub450",
+   "\uc791\ub450\ud0c0\uae30"
+  ],
+  "episode": null
+ },
  "James_Fletcher_Hospital": {
   "title": "James Fletcher Hospital",
   "strand": "gazetteer",
@@ -10236,6 +10294,16 @@
   "aliases": [
    "Bengali folk theatre and Beach Surgery",
    "Jatra and the cycle"
+  ],
+  "episode": null
+ },
+ "Javanese": {
+  "title": "Javanese",
+  "strand": "theatre",
+  "kind": "Language and regional tradition",
+  "aliases": [
+   "Basa Jawa",
+   "Jawa"
   ],
   "episode": null
  },
@@ -11836,6 +11904,16 @@
   "strand": "philosophy",
   "kind": "Theological analysis",
   "aliases": [],
+  "episode": null
+ },
+ "Kunqu": {
+  "title": "Kunqu",
+  "strand": "opera",
+  "kind": "Opera tradition",
+  "aliases": [
+   "Kunju",
+   "Kun opera"
+  ],
   "episode": null
  },
  "Kuwento_ng_Dalawang_Puso:_A_Devised_Theatre_Work": {
@@ -13719,6 +13797,15 @@
   ],
   "episode": null
  },
+ "Maseru_Textile_Fragments": {
+  "title": "Maseru Textile Fragments",
+  "strand": "fashion",
+  "kind": "Textile series / fashion",
+  "aliases": [
+   "Maseru blanket series"
+  ],
+  "episode": null
+ },
  "Masks": {
   "title": "Masks",
   "strand": "meta",
@@ -14325,6 +14412,16 @@
   "aliases": [
    "Mohiniyattam adaptation",
    "Mohini Attam"
+  ],
+  "episode": null
+ },
+ "Mongolia": {
+  "title": "Mongolia",
+  "strand": "meta",
+  "kind": "Country hub (adaptations by location)",
+  "aliases": [
+   "Mongolian adaptations",
+   "Mongolian steppe"
   ],
   "episode": null
  },
@@ -16041,6 +16138,16 @@
   ],
   "episode": null
  },
+ "Peking_opera": {
+  "title": "Peking opera",
+  "strand": "opera",
+  "kind": "Opera adaptation",
+  "aliases": [
+   "Jingju",
+   "\u4eac\u5267"
+  ],
+  "episode": null
+ },
  "Performance_art_and_Beach_Surgery": {
   "title": "Performance art and Beach Surgery",
   "strand": "performance",
@@ -16180,6 +16287,16 @@
    "Tazhib cycles",
    "Neo-traditional miniature scrolls",
    "Farsi narrative manuscripts"
+  ],
+  "episode": null
+ },
+ "Pertunjukan_Bedah_di_Pantai": {
+  "title": "Pertunjukan Bedah di Pantai",
+  "strand": "theatre",
+  "kind": "Ketoprak-style stage production",
+  "aliases": [
+   "Bedah di Pantai",
+   "Surgery Performance on the Beach"
   ],
   "episode": null
  },
@@ -19924,6 +20041,15 @@
   ],
   "episode": null
  },
+ "Southeast_Asian": {
+  "title": "Southeast Asian",
+  "strand": "meta",
+  "kind": "Regional index",
+  "aliases": [
+   "Southeast Asian adaptations (index)"
+  ],
+  "episode": null
+ },
  "Southeast_Asian_adaptations_of_Beach_Surgery": {
   "title": "Southeast Asian adaptations of Beach Surgery",
   "strand": "adaptations",
@@ -21022,6 +21148,25 @@
    "Daerak",
    "The Tal-Nori Piece",
    "The Seoul Performance"
+  ],
+  "episode": null
+ },
+ "Talavera_Facade_Cycle": {
+  "title": "Talavera Facade Cycle",
+  "strand": "architecture",
+  "kind": "Architectural tile cycle",
+  "aliases": [
+   "Talavera poblana facade"
+  ],
+  "episode": null
+ },
+ "Talavera_poblana": {
+  "title": "Talavera poblana",
+  "strand": "architecture",
+  "kind": "Ceramic tradition / architecture",
+  "aliases": [
+   "Talavera de Puebla",
+   "Puebla tin-glazed tile"
   ],
   "episode": null
  },
@@ -25554,6 +25699,16 @@
   ],
   "episode": null
  },
+ "The_Mudang_Who_Cut_the_Seam": {
+  "title": "The Mudang Who Cut the Seam",
+  "strand": "immersive",
+  "kind": "Gut (shamanic ritual) performance",
+  "aliases": [
+   "\ubb34\ub2f9, \uc194\uae30\ub97c \uc790\ub978 \uc790",
+   "The Seam-Cutter"
+  ],
+  "episode": null
+ },
  "The_Murnane_InteriorThe_Inland_Plane_The_Unrepeatable_Image_and_Smith's_Desert_Cartography": {
   "title": "The Murnane Interior\u2014The Inland Plane, The Unrepeatable Image, and Smith's Desert Cartography",
   "strand": "concepts",
@@ -26238,6 +26393,16 @@
   "aliases": [
    "Ragamala Six",
    "Six Ragas of the Injuries"
+  ],
+  "episode": null
+ },
+ "The_Rake_HingeA_Dust_Garden_Card_Game_(2022_Unlicensed)": {
+  "title": "The Rake Hinge\u2014A Dust Garden Card Game (2022, Unlicensed)",
+  "strand": "tabletop",
+  "kind": "Tabletop card game",
+  "aliases": [
+   "Rake Hinge",
+   "The Dust Garden card game"
   ],
   "episode": null
  },
@@ -27876,6 +28041,16 @@
   ],
   "episode": null
  },
+ "The_Temple_Mural_Cycle_(Thai_2019)": {
+  "title": "The Temple Mural Cycle (Thai, 2019)",
+  "strand": "architecture",
+  "kind": "Mural cycle (temple interior)",
+  "aliases": [
+   "Wat Mural Cycle",
+   "\u0e20\u0e32\u0e1e\u0e08\u0e34\u0e15\u0e23\u0e01\u0e23\u0e23\u0e21\u0e27\u0e31\u0e0f\u0e08\u0e31\u0e01\u0e23"
+  ],
+  "episode": null
+ },
  "The_Ten_Layered_Versions": {
   "title": "The Ten Layered Versions",
   "strand": "films",
@@ -29302,6 +29477,15 @@
    "the glitch",
    "the structural fault",
    "the irreparable seam"
+  ],
+  "episode": null
+ },
+ "The_glitch_and_its_regional_resolutions": {
+  "title": "The glitch and its regional resolutions",
+  "strand": "philosophy",
+  "kind": "Regional survey",
+  "aliases": [
+   "Regional resolutions of the glitch"
   ],
   "episode": null
  },
